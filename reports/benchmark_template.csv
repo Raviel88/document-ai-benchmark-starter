@@ -1,0 +1,1 @@
+run_id,model_id,hardware,gpu_vram_gib,input_resolution,batch_size,precision,quantization,runtime,warmup_runs,measured_runs,latency_median_ms,latency_p95_ms,throughput_docs_per_sec,peak_vram_gib,document_exact_match,field_f1,notes

@@ -1,0 +1,17 @@
+# Install torch/torchvision separately from https://pytorch.org/get-started/locally/
+transformers==4.57.2
+datasets>=3.2,<5.0
+accelerate>=1.2
+sentencepiece>=0.2
+protobuf<6
+Pillow>=10.0
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.9
+tqdm>=4.66
+PyYAML>=6.0
+mlflow>=2.18
+gradio>=5.0
+pytesseract>=0.3.13
+pytest>=8.0

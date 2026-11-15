@@ -1,0 +1,31 @@
+project: document-ai-inference-benchmark
+seed: 42
+
+dataset:
+  id: naver-clova-ix/cord-v2
+  task_start_token: <s_cord-v2>
+  # The inspection script prints the real split/column schema.
+
+model:
+  id: naver-clova-ix/donut-base
+  # Use the processor's pretrained image preprocessing initially.
+  # Change resolution only in a controlled ablation after establishing a baseline.
+
+training:
+  # Conservative starting point. Adjust only after checking GPU VRAM.
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 4
+  num_train_epochs: 5
+  learning_rate: 3.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  fp16: true
+  bf16: false
+  gradient_checkpointing: true
+  max_target_length: 512
+
+benchmark:
+  warmup_runs: 5
+  measured_runs: 30
+  batch_size: 1
+  report_percentiles: [50, 95]

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+artifacts/
+data/
+checkpoints/
+outputs/
+mlruns/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+.DS_Store
