@@ -1,0 +1,9 @@
+{
+    "method": "resize",
+    "tickets_evaluated": 20,
+    "correct_fields": 7,
+    "incorrect_fields": 28,
+    "missing_fields": 200,
+    "extra_fields": 6,
+    "field_accuracy": 0.029045643153526972
+}

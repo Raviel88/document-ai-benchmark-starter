@@ -1,0 +1,9 @@
+{
+    "method": "adaptive",
+    "tickets_evaluated": 20,
+    "correct_fields": 7,
+    "incorrect_fields": 37,
+    "missing_fields": 191,
+    "extra_fields": 8,
+    "field_accuracy": 0.02880658436213992
+}

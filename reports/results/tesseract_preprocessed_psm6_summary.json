@@ -1,0 +1,10 @@
+{
+    "configuration": "preprocessed_psm6",
+    "documents": 100,
+    "average_cer": 2.547360732739814,
+    "average_wer": 4.81182393256046,
+    "total_time_seconds": 43.02245910014608,
+    "average_time_seconds": 0.4302245910014608,
+    "global_cer": 2.646818744989432,
+    "global_wer": 5.555462885738115
+}

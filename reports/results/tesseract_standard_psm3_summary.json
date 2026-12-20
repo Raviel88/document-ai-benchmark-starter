@@ -1,0 +1,10 @@
+{
+    "configuration": "standard_psm3",
+    "documents": 100,
+    "average_cer": 0.7115297850283813,
+    "average_wer": 0.9303149091887393,
+    "total_time_seconds": 31.484264600119786,
+    "average_time_seconds": 0.3148426460011979,
+    "global_cer": 0.5987901756431747,
+    "global_wer": 0.8277731442869057
+}

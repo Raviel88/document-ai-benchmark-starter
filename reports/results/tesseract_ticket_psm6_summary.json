@@ -1,0 +1,10 @@
+{
+    "configuration": "ticket_psm6",
+    "documents": 100,
+    "average_cer": 0.9845084682827908,
+    "average_wer": 1.699213135856002,
+    "total_time_seconds": 35.4644006001181,
+    "average_time_seconds": 0.35464400600118096,
+    "global_cer": 0.9751475839953356,
+    "global_wer": 1.8623853211009174
+}

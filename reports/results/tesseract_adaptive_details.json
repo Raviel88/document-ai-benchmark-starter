@@ -1,0 +1,391 @@
+[
+    {
+        "ticket": 1,
+        "correct": 3,
+        "incorrect": 3,
+        "missing": 5,
+        "extra": 0,
+        "reference_fields": 11,
+        "predicted_fields": 6,
+        "prediction": {
+            "menu": [
+                {
+                    "num": "901016",
+                    "nm": "-TICKET CP",
+                    "cnt": "60,000"
+                }
+            ],
+            "sub_total": {
+                "tax_price": "5.455",
+                "subtotal_price": "0.000"
+            },
+            "total": {
+                "total_price": "2.00"
+            }
+        }
+    },
+    {
+        "ticket": 2,
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 7,
+        "extra": 1,
+        "reference_fields": 8,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "~ £ Fave a ig,",
+                    "cnt": "—"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 3,
+        "correct": 0,
+        "incorrect": 5,
+        "missing": 5,
+        "extra": 0,
+        "reference_fields": 10,
+        "predicted_fields": 5,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "1 WISMIME HT CL) 24,006",
+                    "cnt": "SUCONU]",
+                    "price": "4,000"
+                }
+            ],
+            "sub_total": {},
+            "total": {
+                "menuqty_cnt": "28",
+                "total_price": "008"
+            }
+        }
+    },
+    {
+        "ticket": 4,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 6,
+        "extra": 0,
+        "reference_fields": 8,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "D oN",
+                    "cnt": "hohery"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 5,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 12,
+        "extra": 0,
+        "reference_fields": 14,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "SC",
+                    "cnt": ")"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 6,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 5,
+        "extra": 1,
+        "reference_fields": 7,
+        "predicted_fields": 3,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "r - . “",
+                    "cnt": "-",
+                    "price": "2"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 7,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 10,
+        "extra": 0,
+        "reference_fields": 12,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "ene ee eee ee ee me ee ee oe ee Oe ee os",
+                    "cnt": "ca"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 8,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 8,
+        "extra": 0,
+        "reference_fields": 8,
+        "predicted_fields": 0,
+        "prediction": {
+            "menu": [],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 9,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 12,
+        "extra": 0,
+        "reference_fields": 14,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "tow ce ed cat wt one hed AD Oe me Fe",
+                    "cnt": "me"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 10,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 4,
+        "extra": 1,
+        "reference_fields": 6,
+        "predicted_fields": 3,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "or rere ee wre wine serenusurereret tnrererin areseentanvonememestormmertet tr rt aroha noes Ate oe SEAS",
+                    "cnt": "Bumbu",
+                    "price": "1"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 11,
+        "correct": 2,
+        "incorrect": 2,
+        "missing": 4,
+        "extra": 1,
+        "reference_fields": 8,
+        "predicted_fields": 5,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "CINNAMON SUGAR",
+                    "cnt": "1",
+                    "price": "17,000",
+                    "itemsubtotal": "17,000"
+                }
+            ],
+            "sub_total": {
+                "subtotal_price": "40960"
+            },
+            "total": {}
+        }
+    },
+    {
+        "ticket": 12,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 6,
+        "extra": 0,
+        "reference_fields": 6,
+        "predicted_fields": 0,
+        "prediction": {
+            "menu": [],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 13,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 16,
+        "extra": 2,
+        "reference_fields": 16,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "USTL-19 S80 wa",
+                    "cnt": "oe"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 14,
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 13,
+        "extra": 0,
+        "reference_fields": 14,
+        "predicted_fields": 1,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "3° a 1 oe) Oo be « z a! >"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 15,
+        "correct": 0,
+        "incorrect": 3,
+        "missing": 22,
+        "extra": 1,
+        "reference_fields": 25,
+        "predicted_fields": 4,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "bmed Sone ome Gye ene ween emmk te beet Bam SOS 4 xb pee boat fee oo",
+                    "cnt": "SER",
+                    "price": "1",
+                    "itemsubtotal": "2"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 16,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 7,
+        "extra": 0,
+        "reference_fields": 9,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "a",
+                    "cnt": "ry"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 17,
+        "correct": 1,
+        "incorrect": 2,
+        "missing": 18,
+        "extra": 0,
+        "reference_fields": 21,
+        "predicted_fields": 3,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "“21-4",
+                    "cnt": "4",
+                    "price": "59,091"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 18,
+        "correct": 1,
+        "incorrect": 4,
+        "missing": 17,
+        "extra": 1,
+        "reference_fields": 22,
+        "predicted_fields": 6,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "—_ ~",
+                    "cnt": "Goblins",
+                    "price": "1",
+                    "itemsubtotal": "25,000"
+                }
+            ],
+            "sub_total": {
+                "subtotal_price": "91,000"
+            },
+            "total": {
+                "total_price": "91,000"
+            }
+        }
+    },
+    {
+        "ticket": 19,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 5,
+        "extra": 0,
+        "reference_fields": 7,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "Pualeevisunsnnenapaiecranayvovontnisoveisefot0)sRASADtEnasOAistOinssssIenLINNCUettirr ssp APAIOI SS INISSSSSaH et Saad testes enna rasey",
+                    "cnt": "Siaieaetasecetcoernirneweyrentnentereterertevenpeecereerseeparesaespensionerenorasrenseaasepseerdriarersserartaiatear"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 20,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 9,
+        "extra": 0,
+        "reference_fields": 9,
+        "predicted_fields": 0,
+        "prediction": {
+            "menu": [],
+            "sub_total": {},
+            "total": {}
+        }
+    }
+]
