@@ -32,3 +32,11 @@ def test_alignment_survives_a_missed_item():
     ref = {"menu": [{"nm": "Kopi", "price": "10,000"}, {"nm": "Roti", "price": "8,000"}]}
     pred, clean_ref = align({"menu": [{"nm": "Roti", "price": "8.000"}]}, ref)
     assert pred["menu"][1] == clean_ref["menu"][1]
+
+
+def test_ocr_variants_seen_on_validation():
+    out = parse_lines(["2 ORIGINAL BREWED TEA 46, 000", "SUBTTL 243, 000", "PBI 10% 25, 758",
+                       "TOTAL 283, 338", "VISA 283, 338"])
+    assert out["menu"] == [{"nm": "ORIGINAL BREWED TEA", "cnt": "2", "price": "46,000"}]
+    assert out["sub_total"] == {"subtotal_price": "243,000", "tax_price": "25,758"}
+    assert out["total"] == {"total_price": "283,338", "creditcardprice": "283,338"}

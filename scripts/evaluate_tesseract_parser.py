@@ -46,6 +46,7 @@ def main() -> None:
         refs.append(ref)
         details.append({"lines": lines, "prediction": parsed, "reference": truth})
     seconds = (time.perf_counter() - start) / len(preds)
+    print(f"PSM utilisé : {PSM}")
     print(micro_field_prf(preds, refs))
     print(f"Temps moyen par ticket : {seconds:.2f} s")
     out = Path(f"reports/results/tesseract_parser_validation_psm{PSM}.json")

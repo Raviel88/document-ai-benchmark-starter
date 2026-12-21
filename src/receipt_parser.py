@@ -10,14 +10,14 @@ NOISE = {"x", "×", "@", "rp", "rp.", ":", "=", "|"}
 
 # Order matters: the first match wins ("subtotal" must be tested before "total").
 SUMMARY = [
-    ("sub_total", "subtotal_price", r"sub[\s-]*t(?:o?t)?[a4]?l"),
+    ("sub_total", "subtotal_price", r"\b(?:sub[\s-]*t[a-z]*|su[\s-]*otal|cubta?tal)"),
     ("total", "menuqty_cnt", r"(?:total\s*(?:item|qty)|item\s*count)"),
-    ("sub_total", "service_price", r"\b(?:service|svc|serv)\b"),
-    ("sub_total", "tax_price", r"\b(?:tax|pajak|ppn|pb1|vat)\b"),
+    ("sub_total", "service_price", r"\b(?:service|svc|serv|(?:suc|svc|ovc) chg)\b"),
+    ("sub_total", "tax_price", r"\b(?:tax|pajak|ppn|pb\s?[1i]|p\.\s?rest|vat)\b"),
     ("sub_total", "discount_price", r"\b(?:disc(?:ount)?|diskon)\b"),
-    ("total", "changeprice", r"\b(?:change|kembali(?:an)?)\b"),
-    ("total", "cashprice", r"\b(?:cash|tunai)\b"),
-    ("total", "creditcardprice", r"\b(?:debit|credit|card|bca)\b"),
+    ("total", "changeprice", r"\b(?:change|kembali(?:an)?\b|kemba[l|])"),
+    ("total", "cashprice", r"\b(?:cash|tunai|tendered|bayar)\b"),
+    ("total", "creditcardprice", r"\b(?:debit|credit|card|bca|visa|master)\b"),
     ("total", "total_price", r"\b(?:grand\s*)?t[o0]ta[l1]\b"),
 ]
 
@@ -60,6 +60,8 @@ def parse_lines(lines: list[str]) -> dict:
 
     for raw in lines:
         line = " ".join(raw.split())
+        # OCR often splits thousands: "46, 000" or "57 .200"
+        line = re.sub(r"(?<=\d)(?: ?([.,]) | ([.,]))(?=\d{3}\b)", lambda m: m[1] or m[2], line)
         if not line:
             continue
 

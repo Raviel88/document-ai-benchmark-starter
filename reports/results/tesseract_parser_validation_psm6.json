@@ -1,0 +1,7513 @@
+[
+  {
+    "lines": [
+      "7 13,000",
+      "I) 7 16,000",
+      "; 50,000",
+      "4,500"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "REAL GANACHE",
+          "cnt": "1",
+          "price": "16,500"
+        },
+        {
+          "nm": "EGG TART",
+          "cnt": "1",
+          "price": "13,000"
+        },
+        {
+          "nm": "PIZZA TOAST",
+          "cnt": "1",
+          "price": "16,000"
+        }
+      ],
+      "total": {
+        "total_price": "45,500",
+        "cashprice": "50,000",
+        "changeprice": "4,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "i ’ -",
+      "ea : reali aoa {",
+      "= Kopi Susu Kolonel 1 23.000",
+      "FOTOS Total 23.000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Kopi Susu Kolonel",
+          "cnt": "1",
+          "price": "23.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "23.000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Kopi Susu Kolonel",
+        "cnt": "1",
+        "price": "23.000"
+      },
+      "total": {
+        "total_price": "23.000",
+        "cashprice": "50.000",
+        "changeprice": "27.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "__",
+      "\\",
+      "‘",
+      "—",
+      "?",
+      "»*",
+      "ie 00,00",
+      "; Pee 20,000",
+      "we 470,000",
+      "1 50% $-ovaltine A",
+      ". ; PBI: 1,818",
+      "= 18,181",
+      "Subtotal : 20 ,000",
+      "Total: Cash: 100 ,000",
+      "CHANGE: 80 ,000",
+      "fT",
+      "10% Tax Included",
+      "—"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "; Pee",
+          "price": "20,000"
+        },
+        {
+          "nm": "we",
+          "price": "470,000"
+        }
+      ],
+      "sub_total": {
+        "tax_price": "1,818",
+        "subtotal_price": "20,000"
+      },
+      "total": {
+        "cashprice": "100,000",
+        "changeprice": "80,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "S-Ovaltine 50%",
+        "unitprice": "20,000",
+        "cnt": "1",
+        "price": "20,000",
+        "vatyn": "10% Tax Included"
+      },
+      "sub_total": {
+        "subtotal_price": "18,181",
+        "tax_price": "1,818"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "100,000",
+        "changeprice": "80,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "a ze av v",
+      "mK se",
+      "vate NS SS",
+      ". Wie) pm ~ rt f ru",
+      "PS Dethee ¥ — By a . ere",
+      "rel ps <i 4 oy a",
+      "fin a",
+      "Sao Sth",
+      ". ot oe att",
+      "a c aa",
+      ":",
+      "4) ee be",
+      "7+ ov) |",
+      "a. y -",
+      "re",
+      "/ rie ae)",
+      "B-<5) “ ae ee of °/-. eee",
+      ". ‘abe Pion, r, ) vee es tia aa Fete : . y of 4 ee we he - thee ma rittgee ‘eS an eae ai ene Pil. a vj oe et, eee ee oF # * ;",
+      "wy CA a bY Atel a oy alo “1",
+      "pe Y RS Sed eras Jae",
+      "ae UNS oa ae ern cote a eis Pee yanaLT =. 7 md",
+      "ae, . Bate. | sty roy. oe See Sah 5 pe.",
+      "Say see os i a SEF attorie it 5 R",
+      "L? 4 tf Tita ae ee bess | r' ets i Wie W aw de rs .",
+      ";",
+      "as By oop ih) a eae",
+      "car c a eM 1S WaT yey = ree",
+      "ile a <fe—e re a] ba? = s 1% 7",
+      "ier amet i. (> P) Sopa eal ee issar i",
+      "j amie Se ete re ‘ ;",
+      "[ge \"21 aes",
+      "Sei",
+      "eae",
+      "nee be ta, iZ ns aCe: tae oe ee eo a a cee ae . y",
+      "~",
+      "9 a",
+      "wd es .",
+      "Sas) ot +4 7 rete)",
+      "As A a rity { |",
+      "; . ‘ -",
+      "_ a “ pm \"",
+      "“",
+      ";",
+      "Ts are seh ee",
+      "aim wins",
+      "epee “Sine",
+      "— oatmeal be i:",
+      "ie seen aah",
+      "ape: ays iy a .",
+      "“lh ee Ks a ae oe",
+      "ay i Ms sh wR",
+      "2",
+      ". «",
+      "4 - ‘ pe",
+      ".",
+      "~a *. git ial»",
+      ". ae nea",
+      "F",
+      "— ee Sa",
+      "2",
+      "—",
+      "Ls",
+      "‘",
+      "¢",
+      "« ——_—— = os —=",
+      "et ee ae ee en on ee a ae ae a ee a ee — r\"",
+      "= 2 —_ = =",
+      "=e .« P",
+      "a",
+      "= a m",
+      "1X M-Carame Ti —/j A | on * ~ llark ' = : . {pa : i s. # q P Le, / 7 ey £0 @ — §F { .,UUU SY Ts i",
+      "70% a",
+      "=f",
+      "mo SS rm",
+      "ee ~",
+      ":",
+      ".",
+      "« al = —_— —_ - — = - — ee eS — —_ - — — _— — ~ — —_ . - ~ - - — = - _ ™ e ~",
+      "= ~~. ~~ “4 j",
+      "t",
+      "°",
+      "2 4",
+      "* '",
+      "'",
+      "ee. , s",
+      ">",
+      "a",
+      "se ia rm | _— ~ =",
+      ". ; i a 7 ey ¢ ;",
+      "| fe SUDTO | em > \" JT) _LItitl i} Vf '",
+      "<3",
+      "‘ ay",
+      "= Jn *",
+      "' ~ ~",
+      ": 2 rn my P",
+      "Ps _ iw fi ~ ‘ ~ ©. _ a YS",
+      "Se, ae asn: / RN",
+      "o 2",
+      "2 x",
+      "tn",
+      "aie",
+      "me",
+      "‘ ] nN",
+      "a? 4",
+      "s Saye — oe ee ee oe ee oe ee oN SE See Gee es ee gee\" ai ee eee ee. Sew dem th en",
+      "Pg — SS os a oe ow koe om oe see eee ce nee",
+      "+ © 6",
+      "et re | < As ’, ‘1 ioe . 5 8 4 ‘ # x!",
+      "at Nie baie _iee . 4 * Nag Va es Sia",
+      "iy",
+      "Pea a oo ere 5 mi Weer (Meet Aes al is, . y =",
+      "tame ashe owed es",
+      "ie : f .",
+      "? - ~ a et \\",
+      "i Pry Lana a RAD eel Scr oe eee a rat . : } .",
+      "otha ninth Sage ee :"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "M-Caramel Black Tea",
+        "unitprice": "@28,000",
+        "cnt": "1X",
+        "price": "28,000",
+        "sub": [
+          {
+            "nm": "70%"
+          },
+          {
+            "nm": "Less Ice"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "28,000",
+        "tax_price": "0"
+      },
+      "total": {
+        "total_price": "28,000",
+        "cashprice": "28,000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "L",
+      "a.",
+      "~",
+      "~ L n",
+      "pussssssscesssnsscSSccuSSeessssenssceuscenens",
+      "{BBQ Chicken 41,000",
+      "‘ ae °",
+      "G , = TEMS 41,000 410",
+      "Pay Cas pst®*?”* \"Sen neecney, ae",
+      "y we ee",
+      "J oa “",
+      "a pe ie ee"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "{BBQ Chicken",
+          "price": "41,000"
+        },
+        {
+          "nm": "G , TEMS",
+          "price": "410",
+          "unitprice": "41,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "BBQ Chicken",
+        "cnt": "1",
+        "price": "41,000",
+        "sub": {
+          "nm": "Sedang",
+          "cnt": "1",
+          "price": "0"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "41,000"
+      },
+      "total": {
+        "total_price": "41,000",
+        "cashprice": "50.000",
+        "changeprice": ":9,000",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ee RSA Ot et ee EER es ee ak Oe er ce et a te etc we ee Rg OSG an ee nay a Oe a es OL IRD a eR ree net et DO Fan Mer _¥@ IN a. AOR oe + IT OREO ill agree —— ek a oe” os DE ERI x PaaS ~~ Ge",
+      "ete h Op ee nie aes hae We ott br A ae OU tne gd sane” ky PTO ae ny Bi, Pal",
+      "5, cee oo iw ht LEN pak SEF en IS RAN ee TE poet ee thee tie Se Oy mee, ae eer ee “¢ A of PAF Ue sth aS Le alts Fade Sipe facks AP oy BOS be Fea ora = Lae my oe ak RIS SOE Lees ca aie he",
+      "ee RE, Wi Sif Bi 5",
+      "maa eg, eae Ke Seta: 0k 9p",
+      "‘i Cee are Ann ah Ae a ne ey ee be -es",
+      "e",
+      ": ae f PY ae ie oe",
+      "eiWT on aS, DELLA ‘ SOE ae",
+      "Tet",
+      "ee P OR ad",
+      "ars 2 ene Pi al",
+      "< - $e . + Din pg es",
+      "#3 ae a Pes, » Ee.",
+      "~o op ee",
+      "— ae Pits eee aS ES “ , Or : i 5. Ph ee A ake ae pare",
+      "a — Aco aan ee y te 7 erties Se rie",
+      "Pee ?",
+      "We Meee a» q , ame 4-3 ee t a tote cia f E43 a Se 7?",
+      ": fs Sages Ae see tons Irs iste Ses cos Sh aM Me Sie ee ont See ee es pate a Be! ay",
+      "1 =. m PP.",
+      "> ; ged oe _— ae - €: 31 i |",
+      ".",
+      "F",
+      "’",
+      "- } id an po oe cs",
+      "& . PRS re i) aS \\ Tam WES",
+      "2 - 2S oS 3S Peete EPR -=s ca res i af ii ity uh ee Vvite as 4 i Pre ee ee eee suet een oa + a pe sash &.- Fe:",
+      "Pca",
+      "ie si eer gs ee =",
+      ": a",
+      "Mee hs. loge = Sw mo",
+      "Aeon Rr os oo8 paps"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "LE MINERAL",
+        "cnt": "1.00",
+        "price": "8,000"
+      },
+      "sub_total": {
+        "subtotal_price": "7,273",
+        "tax_price": "727"
+      },
+      "total": {
+        "total_price": "8,000",
+        "cashprice": "8,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "thy 7 Je",
+      "1 OREO GREEN TEA SPREAD 52,000",
+      "| WHITE CHOCO BANANA SPREAD 52.000",
+      "TOTAL 123,000",
+      "CARD 123, 00",
+      "Vee °",
+      "ee ."
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "OREO GREEN TEA SPREAD",
+          "cnt": "1",
+          "price": "52,000"
+        },
+        {
+          "nm": "WHITE CHOCO BANANA SPREAD",
+          "price": "52.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "123,000",
+        "creditcardprice": "00"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "POTATO SAUSAGE BREAD",
+          "cnt": "1",
+          "price": "19,000"
+        },
+        {
+          "nm": "OREO GREEN TEA SPREAD",
+          "cnt": "1",
+          "price": "52,000"
+        },
+        {
+          "nm": "WHITE CHOCO BANANA SPREAD",
+          "cnt": "1",
+          "price": "52,000"
+        }
+      ],
+      "total": {
+        "total_price": "123,000",
+        "creditcardprice": "123,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "of",
+      "tt,",
+      "‘ha",
+      "rr",
+      "7",
+      ".",
+      "ee oe ee ere ee ee oe — -~ . “tg",
+      "ea",
+      "~ er",
+      ": “he Gt oa",
+      "| 4 mut mii | wy"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Choco Devil",
+        "cnt": "4",
+        "discountprice": "-9,545",
+        "price": "63,636"
+      },
+      "sub_total": {
+        "subtotal_price": "63,636",
+        "discount_price": "-9,545",
+        "tax_price": "5,409"
+      },
+      "total": {
+        "total_price": "59,500",
+        "cashprice": "100,000",
+        "changeprice": "40,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "eecmemrere, meeseeeeme eK. a eeeemmemees Pe) mem = = 6 MIKA AHOUNT 1X §=DISC 3) =TALAM KECIL ITEH UNGU @0 6500 -40.000, ~7,800 19,500 0 eet Sans Ree meee ne",
+      "Tee eee wee = 6SUBTOTAL TOTAL 4.00xITEHs 11,700 11,700 BPRS rs sea, as",
+      "eee )=CHANGE 8,300 xa"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {
+        "discount_price": "0"
+      },
+      "total": {
+        "total_price": "11,700",
+        "changeprice": "8,300"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "TALAM UNGU",
+          "unitprice": "@6500",
+          "cnt": "3X",
+          "discountprice": "-7,800",
+          "price": "19,500"
+        },
+        {
+          "nm": "MIKA KECIL",
+          "unitprice": "@0",
+          "cnt": "1X",
+          "price": "0"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "11,700"
+      },
+      "total": {
+        "total_price": "11,700",
+        "cashprice": "20,000",
+        "changeprice": "8,300",
+        "menuqty_cnt": "4.00xITEMs"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Sen eet kt » \\",
+      "a",
+      "1 Tahu Ikan Oma Giok 20, 000",
+      "TOTAL 20, 000",
+      "CASH 20. 000",
+      "CHANGED 0",
+      "—_",
+      "eee :"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Tahu Ikan Oma Giok",
+          "cnt": "1",
+          "price": "20,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "20.000",
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Tahu Ikan Oma Giok",
+        "cnt": "1",
+        "price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "20,000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "a",
+      "me 62 = = Serbu 1 40, 000",
+      "~ 2 Choco Peanut Bread 20. 000",
+      "pers",
+      "aeeaai Sc eee. ST ar ro cone er ma = re Son fon es etre",
+      "a",
+      "? |e\"",
+      "|",
+      "CHANGED 0"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "me 62 Serbu",
+          "cnt": "1",
+          "price": "40,000"
+        },
+        {
+          "nm": "~ 2 Choco Peanut Bread",
+          "price": "20.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Serbu 1",
+          "cnt": "2",
+          "price": "40.000"
+        },
+        {
+          "nm": "Choco Peanut Bread",
+          "cnt": "2",
+          "price": "20.000"
+        }
+      ],
+      "total": {
+        "total_price": "60.000",
+        "cashprice": "60.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "? . 1! tes és",
+      "Se'I Sapi Sambal Matah ( R ) © 1 20.000 .",
+      "Se'l S-0i Lada Hitam (J) 91 35,000 i",
+      "“Nasi Putih 2 10.000",
+      "Milk Shake Coklat | 16.000",
+      "Subtotal 81.000 &",
+      "PB 1 10% 8.100 3",
+      "fatal = 89.100 |",
+      "Kartu 89.100",
+      "Kemba | i 0",
+      "> -«"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "“Nasi Putih",
+          "cnt": "2",
+          "price": "10.000"
+        },
+        {
+          "nm": "Milk Shake Coklat",
+          "price": "16.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "81.000",
+        "tax_price": "3"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Se'I Sapi Sambal Matah ( R )",
+          "cnt": "1",
+          "price": "20.000"
+        },
+        {
+          "nm": "Se'I Sapi Lada Hitam (J)",
+          "cnt": "1",
+          "price": "35.000"
+        },
+        {
+          "nm": "Nasi Putih",
+          "cnt": "2",
+          "price": "10.000"
+        },
+        {
+          "nm": "Milk Shake Coklat",
+          "cnt": "1",
+          "price": "16.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "81.000",
+        "tax_price": "8.100"
+      },
+      "total": {
+        "total_price": "89.100",
+        "changeprice": "0",
+        "creditcardprice": "89.100"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Pears 1B Lee Y Bc",
+      ".",
+      "“ & < \" is 3 . 4,",
+      "“. ha",
+      ",",
+      "|",
+      "; ; ;",
+      ".",
+      "BA, atc 4 oe",
+      "48 Lak",
+      "’",
+      "iris",
+      "aes ~ * ral 23 x",
+      "A A: OO OO A A SO TS PN Ra DM A Sa SO Me i Md me en oN cn",
+      "ES KOPT SUSU 472,000",
+      "be rig WARY; + 5 SS eS AS as A OS NS A a A OS Pe | Ne OR ne is a i as ds Oe ws",
+      ";",
+      "ik co sit: f pe Total 0 a 72.000 ‘",
+      "it\".",
+      "oe *.",
+      "~",
+      "= cS Sin ‘ ie 72.000",
+      "eee de",
+      "aA. ie hy 4",
+      "Tb vy.",
+      "te ee)",
+      "iy 4",
+      "4 my ra ae",
+      ";",
+      "7% f f oi Yes",
+      "- Bas",
+      "‘) i",
+      "i"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ES KOPT SUSU",
+          "price": "472,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "72.000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "ES KOPI SUSU",
+        "cnt": "4",
+        "price": "72.000"
+      },
+      "total": {
+        "total_price": "72.000",
+        "changeprice": "0",
+        "emoneyprice": "72.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "a 1 MINERAL 600 ML 7/27",
+      "ies 1 BULGOGI RICE R 33,636",
+      "os Subtotal 41,364",
+      "ee Tax 4,136",
+      "pet",
+      "Total 45,500",
+      "ee",
+      "ce Cash CHANGE -4,500"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ies 1 BULGOGI RICE R",
+          "price": "33,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "41,364",
+        "tax_price": "4,136"
+      },
+      "total": {
+        "total_price": "45,500",
+        "changeprice": "-4,500"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "MINERAL 600 ML",
+          "cnt": "1",
+          "price": "7,727"
+        },
+        {
+          "nm": "BULGOGI RICE R",
+          "cnt": "1",
+          "price": "33,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "41,364",
+        "tax_price": "4,136"
+      },
+      "total": {
+        "total_price": "45,500",
+        "cashprice": "50,000",
+        "changeprice": "-4,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "»",
+      "’ re om rt 4",
+      ", J",
+      "\\ pie",
+      "a re y\" 7",
+      "a",
+      "ey - . - aed",
+      "=",
+      "— Arem Arem -",
+      "eee",
+      "se 2x 812.000 24.000",
+      "ee eptetke| : 12.000 Fates",
+      "cee ees fs Tax (10.0%) Rp 3.600 ie abt",
+      "asp saeeieg ~---------~---------- ee",
+      "‘wnitereegee, Total Rp 39.600 |",
+      "Bay ted 7 WT ae Sark",
+      "ot OR Ree Saye",
+      "ae"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "se",
+          "cnt": "2x",
+          "price": "24.000",
+          "unitprice": "812.000"
+        }
+      ],
+      "sub_total": {
+        "tax_price": "3.600"
+      },
+      "total": {
+        "total_price": "39.600"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Arem Arem",
+          "unitprice": "@ 12.000",
+          "cnt": "2 x",
+          "price": "24.000"
+        },
+        {
+          "nm": "Kroket",
+          "unitprice": "@ 12.000",
+          "cnt": "1 x",
+          "price": "12.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "Rp 36.000",
+        "tax_price": "Rp 3.600"
+      },
+      "total": {
+        "total_price": "Rp 39.600",
+        "emoneyprice": "Rp 39.600"
+      }
+    }
+  },
+  {
+    "lines": [
+      "I hee er 2",
+      ",",
+      "sa x oe eee a ? er",
+      "- 3 A ee",
+      ". | PES Bil 2 tor yk oer re a.",
+      "ae ae J age a ae 4 in",
+      ": ie",
+      "+, a 7",
+      "ra",
+      "7",
+      "= Pee. gree: we yd",
+      "s ye ee es 5 Pri, ay",
+      "> > 5 pee. > at:",
+      ":",
+      "=\" Se",
+      "aaa | oF an PEs ihe",
+      "ving",
+      "4 or cet. POF x 5",
+      "ee",
+      "see =",
+      "zg “a eee",
+      ":",
+      "ae a",
+      "es",
+      "see alte “ oo ae —",
+      "- Sa aerate -",
+      ":",
+      "ae fe ed nen ed at, Se pe ey Fog Vg tte me ber.",
+      "sis Sein EO se GES a nee te fe",
+      ";",
+      ": -s eo Oe a a i ne abt + es ° oF o",
+      "Ait S| , ae ee ee - 2a je poy",
+      "~ Soa es eT i eg",
+      "Goin meee ; Ge HOI nae ge en",
+      "BAAN. Seong wa",
+      "nee Mita ? uiiag | .| 2 EE Sg ge haar = RESON",
+      "ee Ee gM GE ce Oa",
+      ">",
+      "eee ees eS gE om ne sim = eee",
+      "Feo he A earns, TE ence eee eee cae: ane sane coe ne as ns OD Ran mes Suns ates ter Se te GO Woe. KO co wn Nas meee ws Ss ote at mite > Saree",
+      "eee S a aere Soe 6s wy aw PS ee Gor: agt” eee te So Fe aii aie",
+      "7 he Sees ea ‘",
+      "a",
+      "+ ian ate BS - ee cs OW te nea. sc Y ee ae en? x ee oD if Fad ghey LOLA ee) ae ig pi F Nc lO o ee ee AP La 45s: Pgs pee wide Sea",
+      "TS Bay CLE e e § ge” mT ey ee Sokal r r % aie PA ye roses oe ee an — ae he ifs ites re Se",
+      "o eee «} ~ nx sia",
+      "Sele Seta 4",
+      "© ALD",
+      "aon AEP SIOTS gayle a aay PEEP OEE",
+      "2 ae ee ~=Pepenero Paste see ree",
+      "gle phe o et eens eon me FDS,",
+      "a pe aie wm BA a re a a a a F oo cae, ot",
+      "aa a ae pee — Subtota p 04. ee eee e. ng ree",
+      "be Poe poeta",
+      "igi Tax (10.0%) . Rp 5.400 ° pee ‘< ree” ae ert",
+      "Cate .",
+      "Fras’ #3 ,",
+      "4 (Oo oe a os ess as te Be pass re ce a ee erg BEE gg Pe",
+      "A go",
+      "pe A",
+      ": pee Total Rp 59.400 oS",
+      "Or",
+      "fu i",
+      ":",
+      ", cxo0 (eset amt sans Weed arm O80 SRS OO0 AD NOS SEN ene ane Aint atte Onl AAO Os ES MRS wane dem cles akin eden WER ten mem <end ED nhs",
+      ":",
+      "4",
+      "ae",
+      "J Cash # Rp p 100.000 10U. :",
+      "Change Rp 40.600",
+      "ees ees sa ee ee OO eS OS a POY IY OS OR ON YO NOY CR RO SOS RO SO Nl",
+      "."
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {
+        "tax_price": "5.400"
+      },
+      "total": {
+        "total_price": "59.400",
+        "cashprice": "100.000",
+        "changeprice": "40.600"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Arem Arem",
+          "unitprice": "12.000",
+          "cnt": "2",
+          "price": "24.000"
+        },
+        {
+          "nm": "Pepenero Pastel",
+          "unitprice": "15.000",
+          "cnt": "2",
+          "price": "30.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "Rp 54.000",
+        "tax_price": "Rp 5.400"
+      },
+      "total": {
+        "total_price": "Rp 59.400",
+        "cashprice": "Rp 100.000",
+        "changeprice": "Rp 40.600"
+      }
+    }
+  },
+  {
+    "lines": [
+      "s",
+      "~ in",
+      "rd |",
+      "5 .",
+      "a i ata",
+      "“ =) I",
+      "-",
+      "Tie",
+      "7)",
+      "’",
+      "© a",
+      "—.",
+      "P _— 7",
+      "ar",
+      "ae.",
+      "t_",
+      "Sa",
+      "a",
+      "+",
+      "i",
+      ";",
+      "i",
+      "f \\ 2",
+      "4 nt bd",
+      "a OE ayn",
+      "—",
+      "4 a aa fT",
+      "|",
+      "ae, ee oe",
+      "»",
+      "ft",
+      "eS “+ ee",
+      "inet",
+      "2m ? el a ; , ice ed - : a M",
+      ";",
+      ":",
+      "' : = Ga 2 \" hl = 7 = ii",
+      "7 4",
+      "=s4 re a gr | Th - oe",
+      "’ 53",
+      "- 4, x s",
+      "I",
+      "-",
+      "3 en",
+      "4“; 5 — —",
+      "‘el a",
+      "_",
+      "= i",
+      ";",
+      ";",
+      "ip. 5",
+      "f, ‘ — fe 3",
+      "7 ¢ \"a ¥e _—s",
+      "- 7 =",
+      "=",
+      "a a = aa cs",
+      ": = 4 J il .",
+      "‘ -",
+      "e a ry ~ re =a",
+      "r (a",
+      "- ie .",
+      "fee ~ e",
+      "hd if if — oo y a J",
+      ".",
+      "fj",
+      "aa - a “i — a add",
+      ";",
+      "i. re a : a Si Seka coy Tae",
+      "i]",
+      ": hs",
+      "Be > ors - A . ey “She",
+      "i",
+      "» ao",
+      "j —_.",
+      "a fi",
+      "!",
+      "a"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "TT",
+        "unitprice": "20,000",
+        "cnt": "1",
+        "price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "100,000",
+        "changeprice": "80,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "LEMONADE 1 x 20,000 1602 20.000 oe a BG",
+      "20.000 Lee",
+      "es SUB TOTAL aes",
+      "GRAND TOTAL 20,900 tae",
+      "CASHIDR 100,000 : vee",
+      "_",
+      "ae oo",
+      "aE CHANGE DUE ~ 80,000"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "20,900",
+        "changeprice": "80,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "LEMONADE 16OZ",
+        "unitprice": "20,000",
+        "cnt": "1",
+        "price": "20,000"
+      },
+      "sub_total": {
+        "subtotal_price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "100,000",
+        "changeprice": "80.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "!",
+      ":",
+      "e\\' '",
+      "=",
+      "hear or =“? ‘¢ &®> a os nie"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "beef C roll 3pcs",
+          "unitprice": "10,000",
+          "cnt": "1",
+          "price": "10,000"
+        },
+        {
+          "nm": "kaya bred",
+          "unitprice": "15,000",
+          "cnt": "1",
+          "price": "15,000"
+        }
+      ],
+      "total": {
+        "total_price": "25,000",
+        "cashprice": "100,000",
+        "changeprice": "75,000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "1 GRAIh CROQUE MONSIEUR 17,000",
+      "TAL 42,500",
+      "50,000",
+      "."
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "GRAIh CROQUE MONSIEUR",
+          "cnt": "1",
+          "price": "17,000"
+        },
+        {
+          "nm": "TAL",
+          "price": "42,500"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "FUTAMI 17 GREEN TEA (CLAS",
+          "cnt": "1",
+          "price": "12,500"
+        },
+        {
+          "nm": "EGG TART",
+          "cnt": "1",
+          "price": "13,000"
+        },
+        {
+          "nm": "GRAIN CROQUE MONSIEUR",
+          "cnt": "1",
+          "price": "17,000"
+        }
+      ],
+      "total": {
+        "total_price": "42,500",
+        "cashprice": "50,000",
+        "changeprice": "7,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ni Pant At Ley OS Os",
+      "_",
+      ":",
+      "‘. pe,",
+      "-. ind hewn) td x",
+      "~",
+      "ee",
+      "é",
+      "i",
+      "“y ae",
+      "=",
+      "a LT NT ries ote Wateaed horas Bon lS izes erie ha aj! Atte Rants lf) SS 3 page | I 2 eee area NS > Ne '",
+      "“ive ,",
+      "eA este Me ie ps es *hecoet",
+      "é- 3 ae) i",
+      "he art UE pais MAL) Wiel “S Rap a pa, ee - ; oe 1 ieee an . :",
+      "x Rand, oy4 ee tancatvebik al re DP al 5 me bcs Tay are Wa ROG Reet I Tyee oe ei S nA fee Leo Lieto SETANS) Se lols 4 .* Pc ST lng a alu aatixet ; _ TARAS nice te Osta os: eye : ; ?",
+      "ae and ‘, ye — . PAS",
+      "Pee Gere Stee Ti i oe “Nhe eet aoe) Troi ae ap ged, aie te al sae ein a VS >A On me at wna Polvo. frm A 8 cent WARE TN hay oy, Reg ee a Sat io oe | Cres i] i HSN Poet ail i ee mg ',, é =e ~ oe ements Vas <a AS ea i ey",
+      "bert Bit Sit axe Boaecers Shoe ada meee unr eae POPE Le= sans ad RSS Ble aa * hie Boe > actos, isibr ahr NAT ie NS ies a SY Bet hha Bi Sey aad deme 34 <* toad yates ce Cn oaks ot at ees an tee zy, SAIN eel gaye es Ses Peat avs s sare » ‘ie ~ iy “s aw pte ao 5 Sey tes ir ad . a ee fn tie AX eee SE",
+      "me) We” Ma) th ere ) ery ee ea Sie si Cen i i el 9 a i",
+      "ee Solis Nie Nahas ipa ae SaaS ely ess . US TS aS sect Rint ae",
+      "Arai ces toy hye corsage Wee DE rar Ee get healed tae Lesttin a” ia. GARD, sfc AEA th ~ > ia ae OP ra",
+      "pee Bart HS on tetas ©",
+      "Ce m EAN eae Set ites mee eitetss > pee tt Sw | ee : HE D7 ge OR St ea er, 5 ag aN ratte yh See : aa pl AN tenn? 3 At =) ae “a",
+      "© AEST el DS AEE ee aR em ee",
+      "+ nt pease, “Ly",
+      "ty al Aa ee ere :",
+      "HS) 9 aay {p-~ + ea fa",
+      "> -",
+      "eS Le",
+      "Sandee of, ee ee 1oa > =)",
+      "renee ate \"",
+      "aaa 'g) Cap Cys ore rere a at : Say a P",
+      "AF me io Cee?",
+      "oh |",
+      "<",
+      "‘",
+      ".",
+      "i",
+      "a,",
+      ". 3",
+      "a",
+      "; 4 '",
+      "y",
+      ",",
+      "es",
+      "f",
+      "ean",
+      "E",
+      "*",
+      "“",
+      "1 * ae ae",
+      "t)? 2 “ES",
+      "oes! .",
+      "Sa ee AL st ,",
+      ". SRE es",
+      "Ve",
+      "5 3 Ut, 2a Se Oe .",
+      "at ae",
+      "é wee ENS",
+      ":",
+      ";",
+      "5 do ett wn",
+      "fon Ss 7 a4 oe (eon",
+      "iz",
+      "Se TIA,",
+      "0 ; .",
+      ".",
+      "i ,",
+      "veh eon ge",
+      ";",
+      "a ~ 35 .",
+      "\\",
+      "‘",
+      "‘Sa ee",
+      "<j +1 “ ae] “",
+      "7",
+      "By",
+      "fo",
+      "cot) eee",
+      "s es ae taf",
+      "ron",
+      "a) « el a +",
+      ": ’ - a a Te",
+      "-",
+      "«",
+      "e",
+      "‘ :",
+      ":",
+      "SO +3 <r i",
+      "eke ae }",
+      "my wee es f",
+      "i Ree it",
+      "else i !",
+      "fant,",
+      "7",
+      "jm ane",
+      "———eeE",
+      "> i : t",
+      "ln ry tetanic Sree les rat eon es",
+      "wr",
+      "rest or ic eS LC pe Folly aT i oy yLh AS A Gy a weal tle Sa Dee",
+      ":",
+      "- Ss",
+      ".",
+      "“sr meer :",
+      "TMi pear ane ern Wea) uae ets ine aa j ,",
+      "Baitang are kaa er tre eee: ser rota | Bie tr ie, eee eB eee fod ; rt",
+      "crip eas ih yt r *<",
+      "ht Sones oh AR bene cals “",
+      "= Jay ns — . - VES",
+      "1 CSCS 7",
+      "ry",
+      "SS",
+      "wwe ees eee eee aes",
+      "eae",
+      "Beacies. ee",
+      "|",
+      "eT Eh i,",
+      ";",
+      "1,5 ) a",
+      "| 0% f",
+      "——— a a a i A a A St a a a — =e oe",
+      "—_— =",
+      "—",
+      "ee —— — —_",
+      "eet ae ee — y",
+      "¥",
+      "Pe —",
+      "bat 5",
+      "aT st | F : ‘> -~ i a ae",
+      "i",
+      "Gun | Na 9 j",
+      "— on ome 2s",
+      "ek on ee ae Oey es See ees es — ee aoe —— ome —— = =F =e wanes —— ee Gee | =e,",
+      "aa a Ne —— om — omnes coe",
+      "es ee — =e oo",
+      "epee a Oe — ‘ ae — a",
+      "ae OS a",
+      "-",
+      "wane",
+      "— Ge cee et eee ew —= =<8",
+      "ee = — cca",
+      "—",
+      "en —_ ns ae i",
+      ";",
+      "a",
+      ".",
+      ":",
+      "rar",
+      "ae ts A Aa =",
+      "are by",
+      "4) > ———",
+      "wa See Aes bi",
+      "-* a. wa. PS",
+      "| .",
+      "re",
+      "t ‘, pe | et eee < L",
+      "Tesao er? axe {",
+      "-",
+      "A",
+      "r* 4 at",
+      "rats",
+      "ny",
+      "f, 3",
+      "“",
+      "~ j"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "JAMUR",
+          "cnt": "2",
+          "price": "10,000"
+        },
+        {
+          "nm": "TAHU",
+          "cnt": "1",
+          "price": "5,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "15,000",
+        "tax_price": "1,500"
+      },
+      "total": {
+        "total_price": "16,500",
+        "cashprice": "20,000",
+        "changeprice": "3,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "1 Mango lemon Tea -—S—=«RD29,090",
+      "1 Sliders Set Rp113 ,636",
+      "1 Chicken Vege Rice Bow] Rp86 , 363",
+      "1 Discount BCA 15% -Rp34 363",
+      "Net Total: Rp194,726",
+      "Srv Ch Rp9 , 736",
+      "TAX Rp20 , 446",
+      "TOTAL: Rp224,908",
+      "_— °° # .. ees",
+      "we"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Sliders Set",
+          "cnt": "1",
+          "price": "Rp113,636"
+        },
+        {
+          "nm": "Chicken Vege Rice Bow]",
+          "cnt": "1",
+          "price": "Rp86,363",
+          "discountprice": "363"
+        }
+      ],
+      "sub_total": {
+        "tax_price": "Rp20,446"
+      },
+      "total": {
+        "total_price": "Rp224,908"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Mango Lemon Tea",
+          "cnt": "1",
+          "price": "Rp 29,090"
+        },
+        {
+          "nm": "Sliders Set",
+          "cnt": "1",
+          "price": "Rp 113,636"
+        },
+        {
+          "nm": "Chicken Vege Rice Bowl",
+          "cnt": "1",
+          "price": "Rp 86,363"
+        },
+        {
+          "nm": "Discount BCA 15%",
+          "cnt": "1",
+          "price": "-Rp 34,363"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "Rp 194,726",
+        "service_price": "Rp 9,736",
+        "tax_price": "Rp 20,446"
+      },
+      "total": {
+        "total_price": "Rp 224,908",
+        "creditcardprice": "Rp 224,908"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ian ‘ ’ - AOMn Ar",
+      "4",
+      "a!",
+      ";",
+      "-",
+      "4 ye = et ee",
+      "p es =~) 6S | - eer.",
+      "y",
+      "SURTOTA! EE SEN",
+      "PE 28.008",
+      "ba",
+      "mee ge",
+      "— nt | ar a oe a oe . te",
+      "BCA Card 308,060",
+      "SEC eae perk",
+      "SmeSS SSH HSH R See tots",
+      "eee --- :",
+      "Lee iow en pee we 7 .",
+      "Pha",
+      "Beer na Ves ea Non coat tir"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "PE",
+          "price": "28.008"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "creditcardprice": "308,060"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "RedVelvet Nutella",
+        "cnt": "1",
+        "price": "280,000",
+        "sub": [
+          {
+            "nm": "Free Mini Candle",
+            "cnt": ".5"
+          },
+          {
+            "nm": "Large Box",
+            "cnt": "1"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "280,000",
+        "tax_price": "28,000"
+      },
+      "total": {
+        "total_price": "308,000",
+        "creditcardprice": "308,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Ps HMRI SISISIEI CHOI tototetesetekesessepe yg",
+      "te!",
+      "San,",
+      ",",
+      ".",
+      "ey"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "BUBBLE GUM",
+        "cnt": "1",
+        "price": "18,182"
+      },
+      "sub_total": {
+        "subtotal_price": "18,182",
+        "tax_price": "1,818"
+      },
+      "total": {
+        "total_price": "20.000",
+        "cashprice": "20.000",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ee",
+      ".----",
+      "|",
+      "1 CHOCO CUSTARD PASTRY 12,000 9 ,000",
+      "~ 1 ae cr 1 \\ 1 MILK REAL SAUSAGE HAM t PASTRY CHEESE HE ESE BREAD FLAT ROLL INSIDE BREAD BREAU 80,900 20 13,500 15,000 ,000",
+      "~ TOTAL 100 ,000",
+      "CASH CHANGE 19,500",
+      "ae",
+      "Ee",
+      "Ba : 7",
+      ". a os a oe"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "CHOCO CUSTARD PASTRY",
+          "cnt": "1",
+          "price": "9,000",
+          "unitprice": "12,000"
+        },
+        {
+          "nm": "~ 1 ae cr 1 \\ 1 MILK REAL SAUSAGE HAM t PASTRY CHEESE HE ESE BREAD FLAT ROLL INSIDE BREAD BREAU",
+          "cnt": "20",
+          "price": "15,000,000",
+          "unitprice": "13,500"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "100,000",
+        "changeprice": "19,500"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "PAIN AU CHOCOLATE",
+          "cnt": "1",
+          "price": "11,000"
+        },
+        {
+          "nm": "CHOCO CUSTARD PASTRY",
+          "cnt": "1",
+          "price": "12,000"
+        },
+        {
+          "nm": "MILK PASTRY ROLL",
+          "cnt": "1",
+          "price": "9,000"
+        },
+        {
+          "nm": "REAL CHEESE INSIDE BREAD",
+          "cnt": "1",
+          "price": "13,500"
+        },
+        {
+          "nm": "SAUSAGE BREAD",
+          "cnt": "1",
+          "price": "15,000"
+        },
+        {
+          "nm": "HAM CHEESE FLAT BREAD",
+          "cnt": "1",
+          "price": "20,000"
+        }
+      ],
+      "total": {
+        "total_price": "80,500",
+        "cashprice": "100,000",
+        "changeprice": "19,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Me]",
+      "jy",
+      ": ym 9",
+      "iy ¢",
+      "ae",
+      "6 P",
+      "oy i",
+      ", 4",
+      "-",
+      "§> - e",
+      "ot AB oat",
+      "y",
+      "- eee ou",
+      "i eh Be ae ,",
+      "ry a",
+      "alas } oh",
+      "74 cali O) heat f",
+      "Y",
+      "See ae",
+      "Pi imi 4",
+      "Ae . “?",
+      ";",
+      "‘",
+      "1",
+      "ged",
+      "i",
+      "(a 7",
+      "j",
+      "\" -",
+      "Ae",
+      ": Mr,",
+      "seigitd",
+      "é",
+      "4",
+      ",",
+      ";",
+      "4 > -",
+      ".",
+      ": o5",
+      "- -",
+      "°",
+      "i",
+      ">",
+      "=",
+      "~ yo .",
+      "|",
+      "J",
+      ". “~ sus ¢ .",
+      "i. :",
+      "=e",
+      "i - ,",
+      ":",
+      "on | ’ ‘ - rm. 4 4 Sede",
+      ". 5",
+      "a",
+      "P= : . ri >. ~ >",
+      "ay ’ 7% , ©) Poe bee 2 of = * 2 - ."
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Sop Sui Jiao",
+          "cnt": "1Prs",
+          "price": "33,000"
+        },
+        {
+          "nm": "Ha Kaou Udng",
+          "cnt": "1Prs",
+          "price": "28,000"
+        },
+        {
+          "nm": "Sio May Kpting",
+          "cnt": "1Prs",
+          "price": "23,500"
+        },
+        {
+          "nm": "Siomay Kmbinasi",
+          "cnt": "1Prs",
+          "price": "23,000"
+        },
+        {
+          "nm": "Leng Hong Kien",
+          "cnt": "1Prs",
+          "price": "30,000"
+        },
+        {
+          "nm": "Mie Trsi Kgkung",
+          "cnt": "1Prs",
+          "price": "35,500"
+        },
+        {
+          "nm": "Es Teh Tawar",
+          "cnt": "1Gls",
+          "price": "7,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "180,000",
+        "service_price": "9,000",
+        "tax_price": "18,900"
+      },
+      "total": {
+        "total_price": "207,900",
+        "menutype_cnt": "7",
+        "menuqty_cnt": "7"
+      }
+    }
+  },
+  {
+    "lines": [
+      ". aera ee BREE ean |",
+      "‘ Dy f gs BBS Vere: ket ae DRUNR Ae Opi iy E ait # ae eee” Ts wy Fee fig ee 0 any PG. Bald ay! A OB $",
+      "4",
+      "x",
+      "4)\"Es fg Mee: (3",
+      ":",
+      "te: Ws slaw A :",
+      "ke ste) Ci ya 4, *",
+      ":",
+      "ai.” Oey rt ag eas See < ¥ ¢¥ ‘",
+      "wy tal ae *",
+      "one ‘RAG. At ‘y te a ys Oe Ci",
+      ";",
+      "vf 4 Wy POA :% dy",
+      "Pett, Maa a a, f",
+      "|",
+      "Ae 4 4 te 7 Se MANORS te rsa Sp wi 4",
+      "2 YE EP ee ey YAtLar",
+      "4.000 : > } % “<\\ co | uP y Pa SAS Nata",
+      ")",
+      "— at aa",
+      "AYAM -",
+      "¥",
+      "i. =f 4 i * '",
+      ")",
+      ",",
+      "how |",
+      "¥ : we |",
+      ":"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "NASI MERAH/PUTIH",
+          "unitprice": "5.000",
+          "cnt": "1x",
+          "price": "5.000"
+        },
+        {
+          "nm": "SAYUR",
+          "unitprice": "4.000",
+          "cnt": "2x",
+          "price": "8.000"
+        },
+        {
+          "nm": "KERUPUK/SAMBEL",
+          "unitprice": "2.000",
+          "cnt": "1x",
+          "price": "2.000"
+        },
+        {
+          "nm": "AYAM",
+          "unitprice": "14.000",
+          "cnt": "1x",
+          "price": "14.000"
+        },
+        {
+          "nm": "MINUMAN KEMASAN/REFILL",
+          "unitprice": "6.000",
+          "cnt": "1x",
+          "price": "6.000"
+        }
+      ],
+      "total": {
+        "total_price": "Rp. 35.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "so",
+      "a> te ? Put y i. Pte ’ ee = aes . Pet",
+      "ea. a “$ - r - oeume aiz late 4 shel ; at rep ee at i? eae Pee Ne fe eis) = “a oie a ad ‘ ren rs ys , *, *) ea he > ese, eee RR! ee ml oa }",
+      "peta Tee es fact = ane . I . ? - Ae, ek Oe *) Rey ELEY aa % 7 el Pr) ec a “ad Nea “e em anes",
+      "G2 then Ate. 7 % - beet Py x wan Bee SSS ee * (eee His d",
+      "bee > terrae om ~ af ~ 2; br, ere tah. ey xP, ‘ ety otal tee all oe re aS ages a Fed Pe aee t coll eve } Sa ca Fe",
+      "os oar Er a",
+      "F _ ee he",
+      "WAR Soo ee, Ge :",
+      "Sats Fare Osan due M Fae ORS up +e el nTSy ite = a hae Js’ nl a pO esa o he By eas ke cf . 3",
+      "-",
+      "re tA ee tee ban fs Sew a me ee Ps oh Ker PS <a . f :",
+      "iy tak Fe Ea a s Ws [ _— . ae . é rath diane ret 3A eat 3 : rt Fersht } , Pate Lt oe i > an be A ’ vee $ tS at CEA A Sey th in & we ~ 7 44 £ Py A vny vaigey hes",
+      "als ae 3 pa > - ‘ cv aR? 8d 5 : om BET eae Tt CE als eae ; “pe, aire Reread & mire EY Veit te : SORE i?",
+      "Bae ti ats Se fa\" ig - he Seen 5 TO seen. ore, = cy ele oN » rt st ‘ ~ Pie",
+      "MST $, o mae. ra Cy et . .",
+      "ah ite ia : ~ . wr A : i Al",
+      "a mee Seaton ; ¥ we , R ; cosy ri ‘ Se Resi ae ee TEE bin Vd ah * 4 . wat",
+      "; a",
+      "nse Ss ee Tey AR ; > an ; Toy f Dl A gee wey Ay Aes eo see - Taman",
+      "Pile",
+      "ade ie i + PTR, ts Tea jee : ae . = Ratt” oe eB, F y PS Sh es ‘toe ee oe aN me pas a a See eel",
+      "a ; = 2 ™!~ , Pd Sil yr =i atl . a hs eet",
+      "17 b 7 ‘a 2% * + s ( . wae : ae en xt OS! at f oi SS eae Go ce Die - ad + a > Bae . - . » ae] é ager na",
+      "hat = ’ € ‘at aL ae Aes Le - x",
+      "\" ‘ Cite",
+      ", Ad",
+      "‘ i,",
+      ". 4 << ot einer ah la i os. ee) a oa” eS Sug",
+      ": ‘ ; e Ve; £ baste - . —— 2-9 Twa a io? Rae ~ a +> Sy ee",
+      ". : | “7 4 . RB 4 ah Si} ov ‘ A\\-- - a ea SY werk esa Ake eS ? ‘ = > i - N . | 4] ] i ¢ p, « $5 . — be ow . * Tha ne _ “ re te = OF sve +» ah . ee > es x, ay Eg he, | fe ay aN.) mlb, oh > Eee 4 Ab- be mea ba Fe - =¢ a) Py ‘oo Lae, ie ist apm fh Mees Ww ens ? Wah « eae a a ——S a wy Pig a ie mate wert Pas, oat “ 5 ‘ fb Sa wae 4 te: av es mos c,h an Sh -¥ ;",
+      "ec, “. cath: eT at 5 . Beene ora ay FURIE oH oe ees Cee EEA",
+      "et A ; 5 i tice oi fy AF hy Pom 9 % Chace USL we Pee ae = a rath) Pay ee tate trot Sg Py aT eines ad | ofS Ls te aT Sc Ded ho tal eS +2 wd raakee z eae STA te3 ” Oy As ae a EG eee £5? ky a tery: LS “ a > ca A yeaa Se ake ‘« <7 aa pay ab Apex > og oS : ‘oh ben ‘AD igs ae Mine >",
+      "i ‘ Ss y ; ; aes Stintes ; reat Pu Co PS Phere (Peat ie leah. <<, ie a ieee! + .} Gea pi > ee ag Sarees Beto Sip ps Gan im <a oF < SrA is ces eS hy a Fat 4's i, ae Bile eA Aer Oa ® s tar Th oe at he ti sht Bap gies xs Ratner, mt he eae ws rte ree ‘ is “Rata. sy fe See 7 f= aA. a. sind i a a A emt ee AL ep aris rats ie At = ettiecae A fo Ae” va ae sree od coe e ye oh ey eed jaa i ited Wepre eee ee a ~e yey : ye its I~) La pe pe ie = et eerie ig ht aheng a rea en ead st a Ani ss foi mS ; r ae Sam, a Aes oe ae | Flt i ee oa . ’ i a \"i can : . ach ae ‘ep Sard ae wad ae Be) Pee “+ <4 4 oS Ce ei, ae \"i Lye) ‘ ‘",
+      "‘eT eee ~° OP jee ailing ite Seer Warne aoe sab. by te apy at’ in kan rd Pos bad ee i eet ‘ ec rg hes ea ye bee Py een Rape ihm ey 3, Pe ras yeer Rk * ct ob yee er, 4 a FAs ae \\ A ver om ty So as . ion : F) - eo ’ ie . as a oot awe Sch Ee mts Sica 7 b}",
+      "<hy Weetotgevat- 4 £ Sie: ? a eee. red *h Nee ort eS Vesely Me : P 2 st: ar ae",
+      "Z - . Sr eek en of ee tas Vga “ » Bee he ome ee Mihai ‘i i eee oe Aa es : ; ao ; 5 saSiats os =:",
+      ". rt Tamas",
+      "Si",
+      "Pi A, ae > Sear Ane, 4 sf To at ee t Papen & ae: . a",
+      "Ds ‘“ cx +S , . Paik «tre _* lgae PRT OAA Ee st Aer Care ee ST s",
+      "epee Gant a eae eel Salt",
+      ": es be © 22 aa",
+      "RAL we, Ye oS u ! se: Fas",
+      "yo e- ? ans Pe",
+      "aes t a Oe Ly",
+      "tae",
+      ":",
+      "ete ore aries “tre “ Pe BS eo —— Fee ; a NS - fet a 4 eeg? \"",
+      ", t Aone",
+      "J ‘ ‘ 4 \" ( Sex rw eX; aah",
+      "v 7+",
+      "S : ae",
+      "~",
+      "3 ae",
+      "?",
+      "‘ “,",
+      "tory",
+      ". - be a7)",
+      "- eth",
+      "7 ’ ry. Oe.",
+      "Ay",
+      ". . ‘ oa = ow",
+      "ata",
+      "A y",
+      ":",
+      "+ . -.",
+      "a 7 4 , ne ‘Bierce",
+      "> vos",
+      "& ' < he ae Ao",
+      "(Si",
+      ".",
+      "~~! { , ‘>",
+      ", <",
+      ": ‘ <",
+      "‘ ;",
+      "- .",
+      "F 7s",
+      "a *",
+      "me",
+      ":",
+      "J",
+      "I t",
+      "» ¢",
+      ". :",
+      ": Fy ix",
+      "e .",
+      ": . “ : .",
+      "‘7% ‘",
+      "<",
+      "« > ee: zt",
+      ".",
+      "; . ca 4 3 ay",
+      "\"",
+      ", Z AS Aas!)",
+      ": : a",
+      "t I = =",
+      "‘ - . ? rr",
+      ": : 7 4 rn ot",
+      "Rs A",
+      ";",
+      "gine . . J ae",
+      "t",
+      "7 Prom",
+      "P",
+      "big : A",
+      ":",
+      ":",
+      ": S - , ar 3",
+      ": a2\". i",
+      "\"",
+      "‘",
+      "i a",
+      "‘ 7",
+      "= “ . 4 2 Pie! Sa He",
+      "-",
+      "i My",
+      "endl Vay APY",
+      "| ‘eu",
+      ":",
+      "| ‘ : iva S",
+      "“lla Y- \\ tel Nana:",
+      ".",
+      "a :",
+      "oe",
+      "ri =7 J ?",
+      "; : J LU By",
+      ": at",
+      "eae r } | Se eget ee Sc AP a",
+      ". Py ons . a oe s",
+      "Phe igh om, - ae al",
+      ": : eae eae",
+      "x ; ate Ss ee B?",
+      "|",
+      "‘ J ‘ 5 ae i. r ae",
+      ". ¥ Fog",
+      "“zit a ss | = . ae : Sayeee",
+      "COT",
+      "aad hae ioe 5 . ’ ri",
+      "eS arc , POET Ne",
+      "r ~ ae - . ' . DAY P ee ooh bs Pim o> dea",
+      "nt - ‘aa",
+      "r",
+      "Gare \"a ‘ aed fad a An",
+      "os - /",
+      "ek 4 es",
+      "SES ;",
+      "a “at",
+      "Di",
+      "y",
+      "oF os a 4 fas esa , wit Te” tw",
+      "ang tae! be ’ ¢ A eh =",
+      "—. fia?) tt cata ete arts er. we pabaes an ‘ ‘ ; : an tay, y ae | ops ae eX eo?",
+      "5 I f",
+      "\" a 4s 2) 4% + se",
+      "| gy Ss wes \" ry ‘ aa a wie Ps at }",
+      "‘ : } + Ree oar",
+      "4 :",
+      "a ©",
+      "is ‘",
+      ":",
+      "» aa ; nee! a",
+      "~",
+      "e i = Ph i",
+      "‘",
+      "Fe nt — : : oak. : Eee =f Pi 4 .",
+      "‘ a So .",
+      ": as oe ieee ail",
+      ": pal % ede saa Fr. ai cA.",
+      ": ef os : ‘a we ra Seager Xe",
+      "vx 7 if = _ ie com ( : ¥ ho art ea Fe eee = ;",
+      "a i ce ane sf",
+      "7 Nepean PA PaO",
+      "ee = wT",
+      "pie, - NS eee be _ t eas, eat .",
+      "uae ~ Se TS aa",
+      "1 SS il",
+      "» 7a eae pl + ;",
+      "ees",
+      "4 it at tine i",
+      "ea eh ‘",
+      "oS “oy 2",
+      ")",
+      "\\",
+      "phe et ee {",
+      "7 hate Ss tit ‘cm ‘a2. 2 My, ' eae “a : we",
+      "Are'a ;",
+      "‘7 Bet",
+      ".s :",
+      "+ , . tts",
+      "b. -",
+      "ia)",
+      "AL 4",
+      "2) aan) . ‘ |",
+      ",",
+      "a ne",
+      "\" 5",
+      "’ or 5 *.",
+      "> e 4",
+      "A wD. “i I a Do : Rs 2) 1 at ew + sy ; Oe ee ine ey Y et >i) a - ae",
+      "0 ‘ A ¢ . 7",
+      "f",
+      "tera . rh ro K € ;",
+      "& TWis'.:. - neo",
+      ", ib at. Ne",
+      "Fees Ee ; : ; oA ad at \"e | a a = has",
+      ": Siro ‘ %s ¥",
+      "4 i | >",
+      "ae r .",
+      ". 2",
+      "=o Ray",
+      "ue toa ae :",
+      "5 ¢ : ? hs eee hone {> a a CPS +",
+      "st sa as, 2 — - 2 . \\ lal FO",
+      "rt Sere te",
+      ": ve",
+      ". vr . . = 0 hed ~ >",
+      "a . , es*",
+      ";",
+      "mT hee ; Hoe a 2 » hae",
+      "‘",
+      "u ; we Lo, Hie) = > .S ae a ‘ ‘",
+      "ae { eas rig ~~ ‘ ‘",
+      "-",
+      "¥ ; oe - ree",
+      "ete",
+      "hy ria? - ee rh hs a Ae ae eT",
+      "PP Lehto orae ae © eee er het eT ee Ee | eek. aS aA aa Be. choos el Pe ae hy a",
+      "' i et 4",
+      "a mate ie Sek Rasy ra hu, .",
+      "figs b",
+      "~ ree ai * a ee ae Pe dN gs pi OT ae terete etd vg a ore ota ii) ae St pen ls Soe i",
+      "yaa erm | : la _.' Tages oa 13 fe ws es",
+      "om",
+      "et he",
+      "Dig. “a | ee : gy a Ta ; oF ‘ ee = = Tyee\" — dt 3-—¥ 4a",
+      "a’ age an , ud ue tae, A Pg bert aa oo som, ; — cok oes: 7 tate ; , es .™ ~cAR : Leah h",
+      "tr = moe wae oe re Lal A rr wk Ans oP = a edly ae Pid ra ee",
+      "= Fe th 8 tl a ae ‘ ous . j 4 of , TP Ca eR oy eres, wet x eae ae ater eh ae ek Saba oe aus ee an eee ae eto, oee. ro Aate al ‘ale al a 2 RS Soi 5 woke ae ane Tie *",
+      "ia ; : : . ae te oie | Cha ~ pelt eae aay Ae . : OS © abt vet meee i953\" ¥a is aa (ier ce",
+      "- te A :",
+      "' Pe. caer ~ ‘ e ey” ek é Ua ee ‘Spe ie od aka el Pee | ee “a aa oot ‘ -e",
+      "saat fe : , ‘ Pe res tery ‘ ono Sah oe + ern lp ‘i ah Ue ae ae 3",
+      ". > TS 4 | asd ' f wh a = ° | : ~ ‘ a oo ; : ies = , ae ae = ee ; Eee oA ht SAG J id ors ‘gf be raed ames 5 ES = bes ea TAO te, Pe en 5 ee Se ee eh haba eh | “ er etre! Weis) Nie a. ste ve pi Sa. a? 5 pe A oi poet PrN ss oe",
+      "Sisk. 7 t ‘ POA Fins. ee aa e\" re , A ik Sty 7 ate Hep ! eects ; . 3 ee ee >",
+      "Se ae i , P t ‘ : Gal 3 LOC > ATAT ay . ies => it i oe ik a- it ae a manned “pr 7 Sat oy EA *) ig. a Sta = os tee eee ee r, “whe - nl Pes neme 33 Ee nd Lan \" era vs ANOS y aw. 5s 1 a",
+      "4 > . ewer =) eh ee The Westen ie ‘ + voeret.",
+      "5 r . Mae ote aa Poe ae 2a Piet tt, 2 s aS ies a 344",
+      ". 4 — i » a ey mh e",
+      "- : . 7 x < . , i i - & rig tx ne iP:",
+      "- Pat reek’,",
+      "at > . sph J j Ke = ts ; -",
+      "iy ~ ‘ a",
+      "\\ oe Meee -s Te : Vel x be Rgh eek x cee, > Pe ; = a a h _\" ia koe . a ee nes = eae ie Let) Pe Lay 1 ie fy Z Seas 32\" as Weakest arc aM a ee ean Ce ae Bier fie’ F. Se ie i, reed, ea : aie 7 ati « )",
+      "Vert -",
+      "ee ¥ 2 J > - , + ? ry edie =—— eee Fe Qe ES, r NS eee ee ees a Tage 175 bit Wey Cad 4, I= yf eeu ad pe tewgs har taS ay",
+      "a SL a “se:",
+      "at er: | ed Si . a airs ’ Ya 1 i > iene, A ar “",
+      "et — sik = Dom ry",
+      ": eo ' ke 5 oft s : DF Sa hava, Dp £ Ryetag S i~ Bee cee nett ees oi ICT cof tS seey k= Tot Mipest yea [se eet hbe - ae a > ‘ hy, on Mf, at tay ie et ce Bena",
+      "of fee «aa ay Se a PP eh artes. ne Sok! BS a preage ye ‘ . Fab ibe! os vate 44",
+      ". MAP Te cigs | 4 BOT at vaaae sg>s, | ead ee ae “3 me",
+      "ea» ee <a Aes eo . oe ‘ ba gee > = al , *e wa Oa Se mt Fak. ee “ . ve, pee tree (SALA ee rays = ees as arg ay bat +8 Ae",
+      "et Ree Ls 7 te",
+      "Sip hie Bi ‘ : “ \"¥ » ee peek vat} | Sees . a = wee (ee",
+      "2 is > > ‘",
+      "Pye Wie : ve iS - res eS \"rel",
+      "¥ : J Rae 4 ee a hot Pe? RAD; \"5 ta: Ne, p> Py) ¥ Tae =, oy ‘4 ’ i ooh Pet",
+      "ae ee od SER eet Oe me ee Ss oe Fe ae + : i poh, aes ae aaa: i> Is ‘—: ie “a oe! 4 “3 v y SP Ty tee Le f aa vtan Sv ra, Pict sare + ieu",
+      "SS 4 x } a ae | a ees Oe ss",
+      "tye: .",
+      "ft at Caw bn > le 4",
+      "BS wie = tn : ; es ry ay Fe ee",
+      "tt a i. : ut ie P-. p ~ ¥ ev",
+      "} a +s ESE Fa mis wad hes Re , * Th: ee Pied &",
+      ",* ae",
+      "Aad",
+      "% : o's a ae Fae “ ae “* , x te r ita 8 Seid Fy fa, j 4 (Tas at Oe. ”",
+      "ae et ripe os) oer oe, MA * Piem = x SAA, eth: ‘ Co 5 Sead lh oe. 2 we \" 4 BD es hee Poo © + Taek - 4",
+      "7 o Dee Mies p=... \\ a i : 7A, i be p | ; ; : 4 + fs 54 igual i Sees Mie aia fii Pee WB, shes. ts hae tie aa Torr 25 & — . — 9 ee ee we Bs Skee wt “",
+      "“ $3 Pa! : © (Peek fot = r. ° ay a ; : : | et She _ a ’ Mes mapt Sat “ Tales CMI, 4 ete mi Sy SEE ae RS. B TASES pies coe",
+      "aR ; a. Dee",
+      "ad te 7 * er : ith Ue pet Ga oy, ae co . sf rae T ae",
+      "+ 4 ara . “4 a oe in \\n : ll ‘ Se eh ‘ae ee rar Pe SES J a. on | ae A Sn ie ore sa + ‘ y + 7 Pa oh et “4 yom sees ese oa ere ee a ees) eS . eae a , 3 ” ate Spat 4! ae Bite) 05 ‘4 73\" ae fs",
+      "\" ye rae) sp as]",
+      "a . oP ae 5 a &",
+      "’ Taper satay aa nf i ” ‘a s7t . 7 hee e xs ak ee oY a7 oe _ oe fe) , : ne rms . Cyl eerie}",
+      "Sule ey ii a aie ue ~ e -",
+      "7 . 4 : : q ¢ a4 7 one yrs Pid 6 {Me ey aR +3<es ees Veen “ate rd =as8 en i hee fate Pos, * ne ee Ai , lpia Bits) < Pdi by > Be Vea) PS aN py oy Pid os ear bet a ioe",
+      "nf ~ og ‘ Jig . Ques . WV See | ~ CS ace Safytes >i oy eT Ee Pg Na ° be) Se > -“ oF",
+      "v 7 +28 on",
+      "We 7. i ear “ sy iN; avy ms : 3 F ale 4 — > i> 2 ‘bee os ¢ a aa Ph * 5%. Lee a — = = rar +f es eae + * ge at oS fae x OR ee vi 2 f* Ce rer eee '",
+      "aty ‘gheb ae ~ * bad eo) A Youre fh 7: - ~ ne ‘ ’ * sata. Sees Sta a <<",
+      "5 ht ame = Aree A ‘ | ¢ ~~. ats 15 ct “Sh. Te ¢ ee wie : a A ae 6 Ad os os ‘ i ho 7k . Raye oe tA ies: ia 7 + at iy na * 1S ae ere Mie eas a re Ae Se :",
+      "eet ae oy , a. c, SS 24 See ae : eh eu?” 4 eo . £ Lane ares ; i 4 me Fe. yy a tee : “t e ; : ; - rs : . : see tT ae ¥ Cts. yaar. ar ahs 2 \\ Re Sats —- > Me ‘Fe Jay fF ys i b> * wT ri capt, a r fF sol v reach teehee ie\" Th bie a . we eet { mger ws ip. ry ye ate Bias Moga gear ee wD At Ne = Lak A al A wl. / ot 4 ie oe ae Sao Ap. RS : aS if. po e on “4 = , iete Pee. ae) meta a A wir et — 4 ao cr ayia, Da vars bh re at wins ape Be. ABM of ee. ag aes a Ks ye i ae roa x, Res ee oat s eal % ed ihe 4) Beats: Pe! e an tr ea \"\"Pilae MPs ee =F Pe Oi } , it tn te »’",
+      "aMeseait Dt ¥ etree “ dd Faececet ae r/ a ars",
+      "ae, ai, > 7 a 4, > U4 4 4 Je 4 Ca {tc eeeg Peer ae an ri ee At SG rere 2’. . er mide anata al Sy",
+      "oa reat ta SEN. 7) «* : Nester Ae eR",
+      "z Sau +4) % ar oe ne. SOO eT eau a = io Se ae ae 8 Ue",
+      "=k",
+      "5 Othe Ps fo AR oa A L Dene gis + F oy a i. ee Cue * A Ale jad p< i Tuy % a, 7 io fo 3 ~S es lower. YP. “fie ~’ we patti Ree pe, oe me lh Prat” Si ye eS Feet een? J 2A Grant he Ser. APS, ce oe Fens Yc ae ne 2 ~ S « <h",
+      "i i iy ‘Se Aa ie, f he 4 Be . ’ P<) et x cae - Ar * SS Bert aay Re aie sg rch Live D aaa ean s I We 52 - y",
+      "hee roots,",
+      "Ot ae trys SS.",
+      "aa 7 a ee T > oe - e eee J",
+      ">. Fe \"| L Peres an ako ate a. at, BOG tony wee ‘ Bm ta 4a or te A Vag |",
+      "ia ‘earr- f Ales | Vee Pig on Se - a LENS noo i—% 1 cad",
+      "S Yer wea. a Sd da: = Wen Reseaie ae See s r b i +. ae one ae s Yar i fie eae ha RP hy .. é ee ’ ~ Aes V4 5",
+      "He Se ae “ eet",
+      "4 ft bt = 4 OQ Y, i Biss a? ee Xb -y J .",
+      "pen ‘ ¢ » B pty oi ae",
+      ":",
+      "a bones < rs vos",
+      "ae Nee mS > i * i eA ae ee : Dy ee rire t- meee = af - Hy = Pens Pa",
+      "alee) tee 4 3 tat Be 2.",
+      "yee, Leet Ne eg re et ; = ere ae i OF 4 ck a ate = fremereh FS tes hues el",
+      "iy dey ; he gos ad \" at ‘ . : Ve ea te poy tae <2.5 bg OA A, 4 ee f ier?) o a Swen aera,",
+      "aes. abe < 5 ree * ata ~l 4 y ae } 7 ee Reis, +t sank s 7) se Pes aa rr cts é sts ra bee a, Se ee | i",
+      "te ee a St we 2) 8 . , Im",
+      "Wan i. A ;",
+      "? Ot ae ne A eae ae eos pen So",
+      "foe trea ig ee aL ‘a Se ee ol | ha ; er Shae rier ti tL t- Bie ‘z ote aN Sg ¥ a A . oY ooo Sok edt La A a en ; ae 1s = wots TS ty es Dh ide aes ae, al oe ~",
+      "7 ie erate",
+      ": aa} Cee",
+      "a ' re, i re “| rue ae, ae ati el fees Tait Sat ae RPE",
+      ", \" < - in = cs. , ‘ “ri wad ag = < vo es a tek 2 Seda A. hat Se ry",
+      ". dm x » Y 4 ov 7 1 ee Nees Aap hos a: a ve Me fides Sa eS, ae > Ese, le i — f Nee, Bh <et ae]",
+      "A oe! a = & he Bhp RloAN CA bet - <%ie :",
+      "Po “y Ti) 7 i ea es ae a Et ow A",
+      "ke” ed > ' ; wt:",
+      "4s SN a fea Ao he * Sys iS Ne ¢ ae ee a Le",
+      "Aj a a“ Ae :",
+      "; Ay oy Pea * <3 . ;",
+      "out ' 9",
+      "‘",
+      "> ,",
+      "7 i,",
+      ")",
+      "- ‘ta i Pree \"* ‘ AA ‘ Ss ate : $e ee . Ww.\" )t-* Sap ; :",
+      ":",
+      "$",
+      ":",
+      ":",
+      "Y deme * Somes . >",
+      "' i",
+      "” 5 ht . we ; sf",
+      "y pe . iy 4",
+      "h i) tom Pt ‘",
+      "Z 49 a",
+      ". whoa , .",
+      "< 4 ; an oy ¥ a eu - aa, . os Ff pote , e,",
+      ".",
+      ".",
+      "a at ie ‘ whAe v re at pete",
+      ":",
+      "«2 \" a tr",
+      "hy",
+      "aa eget a Eee i ie,",
+      "gt ae i ;",
+      ". + Fate",
+      "feck ie Te rt. . :",
+      "eae ees c rap AW: »",
+      ":",
+      "~",
+      "LS ish oe ey i Ae iF Ba . ig eRe a - :",
+      "Pass LV = e, iste",
+      "ae y= oe VS : Bey ze ait ‘",
+      ", 4 ’ as. J fe —_ “ > ao",
+      "vs hte : ar st",
+      "ap te, ~¢ f' ‘+e -. 4 205 any Ro 5 x . eon = : ao ra :",
+      "ee a ia: ;",
+      "} tee > Z ,",
+      "ee ‘",
+      "ite ‘o: ped",
+      "fe a ;",
+      "J Mae. ae",
+      "on",
+      ": -",
+      "= : ms aS f, = A - ~ d ay eae nee be + ae",
+      "' ¥",
+      ".¥ i,",
+      "F",
+      "‘+",
+      "|",
+      "\"7",
+      "|",
+      ":",
+      "-",
+      "wt,",
+      ", ea",
+      "7",
+      "7 :",
+      "ae s Fs Ke ae US \"",
+      "Fan, Ht PN",
+      "ag",
+      ":",
+      "P",
+      "rca 5",
+      "OO)",
+      "rs",
+      ":",
+      ":",
+      "J",
+      ": ,",
+      "/ y",
+      "MENS",
+      "=",
+      "2h",
+      ".",
+      "1",
+      "C .",
+      "‘ *s -",
+      "a? ne 4",
+      ":",
+      "‘ .",
+      "a -",
+      ".",
+      "- .",
+      "a e",
+      "f",
+      ".",
+      "’",
+      ".",
+      "’ -",
+      "a sy",
+      "¥",
+      "Sy",
+      ":",
+      "|",
+      "» - ."
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "r . Mae ote aa Poe ae 2a Piet tt, 2 s aS ies a",
+          "cnt": "5",
+          "price": "344",
+          "sub": [
+            {
+              "nm": ". 7 < . , i i - & rig tx ne iP"
+            },
+            {
+              "nm": "Pat reek’,"
+            },
+            {
+              "nm": "ara . “4 a oe in \\n ll ‘ Se eh ‘ae ee rar Pe SES J a. on ae A Sn ie ore sa + ‘ y + 7 Pa oh et “4 yom sees ese oa ere ee a ees) eS . eae a , 3 ” ate Spat 4! ae Bite) 05 ‘4 73\" ae fs",
+              "cnt": "4"
+            },
+            {
+              "nm": ". Fe \"| L Peres an ako ate a. at, BOG tony wee ‘ Bm ta 4a or te A Vag"
+            },
+            {
+              "nm": "‘ta i Pree \"* ‘ AA ‘ Ss ate $e ee . Ww.\" )t-* Sap ;"
+            }
+          ]
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "THAI ICED TEA (L)",
+        "unitprice": "16,363",
+        "cnt": "1",
+        "price": "16.363"
+      },
+      "sub_total": {
+        "subtotal_price": "16,363",
+        "tax_price": "1,636"
+      },
+      "total": {
+        "total_price": "17,999",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "a",
+      ": 1 12,000 12,060 ae",
+      "eel chapsal twister donnut ; oo",
+      "1 10,000 10,000 a e",
+      "- TOTAL 22,000 ti",
+      "m™",
+      ". tua CO oS"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "22,000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "ELEPHANT READ BEAN",
+          "unitprice": "12,000",
+          "cnt": "1",
+          "price": "12,000"
+        },
+        {
+          "nm": "chapsal twister donnut",
+          "unitprice": "10,000",
+          "cnt": "1",
+          "price": "10,000"
+        }
+      ],
+      "total": {
+        "total_price": "22,000",
+        "cashprice": "22,000",
+        "changeprice": "0",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "green Th: segunda alpine 6 hu\" Vt SP Rape a",
+      "i",
+      "sisson enenteeteteeeen aeemeeermanes",
+      "Sabun Beras 4",
+      "30000 30000",
+      "Sub Tote :",
+      "30000",
+      "Discount (0 %)",
+      ":",
+      "0000",
+      "Kembalian",
+      "som"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Sabun Beras",
+          "price": "30000",
+          "unitprice": "30000",
+          "discountprice": "(0"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Sabun Beras",
+        "unitprice": "30000",
+        "cnt": "1",
+        "price": "30000"
+      },
+      "sub_total": {
+        "subtotal_price": "30000",
+        "discount_price": "Discount(0%)"
+      },
+      "total": {
+        "cashprice": "50000",
+        "changeprice": "20000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "se :",
+      "Sie rekip at: es a te tf lie a ~~ “ pa Fh et) Fila Aeere MES ore ' hee tite PA ek eee te 5 oat . -r wt otf y , ae af «7 J j = “. a Ree CP oye cad tte",
+      "«Sy * ee Ld . 5a 7 hy, er - ids 7 ie . te NT Hive Wiles . Tf mot ry « rh yi Oe ge bad Prine hens - ca) - . ee yen - de seek ue k a Sr\" bal 1242 : io» = me o yt Plaka | Fy 2 OO ys i . a sz 1 us oe . _ - - Tm Fite > 2 i ‘ ; F ene ¢ J » \" oy J E : :",
+      "Lee ot eel Pee bar aad We eg fy ara lad, — Yyrwe ? 450 Odes AE ohcttnag ge se Fig, ° ' at eee o4 -~ Pee ay 3 . LP aA",
+      "pie Po ae : ' - Oe,",
+      "5 od y= - - \"th >see - . . tate . 1 -* a - oe “~ : z 7 « . . 1m, a . * J",
+      "Sm 7 . CPD :",
+      "Pat 9 ate on - . + he “ mn % ob, Se + & + \"* Prey’ pss me ‘= ~ we mak, - od sb oe ; -y Pad : » -- a ae TH, a ein Sian ale Pel eo Je: i fous We tt mh Pada OF",
+      "rs : Tee. i Pad. , : - Pd if 4 ee ivi. - . >. p e “wn ; Ae - ‘ es ~ +s RT “ te J - ae . Ny: #a * ase “~—; . ius . ws .? a + ; ls cel, eb ya . i t a le : Ee ~ ‘ t hee . 5 “a 5m ay ~~ 2 ~ t + on hate ws eee, a . J wwe ita : ~ re ¢ ” + ~ *, , 3 Bey + ‘. lhe hm e.5 ‘deans ar, ides lk. ri - a ean . tf + he » - - Pahvny ee. : it “7 by attend wie dorsi g 5 ¢ TT EK al ao “Se ve Fhe ei — ry en rug = Es pe a $",
+      "nd = ras) “ete a i - 2 Oye) Ay hs ohn es We aye ee ie Ark J oF Wh , mer sa . A 4; 5 <> ons « - + ree we 7 + bal tell « P I ak ae t--- at = ft ** tp, ew af fa",
+      "ae ae 9a We Pete fad? pa t ay 2 Ale er — hei ‘+ abs es ye on ie ’ wei a a | 4 > A te A. - = Fates \"] ! ae \" 4 “e+ ia et. ee Ce A alg .",
+      "Ries: ft a a, de ott ® he oo ne oe a a Ee a ‘5 ie * * s2yp- t 4\" : ; ~ » ‘ * 7 ms in 7 . Pod fre in ys ay",
+      "in * p ‘",
+      "~ Tad bee | wa . ie ns? a a. - “= ete be 1%, | *. 5 ot Mas ‘ se ee Seay eRe alee tae cies > hid or Steins ‘ ae an . ja . we a ™ a im = “ Pet ~ & a im a gas aad > < , 7 <i : , ‘ site wad 4 Ez Am fc dads ~ Am oe “ id Ps J Soe é ‘ PO Alety a 7 ho Noe ee he! j 5 \" a :",
+      "Se PE = O8 oa eae be. ee 4 4 : dese 7 +e 7 - { . . ‘s es s Foe we fee Vib. oP in tay ‘ =",
+      "Sie en",
+      ":",
+      "\\y las of Hf fares i4 ae oP + wena tone Pe . Okan ‘ —~ yt “er, wey am te 8 0g *4i0,5) be EO Oe Bgl rr t char A i ee a a ae <i ee oa ak Otten a\" .! hy” | em ps eh! ose.” ot “-{. oe ; ‘ “ty a + o a os a eae aa\" Weck a + A ‘wane Poy.) Pte oe as i< t -",
+      "ven ot Ota : ——\" rp. j rv She, “i. 7% See wo =e ft I Pe bl . he ++ -e ts? + begun + oom ¢ tie he . —- & - = . s > . de ay Lm : - _ es > fi 5 7 PR Le P= y a - -",
+      "oP oz <e. \"3 « = . . > f Ps FP,",
+      "Me a e a9 Ci fe wy oe aa Py . : » * y4 7",
+      "i. ae Dat f - za = ‘ , ¥",
+      ".",
+      "t J }",
+      "14 at ode | \"s :",
+      ". oy",
+      "r 7",
+      "ir oy - r oalnat",
+      "at mare i tod ho rey",
+      "OT ‘“ ‘",
+      "i",
+      "as",
+      "mt CS ole - ¥ J . =t e bd A.",
+      "7. :",
+      ".",
+      "i .",
+      "fe os a é",
+      "Pail",
+      "fy ‘",
+      "-~ + ,",
+      ".",
+      "Ye '",
+      "é",
+      "a op &® ap.",
+      "ts y ee Pere - tao",
+      "(Tar",
+      "4 Sean 2Getelees oe,",
+      "T* te ew oe",
+      "oo , 4",
+      "veg -",
+      "ee",
+      "bod , :",
+      "-",
+      "=i",
+      "|",
+      "btet 98 om",
+      "a 5",
+      "J vay, = SAP 7 2 J Soir",
+      "Hp OF es eee",
+      "en hw i & @ x RSet ree ng De Pe te J",
+      "its ie et -",
+      "+ Rese out, tee",
+      "pad 7 tee ris",
+      "Pu ,",
+      "7 —+aos :",
+      "‘ t+ Eo Pa Pind",
+      "Pras,",
+      "ss OP A nwa",
+      "* oe. OS ay",
+      "f Me ee",
+      "i os",
+      "to @ aw det",
+      "+ Bethy",
+      "wale S eB Ed vi",
+      "a tre Ce",
+      "Pilg oe ed",
+      "mn ay?",
+      ") Pe",
+      "~-",
+      "\\ | ae",
+      "- <g Ow 4",
+      "~s i rd eng iw",
+      "Pw Dy on Spee ean =",
+      "Se + P",
+      "Z",
+      "’",
+      ".",
+      "ons 22)",
+      "Nt, Ort =a awe ee oe ata = tf Wm ed ak ae -",
+      "bn",
+      "em, S",
+      "bs",
+      "4",
+      "Poe. a",
+      "‘",
+      "—",
+      "‘+ c » We ‘",
+      ",",
+      "+ on = =",
+      "= . ’ ait",
+      ".",
+      "*",
+      "? 7",
+      "“",
+      "=P. *",
+      "wiles",
+      "em.",
+      "»",
+      "“te",
+      "rae .",
+      "ican",
+      "ey",
+      "ie ‘on fc ] = 3",
+      "te . by",
+      "° -;",
+      "es",
+      "ed",
+      "tm uf =~",
+      "te ee oe ee ee ee eee ee oe ee",
+      "ED sea a ~—e Ce ere tS ee OE ST A SS eS ee OS ee Se EY ee ee eee eee es Oe eS ee ee : EE SE A Tee arw == — = oe a a a — ey : :",
+      "}",
+      "=",
+      "\" :",
+      "¥ -",
+      "“ Fe ae",
+      ": :",
+      "(, a",
+      "7 > So s",
+      "J",
+      "‘ >",
+      "p ; ’ be be",
+      "i ¢ y -",
+      "p",
+      ":",
+      "\"",
+      "> r la “",
+      ";",
+      "‘ - , ; “%* ai ° ite",
+      "‘ : .",
+      "‘",
+      "‘",
+      "Ps a oe 4 i lt me)",
+      "nye oot NT mek : G > FF . F . vs : paver +",
+      "; , “feat vats a i pel h Dy ff ” —_— - _ aa ; ae ; = “ . bers gg",
+      "’",
+      "5 age a : Je a bel fu aN rs. - ale a: DAS . “ sem",
+      "‘ eS la ee, eee | ; ~ | ie ag q nA",
+      "- = 2 ia bs Fy i, Oe ery ie Ls\\*, iv ie lisse i — i “ei = m= i ‘ ‘ i : ret",
+      ". 4 - Ls & ae @ EAE oh —— * L. 4 } : s J .",
+      "be £ ' re ee ae r. ae} 2,1 ha Me Tah Ae, ing be we (ae ace xtra ‘re M rt",
+      "Sie MC ee Ae irae oe hate 2 - ee +e a a “oe Mar Wg a",
+      ".",
+      "Simei semelh Oat ew pee 33 7 ee ee, finn he stAg ‘ aes",
+      ":",
+      "f i Tied ane Ye rm a 4 no face eae! ele iy Sine M4 —_ pag? Pot aay mS , m4 tes",
+      ".",
+      ": ae eh Pe ete Fiare Ms Meee et a’. 4 ee eee ate: 3 '. ‘A of oh a ~ Pere. :",
+      "- . sag —e eal, 7 laa. on, ae RD 4 y ae me ie a, A Aes ——",
+      "i ens: P. + Te Sa! i _ 4 + els ee if rel ee aE par. a Te",
+      ", us » a te re",
+      "> . te 8 ay ie ort oT. ng ean ‘ial Pp! bath . eae ds , ¥ en ,.* Bits, i ist a er wks hes a rf cee ; wel < Le 2 a 1 ‘",
+      "va hy a a alee’ h Oe my i at ay ius a! iy rian wy \"= Ry “J Le LA a . pe - i . r% : o",
+      "> i .",
+      "4 7 a : i Bee Ries re C7",
+      "- = et at in in u cee - * a | Ps bx Soar feodihad",
+      "« - +e) .",
+      "bell ee Bok Se Cee ae eo ee ee By a rp re. CpAaT Lge oe pe? eae thet ct irea Ves : aa te",
+      ". & Tih fo te Sweaee Siee lve inh | Ri ee a an Pie ie She eee care Meee a pm eee fh { reo",
+      "Fo",
+      "oie oe Beth ‘ = <eto Aas eae he sta pie ety a ee La? 0) ht 2 a il ie _—_- a4 SG gs",
+      "=\" > ~ omy ~y * | s 4e ~ 1 '\\ _ - ~-A ate a ee a ee ee ~ Pn 8s Pe",
+      "lice = oe epee Pe Sa ANTE se ee a ae wri ot ‘y ae Sw fo . 7 sal ar ae le hw + ok “75 fem a Se “gt -— GGFR . =! erent, vo a ‘2a d 7",
+      "eee bs te cre Sea ae Meee 1) 5 aS . fen {mn Pe ¢\" . Senn. ae Pelt eS AT Sues =e oe 7a\"",
+      "Seca oe ey ees rae ya P44) eee ee ee eee Na 2) ee e Gates Se ae ee OS aes is",
+      "i",
+      "a “",
+      "PERG ee oY Se Beet. SOR ee eel NS Lae ie ee . a , = | : 7 eS ee ee a ~—",
+      "eho nb orev? Bn eek og hel a eee ek ee ee lel . & 9 : y . 4 a | ie es | eae",
+      "’ a",
+      "Liar Scan FA ents ire af ee a TTY eg oe ata’ = © P i, ee ae Jon i=? TiS\", a he -",
+      "oe a ad wh mA Saati PIS tS Yel Ss 7 . . fae ee ¥ fk a: *",
+      "i <4",
+      "=",
+      "es > Soe ¢ “ PERS tush oe A es ANE bale & Pah el Th ce Dee = te eg ae, ee tat, rey) a ; . » \\ F i. : 7, i <i! * .. .- te) yee Moen ‘, feet See 7) hea + -",
+      "Ps -°2,i% a en CPi aan pod.\" ahs ns TA in } OM nd et ae ae: ie rts NA a .",
+      "Frm aX Deere Sah ys ia py. eet 9 Gee baby tse ash re apnea ban ASS ti eae The | ‘Se ‘ ‘ fe “ — Le h eerie oe 7 pe aha: eh tar? ai",
+      "i",
+      "Ler aa BOI ey eae ere ee pee oF roa rg vale Pata geal oP ae aoe ee",
+      "BS ee J) Ie eT AY el Cat i=. :",
+      "a mAs od T= See tye P",
+      "eee: aa) or a “es ‘a ‘v 4) ae Ze! : 4 a! . (i : a | as tit +f ‘tr a a -",
+      "Se wT mpes vee, i ’ Loe bat tod ‘Aare i * - / il 9 r td a ie eee ony eh La rm . viata PA we - a K a Pee “i es, - ipo, vy ge a, A. a ,",
+      ".",
+      "rea w aif - ..& ~ by\" “i . di ’ \" @as a nh hi * at ~ ae 4 a ' RD",
+      "= s ts f ? 7 a, : 1‘ ‘o. a ‘ a ¥ - , + ¥ \\ . Ais a ee se a ee a _ + 1 Nas , es .",
+      "—- =",
+      ", . x -R ee ‘ * pee ad <r |e ‘ =",
+      "el b x i awwes. : as | at” eae RS ar Ae = oe ve 4 .S ns",
+      "eiear ‘ . OT aru SL Ge Gh Ate * :",
+      ": ; A Thon . eee East BS coe Pen AL! Bien a '",
+      ": te ad Nee aT; one gee) ON :",
+      ": ae",
+      "= ’",
+      "- hgh :",
+      ",",
+      "i i . 4 twas de Ts",
+      "J",
+      ":",
+      "j eg",
+      "b> ; id is 4",
+      "et",
+      "|",
+      "2 tae ?",
+      "a",
+      "we ee",
+      "> “| iy ™",
+      "= =",
+      "—” hd",
+      "a a ite || neo os wee p=» \"I",
+      "‘ ‘ EX i note |",
+      "P iy awe",
+      "; , ae ra?",
+      "8",
+      "4 air »",
+      "race ro -",
+      "é 4 _~ i. eed aaa i",
+      "\\ “ Tp",
+      "ie",
+      "q x rhs Si Pa Sey de ha Ee Site ee athe’ ar » EA :",
+      "Ver aoe ae te",
+      ": ae ghee",
+      "ay a",
+      ": ee SL es ek. jit fel",
+      "; > ts T Fy ir vie oe see",
+      ";",
+      "We hips Sahar NSE eee",
+      ":",
+      "‘ ‘~~ ei a pve ape :",
+      "ee . Sater eC el ee ek",
+      "AD",
+      "= i =",
+      "ka te ‘ up) =. ee oF 7m ‘",
+      "-",
+      "- thrioe a a hos ) P",
+      "meee on a",
+      "1 ~ee8 ry os UN i en eae -",
+      "} Se carat:",
+      ": <2t Cao",
+      "<i . 0) Pike os 2A ta ro -e > See ao a * >| \"oF oe. i re ie.) | ,.",
+      "‘",
+      ": a ps4. ha tane\"r eae = aae | > ee",
+      ".",
+      ". Saf or\". ee ri i",
+      ". a» St",
+      "¢ to sath les jet a 3 BE 4 te ae",
+      "a \" | 5s +4 rs",
+      "os",
+      "1 . at a ee",
+      "‘",
+      "P he (lee | Cen Cee ,",
+      "nd 1",
+      ": PP rm Ya,",
+      "“hoses byte Gee eva mig ‘ :",
+      "é 7 « are | UP om 1 r ” to +",
+      "- are A os",
+      "LM BERS ae ele ar",
+      ".",
+      "roy Sy eee ee =",
+      "< St ee — i \"> we a ee",
+      ". ¢ ha ee D +) Ss Asa wT",
+      "ya. Pens) Ate me Se OF",
+      "> ae",
+      "sot OTD NG ed Sie a ee",
+      "*< ’ - os oS ’",
+      "a —_ PLAS pe = + 7. s* 7",
+      ". :",
+      "ee ee TN GEL | wi we Lt gee",
+      "ge",
+      "4 Jt : Ate wt ie aes ee Se",
+      ": —<.",
+      "a",
+      "* t -",
+      "p",
+      "a eo"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "REDBEAN BRE/D",
+          "cnt": "1",
+          "price": "9,000"
+        },
+        {
+          "nm": "FRANKFRUT S/USAGE ROLL",
+          "cnt": "1",
+          "price": "12,000"
+        }
+      ],
+      "total": {
+        "total_price": "21,000",
+        "cashprice": "50,000",
+        "changeprice": "29,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "‘ vo",
+      "TOTAL 24,000",
+      "CASH 24,000",
+      "CHANGE 0 aa"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "24,000",
+        "cashprice": "24,000",
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "PREMIUM TOAST PAN BREAD",
+        "cnt": "1",
+        "price": "24,000"
+      },
+      "total": {
+        "total_price": "24,000",
+        "cashprice": "24,000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ee * a on",
+      "ik 4",
+      "Pig ='|:*“Nasi (MLY) 6.000",
+      "~~ Subtotal 6.000",
+      "rad ty",
+      "iN ‘ Go-Pay static f QR 6.000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Pig ='|:*“Nasi (MLY)",
+          "price": "6.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "6.000"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Nasi (MLY)",
+        "cnt": "1",
+        "price": "6.000"
+      },
+      "sub_total": {
+        "subtotal_price": "6.000"
+      },
+      "total": {
+        "total_price": "6.000",
+        "emoneyprice": "6.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Wee hae HS",
+      "sien meutnen",
+      "~ -",
+      "tee 4",
+      "te | | eer erdht",
+      "“1 GRAINS PAN BREAD ©-ss=«<(«é‘é=* et SO",
+      "1 ICED HIBISCUS LYCHEE TEA 37,000",
+      "TOTAL 97,900"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ICED HIBISCUS LYCHEE TEA",
+          "cnt": "1",
+          "price": "37,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "97,900"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "GRAINS PAN BREAD",
+          "cnt": "1",
+          "price": "20,500"
+        },
+        {
+          "nm": "ICED HIBISCUS LYCHEE TEA",
+          "cnt": "1",
+          "price": "37,000"
+        }
+      ],
+      "total": {
+        "total_price": "57,500",
+        "total_etc": "50,000",
+        "cashprice": "7,500",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "‘ee ohne",
+      "aL “er oo Oe",
+      "» Set Ghee Gee",
+      "ore) ae",
+      "» = oe",
+      "ee.",
+      "— - I",
+      "1 GRILLED BABY POTATO (R 50,500",
+      "1 TRUFFLE CREAM 76,000",
+      "] CARBONARA 70,500",
+      "2 ORIGINAL BREWED TEA 46,000",
+      "SUBTTL 243,000",
+      "SUC CHG 6% 14,580",
+      "PB1 10% 25,758",
+      "TOTAL 283, 338",
+      "VISA 283,338"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "GRILLED BABY POTATO (R",
+          "cnt": "1",
+          "price": "50,500"
+        },
+        {
+          "nm": "TRUFFLE CREAM",
+          "cnt": "1",
+          "price": "76,000"
+        },
+        {
+          "nm": "] CARBONARA",
+          "price": "70,500"
+        },
+        {
+          "nm": "ORIGINAL BREWED TEA",
+          "cnt": "2",
+          "price": "46,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "243,000",
+        "service_price": "14,580",
+        "tax_price": "25,758"
+      },
+      "total": {
+        "total_price": "283,338",
+        "creditcardprice": "283,338"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "GRILLED BABY POTATO (R",
+          "cnt": "1",
+          "price": "50,500"
+        },
+        {
+          "nm": "TRUFFLE CREAM",
+          "cnt": "1",
+          "price": "76,000"
+        },
+        {
+          "nm": "CARBONARA",
+          "cnt": "1",
+          "price": "70,500"
+        },
+        {
+          "nm": "ORIGINAL BREWED TEA",
+          "cnt": "2",
+          "price": "46,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "243,000",
+        "service_price": "14,580",
+        "tax_price": "25,758"
+      },
+      "total": {
+        "total_price": "283,338",
+        "creditcardprice": [
+          "283,338",
+          "5962"
+        ]
+      }
+    }
+  },
+  {
+    "lines": [
+      "; BLACK PEPPER MEATBALL 76,800",
+      "= = | QUARTO GREEN TEA FORMANGGI WITH CRUMBLE PASTA 82,500 56,000",
+      "a Z ORIGINAL BREWED TEA 46 ,000",
+      "a SUBTTL 261 ,000",
+      "se SVC CHG 6% 15 860",
+      "2 PB1 10% 27,866",
+      "= TOTAL 304,326, _"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "; BLACK PEPPER MEATBALL",
+          "price": "76,800"
+        },
+        {
+          "nm": "QUARTO GREEN TEA FORMANGGI WITH CRUMBLE PASTA",
+          "price": "56,000",
+          "unitprice": "82,500"
+        },
+        {
+          "nm": "a Z ORIGINAL BREWED TEA",
+          "price": "46,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "261,000",
+        "service_price": "860",
+        "tax_price": "27,866"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "BLACK PEPPER MEATBALL",
+          "cnt": "1",
+          "price": "76,500"
+        },
+        {
+          "nm": "QUARTO FORMANGGI PASTA",
+          "cnt": "1",
+          "price": "82,500"
+        },
+        {
+          "nm": "GREEN TEA WITH CRUMBLE",
+          "cnt": "1",
+          "price": "56,000"
+        },
+        {
+          "nm": "ORIGINAL BREWED TEA",
+          "cnt": "2",
+          "price": "46,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "261,000",
+        "service_price": "15,660",
+        "tax_price": "27,666"
+      },
+      "total": {
+        "total_price": "304,326"
+      }
+    }
+  },
+  {
+    "lines": [
+      "a",
+      ": @ ;",
+      "be",
+      "cy eae",
+      "hi =",
+      "ay",
+      "—",
+      "ee ee",
+      ".",
+      "Behr"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Soft Ori 3 Top",
+        "cnt": "1",
+        "price": "17,272",
+        "sub": [
+          {
+            "nm": "Top Oreo",
+            "price": "0"
+          },
+          {
+            "nm": "Top Oreo",
+            "price": "0"
+          },
+          {
+            "nm": "Top Banana",
+            "price": "0"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "17,272",
+        "tax_price": "1,727"
+      },
+      "total": {
+        "total_price": "18,999",
+        "cashprice": "18,999"
+      }
+    }
+  },
+  {
+    "lines": [
+      "to",
+      "Ice Lemon Tea 13.434",
+      "Gyro Platter - Regular 50, 000",
+      "Subtotal 63,636",
+      "PRI-TAX Tax 6, 344",
+      "For Here Total 70,000 -",
+      "Cash - 70, 000",
+      ".",
+      "\\",
+      "FN OA a LS"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Ice Lemon Tea",
+          "price": "13.434"
+        },
+        {
+          "nm": "Gyro Platter - Regular",
+          "price": "50,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "63,636",
+        "tax_price": "6,344"
+      },
+      "total": {
+        "total_price": "70,000",
+        "cashprice": "70,000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Ice Lemon Tea",
+          "price": "13,636"
+        },
+        {
+          "nm": [
+            "-",
+            "Gyro Platter Regular"
+          ],
+          "price": "50,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "63,636",
+        "tax_price": "6,364"
+      },
+      "total": {
+        "total_price": "70,000",
+        "cashprice": "70,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "s",
+      "~ in",
+      "rd |",
+      "5 .",
+      "en - ip =5%",
+      "“ =) I",
+      "-",
+      "coo i ok aoe",
+      "=",
+      "a",
+      ".",
+      "P.” _— 7",
+      "-",
+      "ee",
+      "ae.",
+      "i ~",
+      "-",
+      "a",
+      "+",
+      "a”",
+      ":",
+      "ou cP \\e 2",
+      "7",
+      "x",
+      "1 oa",
+      "-",
+      "@q",
+      "2",
+      "a OE ayn",
+      "—",
+      "fT",
+      "wae, eb Pe",
+      "ay =!",
+      "- ’ y = ia >t",
+      "- ¥ Li \\ =",
+      ":",
+      "ret : = Gee 2 \" hl = 7 = ii",
+      "7: 4",
+      "=s4 , . re a gr | Th - oe",
+      "’ 53",
+      "- s",
+      "I",
+      ">",
+      "3 an",
+      "a 5 4 =",
+      "4“; 5 — —",
+      "‘el a",
+      "_",
+      "t= i",
+      ":",
+      ";",
+      "Teer, 5",
+      "t - : . oa",
+      ":",
+      "f \\ -",
+      "4 _",
+      "¥ “oh. a .",
+      ".",
+      "F",
+      "+",
+      "7 g G “Ve > =. : =",
+      "ie =",
+      "a | = i cs",
+      ": = 4 J il .",
+      "‘ -",
+      "- ie .",
+      "ote = e",
+      "!",
+      "hd if — oo y a J",
+      ".",
+      "~ a “ - “i — a add",
+      ";",
+      ":",
+      "7M h, ‘ ; . 1 “a a ~ iF ‘J [ F . wo",
+      "4, 4 a oo",
+      "*. Do . = Si omy sag",
+      "ae a a Seeks",
+      "os <~ Sz = 900, | ell",
+      "a",
+      ":",
+      "Bee: ¥ i \"Be ‘a 4 i. see",
+      "y",
+      "| fi",
+      "!",
+      "a"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "TT",
+        "unitprice": "20,000",
+        "cnt": "1",
+        "price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "100,000",
+        "changeprice": "80,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "«tl AN Se Ss s",
+      "‘ o—---==",
+      "_.",
+      "ee = ~",
+      "|",
+      "cw 4S",
+      "syret ZA",
+      "PKT TEAR PERK BIEL 26 ,000",
+      "TERONG Ss",
+      "PARU Pia 23,000",
+      "SBL GR ATI/AMPLA er, <=",
+      "—~ __",
+      "4 SUBTOTAL 69,000",
+      "| CASH 100 ,000 .",
+      "| CHANGE 2,100",
+      "SSS SSS SSS SSS SS SS SSS SSS SS =",
+      "a “Pe + Otte wees tt",
+      "ae MI 6) ee Hee",
+      "—_* e yl ee aa —",
+      "—"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "PKT TEAR PERK BIEL",
+          "price": "26,000"
+        },
+        {
+          "nm": "PARU Pia",
+          "price": "23,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "69,000"
+      },
+      "total": {
+        "cashprice": "100,000",
+        "changeprice": "2,100"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "PKT TELOR/PERKEDEL",
+          "price": "26,000"
+        },
+        {
+          "nm": "TERONG",
+          "price": "12,000"
+        },
+        {
+          "nm": "PARU",
+          "price": "23,000"
+        },
+        {
+          "nm": "SBL GR ATI/AMPLA",
+          "price": "20,000"
+        },
+        {
+          "nm": "NESTLE 330 ML",
+          "price": "8,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "89,000",
+        "tax_price": "8,900"
+      },
+      "total": {
+        "total_price": "97,900",
+        "cashprice": "100,000",
+        "changeprice": "2,100",
+        "menuqty_cnt": "5.00"
+      }
+    }
+  },
+  {
+    "lines": [
+      "gra reenter ry / Bn!",
+      "Gojek Chicken 1 95,000 Macs.",
+      "Chilli Sauce H ahh",
+      "Gojek Chicken 1 180,000 ne",
+      "Soy Sauce F a);",
+      "Gojek French 1 70,000 vat",
+      "Fries eh",
+      "Sub Total 345,000 Res",
+      "Service 0 SG",
+      "Tax 34,500 F",
+      "Discount 0 :",
+      "TOA oe"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {
+        "tax_price": "34,500",
+        "subtotal_price": "345,000",
+        "service_price": "0",
+        "discount_price": "0"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Gojek Chicken Chilli Sauce H",
+          "cnt": "1",
+          "price": "95,000"
+        },
+        {
+          "nm": "Gojek Chicken Soy Sauce F",
+          "cnt": "1",
+          "price": "180,000"
+        },
+        {
+          "nm": "Gojek French Fries",
+          "cnt": "1",
+          "price": "70,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "345,000",
+        "discount_price": "0",
+        "service_price": "0",
+        "tax_price": "34,500"
+      },
+      "total": {
+        "total_price": "379,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "fe",
+      "- 0248780773",
+      "|",
+      "‘sir",
+      "sable",
+      "Mee SOGOGIJAPCHAE 1 150,000",
+      "m! §=6GONG GIBAB 7 105,000",
+      ": CHULPAN CHEESE 1 230,000",
+      "DAK GALBI",
+      "CREAM TEOKPOKI 1 95,000",
+      "EL KEUN 1 120,000",
+      "HWANGTAE",
+      "SUNDUBU(TUKBEGI)",
+      "CHAM KKOT SAL 2 620,000",
+      "USAMGYEOP 2 290,000",
+      "_",
+      "USEOL= 7] [Ni] JX 890 000",
+      "ICEIGOFFEMIX. 3 N 0",
+      "ICE|BLACK COFFE ‘1h Q] 0",
+      "Sut-Tatal 2,000,000",
+      "Service 140,000",
+      "—~942,460 =",
+      "a",
+      "Discount :",
+      "2,352,460",
+      "TOTAL",
+      "Card 2,352,460",
+      "| CHANGE"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Mee SOGOGIJAPCHAE",
+          "cnt": "1",
+          "price": "150,000"
+        },
+        {
+          "nm": "m! §=6GONG GIBAB",
+          "cnt": "7",
+          "price": "105,000"
+        },
+        {
+          "nm": "CHULPAN CHEESE",
+          "cnt": "1",
+          "price": "230,000"
+        },
+        {
+          "nm": "CREAM TEOKPOKI",
+          "cnt": "1",
+          "price": "95,000"
+        },
+        {
+          "nm": "EL KEUN",
+          "cnt": "1",
+          "price": "120,000"
+        },
+        {
+          "nm": "CHAM KKOT SAL",
+          "cnt": "2",
+          "price": "620,000"
+        },
+        {
+          "nm": "USAMGYEOP",
+          "cnt": "2",
+          "price": "290,000"
+        },
+        {
+          "nm": "USEOL= 7] [Ni] JX",
+          "price": "000",
+          "unitprice": "890"
+        },
+        {
+          "nm": "ICEIGOFFEMIX. 3 N",
+          "price": "0"
+        },
+        {
+          "nm": "ICE|BLACK COFFE ‘1h Q]",
+          "price": "0"
+        },
+        {
+          "nm": "Sut-Tatal",
+          "price": "2,000,000"
+        }
+      ],
+      "sub_total": {
+        "service_price": "140,000"
+      },
+      "total": {
+        "creditcardprice": "2,352,460"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SOGOGI JAPCHAE",
+          "cnt": "1",
+          "price": "150,000"
+        },
+        {
+          "nm": "GONG GIBAB",
+          "cnt": "7",
+          "price": "105,000"
+        },
+        {
+          "nm": "CHULPAN CHEESE DAK GALBI",
+          "cnt": "1",
+          "price": "230,000"
+        },
+        {
+          "nm": "CREAM TEOK PO KI",
+          "cnt": "1",
+          "price": "95,000"
+        },
+        {
+          "nm": "EL KEUN HWANGTAE",
+          "cnt": "1",
+          "price": "120,000"
+        },
+        {
+          "nm": "SUNDUBU(TUKBEGI) CHAM KKOT SAL",
+          "cnt": "2",
+          "price": "620,000"
+        },
+        {
+          "nm": "U SAM GYEOP",
+          "cnt": "2",
+          "price": "290,000"
+        },
+        {
+          "nm": "U SEOL",
+          "cnt": "2",
+          "price": "390,000"
+        },
+        {
+          "nm": "U SAM GYEOP",
+          "cnt": "1",
+          "price": "0"
+        },
+        {
+          "nm": "ICE COFFE MIX",
+          "cnt": "3",
+          "price": "0"
+        },
+        {
+          "nm": "ICE BLACK COFFE",
+          "cnt": "1",
+          "price": "0"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "2,000,000",
+        "discount_price": "0",
+        "service_price": "140,000",
+        "tax_price": "212,460"
+      },
+      "total": {
+        "total_price": "2,352,460",
+        "changeprice": "0",
+        "creditcardprice": "2,352,460"
+      }
+    }
+  },
+  {
+    "lines": [
+      "(SQ) ot ee Ramee 8",
+      "—s",
+      "Re) STIXCINNAMON",
+      "1 19,000 49,000 =",
+      "CINNAMON SUGAR",
+      "17,000",
+      "1 17,000",
+      "TRIPPLE CHEESE",
+      "17,000",
+      "1 17,000",
+      "SUB TOTAL a 53,000",
+      "GRAND TOTAL 53,000",
+      "VISA 1851 53,000",
+      "0",
+      "a 2D"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Re) STIXCINNAMON",
+          "cnt": "1",
+          "price": "49,000",
+          "unitprice": "19,000"
+        },
+        {
+          "nm": "CINNAMON SUGAR",
+          "price": "17,000"
+        },
+        {
+          "nm": "TRIPPLE CHEESE",
+          "price": "17,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "53,000"
+      },
+      "total": {
+        "total_price": "53,000",
+        "creditcardprice": "53,000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "STIX CINNAMON",
+          "unitprice": "19,000",
+          "cnt": "1",
+          "price": "19,000"
+        },
+        {
+          "nm": "CINNAMON SUGAR",
+          "unitprice": "17,000",
+          "cnt": "1",
+          "price": "17,000"
+        },
+        {
+          "nm": "TRIPPLE CHEESE",
+          "unitprice": "17,000",
+          "cnt": "1",
+          "price": "17,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "53,000"
+      },
+      "total": {
+        "total_price": "53,000",
+        "changeprice": "0",
+        "creditcardprice": "53,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "\\",
+      "J | ,",
+      "7 di he > \" ae",
+      ", 5",
+      "¢:",
+      ":",
+      ",",
+      "Lee |",
+      "rt a ‘ eri 3",
+      "« « ‘",
+      "en's 5 - |",
+      ".",
+      "*",
+      "a",
+      "P as .",
+      "ft ya)",
+      "f se ;",
+      "mal Tae",
+      "“See",
+      "rag Saaee",
+      "See",
+      "“",
+      "+ Peg",
+      "ea!",
+      "<",
+      "|",
+      "SENS =e",
+      "“+ 53 > oss",
+      "RD TI UNY 0 Sc",
+      "16s i) ese aes =",
+      "p APER BAG BESaAR SAR ! 000 Sa ees nes ;",
+      "3 =",
+      ".",
+      "coh cme webs come wae ET = ee a",
+      "Tol ot val a4. 278 sls 000 Se = ele Se See okt ete te Se a",
+      "eee",
+      "=",
+      "Sie oS ete se",
+      "OY 7 ae",
+      "w tae en es Py Ww Ty JAS ow DOG LY +H} So 2 =e Se et",
+      "ae",
+      "om am se cas a ae SS",
+      "Kembali t ¥4 . he ee t 7 =",
+      "ges take te ASU =",
+      "=",
+      "Tot 4 : as 1 we Oty “J : i717 ; Ff : = =",
+      "se",
+      "=",
+      "*:",
+      "arg",
+      "e333",
+      "3",
+      "=",
+      "3 cs *<",
+      "2 . Th Eee 3a :",
+      "= ass",
+      ";",
+      "=",
+      "? ; a3",
+      "| See",
+      "; ee",
+      "os oe",
+      "Bais aie a Se",
+      "Be. See, ptt. ere",
+      "A “ <",
+      "| ' te",
+      ": | AS, ok, ie",
+      "rs eh P=), :",
+      "res ~! ned ” yin sie 3 ot papty ‘yy ie ae ve a tea 2) > Te Fa _. pian. S >. ce et x = «te » 4 .",
+      "“ee Vin ho a, Aves AD if eiy*y . 3",
+      "| ms ae. ae : a: ;- ‘Se",
+      "a",
+      "ne met. da : <<",
+      "‘",
+      "ik at 4, ema : “",
+      "By Sa, Wes 82s . . a. $.%. =",
+      "a eae:",
+      "a eer + ig Fos at te ae Trt a eee 2 oie te ns ee iSiviage me bs ¢ Peg a ‘ab. 4 : 4a ae . ep pM gabe w TA , A ty om te st a fe ye &",
+      "; i 3 ete a = . Y 4 ra? Sore ad ene “ soa 7 + oe Rar ad a. Tike all fe 4 “ eet as Ee asad “27: : ae ¢ 4; Aetnt he a ‘ fils a”, = eer OU es Xe IG h aha aie Vas Re ve vee BF eet, 1 Sh “a Paths oe. cary - as 2 aoe ty? aS -* c“. wy ‘ec Sm c—%~ =",
+      "iF] ae = \" . \"toe Se",
+      "he : << <",
+      ". “<s f< = «",
+      "ws = @",
+      ": > SM wees <=",
+      "7° ye",
+      ">.",
+      "-"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "changeprice": "7"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "ROTI UNYIL",
+          "cnt": "170",
+          "price": "272.000"
+        },
+        {
+          "nm": "PAPER BAG BESAR",
+          "cnt": "1",
+          "price": "6.000"
+        }
+      ],
+      "total": {
+        "total_price": "278.000",
+        "cashprice": "300.000",
+        "changeprice": "22.000",
+        "menuqty_cnt": "171"
+      }
+    }
+  },
+  {
+    "lines": [
+      "so",
+      "a> te ? Put y i. Pte ’ ee = aes . Pet",
+      "ea. a “$ - r - oeume aiz late 4 shel ; at rep ee at i? eae Pee Ne fe eis) = “a oie a ad ‘ ren rs ys , *, *) ea he > ese, eee RR! ee ml oa }",
+      "peta Tee es fact = ane . I . ? - Ae, ek Oe *) Rey ELEY aa % 7 el Pr) ec a “ad Nea “e em anes",
+      "G2 then Ate. 7 % - beet Py x wan Bee SSS ee * (eee His d",
+      "bee > terrae om ~ af ~ 2; br, ere tah. ey xP, ‘ ety otal tee all oe re aS ages a Fed Pe aee t coll eve } Sa ca Fe",
+      "os oar Er a",
+      "F _ ee he",
+      "WAR Soo ee, Ge :",
+      "Sats Fare Osan due M Fae ORS up +e el nTSy ite = a hae Js’ nl a pO esa o he By eas ke cf . 3",
+      "-",
+      "re tA ee tee ban fs Sew a me ee Ps oh Ker PS <a . f :",
+      "iy tak Fe Ea x s Ws [ _— : ae . é rath diane ret 3A eat 3 : rt Fersht } , Pate Lt oe i > an be A ’ vee $ tS at CEA A Sey th in & we ~ 7 44 £ Py A vny vaigey hes",
+      "als ae 3 pa > - ‘ cv aR? 8d 5 : om BET eae Tt CE als eae ; “pe, aire Reread & mire EY Veit te : SORE i?",
+      "Bae ti ats Se es ig - he Seen 5 TO seen. ore, = cy ele oN » rt st ‘ ~ Pie",
+      "MST $, o mae. ra Cy et . .",
+      "ah ite ia : ~ . wr A : i Al",
+      "a mee Seaton ; ¥ we , R ; cosy ri ‘ Se Resi ae ee TEE bin Vd ah * 4 . mal",
+      "; a",
+      "nse Ss ee Tey AR ; > an ; Toy f la A agi ae wey Ay Aes eo see - Taman",
+      "Pile",
+      "ade ie i + PTR, ts Tea jee : ae . = Ratt” oe eB, F y = Sh RES es ‘toe ee oe aN me pas a a See eel",
+      "a ; = 2 ™!~ , Pd Sil yr =i atl . a hs eet",
+      "17 b 7 ‘a 2% * + s ( . wae : ae en xt OS! at f oi SS eae Go ce Die - ad + a > Bae . - . » ae] é ager na",
+      "hat = ’ € ‘at aL ae Aes Le - x",
+      "\" ‘ Cite",
+      ", Ad",
+      "‘ i,",
+      ". 4 << ot einer ah la i os. ee) a oa” eS Sug",
+      ": ‘ ; e Ve; £ baste - . —— 2-9 ‘wee a io? Rae ~ a +> Sy ee",
+      ". : | “7 4 . RB 4 ah Si} ov ‘ A\\-- - a ea SY werk esa Ake eS ? ‘ = > i - N . | 4] ] i ¢ p, « $5 . — be ow . * Tha ne _ “ re te = OF sve +» ah . ee 4 es x, ay Eg he, | fe ay aN.) mlb, oh > Eee 4 Ab- be mea ba Fe - =¢ a) Py ‘oo Lae, ie ist apm fh Mees Ww ens ? Wah « eae a a ——S a wy Pig a ie mate wert Pas, oat “ 5 ‘ fb Sa wae 4 te: av es mos c,h an Sh -¥ ;",
+      "ec, “. cath: eT at 5 . Beene ora ay FURIE oH oe ees Cee EEA",
+      "et A ; 5 i tice oi fy AF hy Pom 9 % Chace USL we Pee ae = a rath) Pay ee tate trot Sg Py aT eines ad | ofS Ls te aT Sc Ded ho tal eS +2 wd raakee z eae STA te3 ” Oy As ae a EG eee £5? ky a tery: LS “ a > ca A yeaa Se ake ‘« <7 aa pay ab Apex > og oS : ‘oh ben ‘AD igs ae Mine >",
+      "i ‘ Ss y ; ; aes Stintes ; reat Pu Co PS Phere (Peat ie leah. <<, ie a ieee! + .} Gea pi > ee ag Sarees Beto Sip ps Gan im <a oF < SrA is ces eS hy a Fat 4's i, ae Bile eA Aer Oa ® s tar Th oe at he ti sht Bap gies xs Ratner, mt he eae ws rte ree ‘ is “Rata. sy fe See 7 f= aA. a. sind i a a A emt ee AL ep aris rats ie At = ettiecae A fo Ae” va ae sree od coe e ye oh ey eed jaa i ited Wepre eee ee a ~e yey : ye its I~) La pe pe ie = et eerie ig ht aheng a rea en ead st a Ani ss foi mS ; r ae Sam, a Aes oe ae | Flt i ee oa . ’ i a \"i can : . ach ae ‘ep Sard ae wad ae Be) Pee “+ <4 4 oS Ce ei, ae \"i Lye) ‘ ‘",
+      "‘eT eee ~° OP jee ailing ite Seer Warne aoe sab. by te apy at’ in kan rd Pos bad ee i eet ‘ ec rg hes ea ye bee Py een Rape ihm ey z, Pe ras yeer Rk * ct ob yee er, 4 a FAs ae \\ A ver om ty So as . ion : F) - eo ’ ie . as a oot awe Sch Ee mts Sica 7 b}",
+      "<hy Weetotgevat- 4 £ Sie: ? a eee. red *h Nee ort eS Vesely Me : P 2 st: ar ae",
+      "Z - . Sr eek en of ee tas Vga “ » Bee he ome ee Mihai ‘i i eee oe Aa es : ; ao ; 5 saSiats os =:",
+      ". rt Tamas",
+      "Si",
+      "Pi A, ae > Sear Ane, 4 sf To at ee t Papen & ae: . a",
+      "Ds ‘“ cx +S , . Paik «tre _* lgae PRT OAA Ee st Aer Care ee ST s",
+      "epee Gant a eae eel Salt",
+      ": es be © 22 aa",
+      "RAL we, Ye oS u ! se: Fas",
+      "yo e- ? ans Pe",
+      "aes t a Oe Ly",
+      "tae",
+      ":",
+      "ete ore aries “tre “ Pe BS eo —— Fee ; a NS - fet a 4 eeg? \"",
+      ", t Aone",
+      "J ‘ ‘ 4 \" ( Sex rw eX; aah",
+      "v 7+",
+      "S : ae",
+      "~",
+      "3 ae",
+      "?",
+      "‘ “,",
+      "tory",
+      ". - be a7)",
+      "- eth",
+      "7 ’ ry. Oe.",
+      "Ay",
+      ". . ‘ oa = ow",
+      "ata",
+      "A y",
+      ":",
+      "+ . -.",
+      "a 7 4 , ne ‘Bierce",
+      "> vos",
+      "& ' - he ae Ao",
+      "(Si",
+      ".",
+      "~~! { , ‘>",
+      ", <",
+      ": ‘ <",
+      "‘ ;",
+      "- .",
+      "F 7s",
+      "a *",
+      "me",
+      ":",
+      "J",
+      "I t",
+      "» ¢",
+      ". :",
+      ": Fy ix",
+      "e .",
+      ": . “ : .",
+      "‘7% ‘",
+      "<",
+      "« > ee: zt",
+      ".",
+      "; . ca 4 3 ay",
+      "\"",
+      ", Z AS Aas!)",
+      ": : a",
+      "t I = =",
+      "‘ - . ? rr",
+      ": : 7 4 rn ot",
+      "Rs A",
+      ";",
+      "gine . . J ae",
+      "t",
+      "7 Prom",
+      "P",
+      "big : A",
+      ":",
+      ":",
+      ": S - , ar 3",
+      ": a2\". i",
+      "\"",
+      "‘",
+      "i a",
+      "‘ 7",
+      "= “ . 4 2 Pie! Sa He",
+      "-",
+      "i My",
+      "endl Vay APY",
+      "| ‘eu",
+      ":",
+      "| ‘ : iva S",
+      "“lla Y- \\ tel Nana:",
+      ".",
+      "a :",
+      "oe",
+      "ri =7 J ?",
+      "; : J LU By",
+      ": at",
+      "eae r } | Se eget ee Sc AP a",
+      ". Py ons . a oe s",
+      "Phe igh om, - ae al",
+      ": : eae eae",
+      "x ; ate Ss ee B?",
+      "|",
+      "‘ J ‘ 5 ae i. r ae",
+      ". ¥ Fog",
+      "“zit a ss | = . ae : Sayeee",
+      "COT",
+      "aad hae ioe 5 . ’ ri",
+      "eS arc , POET Ne",
+      "r ~ ae - . ' . DAY P ee ooh bs Pim o> dea",
+      "nt - ‘aa",
+      "r",
+      "Gare \"a ‘ aed fad a An",
+      "os - /",
+      "ek 4 es",
+      "SES ;",
+      "a “at",
+      "Di",
+      "y",
+      "oF a 4 fas esa , wit Te” tw",
+      "ang tae! be ’ ¢ A eh =",
+      "‘ ; : an tay, y",
+      "—. ‘ ae | ops ae eX eo?",
+      "5 I f",
+      "\" a 4s 2) 4% + se",
+      "| gy Ss wes \" ry ‘ aa a wie Ps at }",
+      ": } + Ree oar",
+      "4 :",
+      "a ©",
+      "is ‘",
+      ":",
+      "» aa ; nee! a",
+      "~",
+      "i = Ph i",
+      "‘",
+      "a , -. : Eee =f 4 .",
+      ": Pi",
+      "So .",
+      ": as “se ail",
+      ": ef : > ede ra Seager saa Fr. ai Xe <<",
+      "vx : = ie com : ¥ ho art ea : Fe eee ;",
+      "4 ( =",
+      "ee i ce ane sf",
+      "pint aa! PA PaO",
+      "‘ wT",
+      "pie, eas, eat .",
+      "- uae Se TS aa",
+      "1 “Sa il",
+      "»",
+      "bp! a Pal ;",
+      "4",
+      "it",
+      "ea eh",
+      "oS “oy 2",
+      ")",
+      "\\",
+      "phe et ee {",
+      "Ss ‘a2. eae “a",
+      "My, :",
+      "we",
+      "Are'a ;",
+      "‘7",
+      ".s :",
+      "+ , . tts",
+      "b. -",
+      "ia)",
+      "AL 4",
+      "2) aan) ‘ |",
+      ",",
+      "a ne",
+      "5",
+      "or 5 *.",
+      "> A e wD. “i I a Do 4 1 ew ; Oe ee ine ey Y et >i) a - ae",
+      "‘ .",
+      "0 7",
+      "f",
+      "tera . ro K € ;",
+      "& - neo",
+      ", Ne",
+      "Fees Ee ; : ; oA ad a = has",
+      ": Siro ‘ %s ¥",
+      "r i | >",
+      "ae . r .",
+      "=o Ray",
+      "ue toa ae :",
+      ", hs hone",
+      "bs ¢ . se ae as, eee 2 — - {> 2 . CPS +",
+      "rt Sere te",
+      ": we",
+      ". vr . . = 0 hed ~ >",
+      "a . , es*",
+      ";",
+      "mT hee ; Hoe a 2 » hae",
+      "‘",
+      "ry ; we Lo, Hie) = > .S ae a ‘ ‘",
+      "ae ; eas rig ~~ ‘ ‘",
+      "-",
+      "¥ ; oe - ree",
+      "ull ip",
+      "hy ria? - ee ee a Ae ae eT",
+      "PP Lehto orae ae © eee ‘a er eT a. : i | aw eek. its tte ie ahinat Be. choos el Pe ae hy a",
+      "' i pr 4",
+      "figs a mate hs. Sek as Powe N ra hu, .",
+      "~ ree ai * a ee ae Pe dN gs pi OT ae terete etd bgp a beta ore ii) on es Fe tate ls See i >",
+      "yaa erm | : la _.' Tages oa 13 fe ws es",
+      "om",
+      "et he",
+      "Dig. “a | ee : gy a Ta ; oF ‘ ee = = Tyee\" — dt 3-—¥ 4a",
+      "a’ age an , ud ue tae, A Pg bert aa oo som, ; — cok oes: 7 tate ; , es .™ ~cAR : Leah h",
+      "tr = moe wae oe re Lal A rr wk Ans oP = a edly ae Pid ra ee",
+      "= Fe th 8 tl a ae ‘ ous . j 4 of , TP Ca eR oy eres, wet x eae ae ater eh ae ek Saba oe aus ee an eee ae eto, oee. ro Aate al ‘ale al a 2 RS Soi 5 woke ae ane Tie *",
+      "Sa: ; : : . ae te oie | Cha ~ pelt eae aay Ae . : OS © abt vet meee i953\" ¥a is aa (ier ce",
+      "- te A :",
+      "' Pe. caer ~ ‘ e ey” ek é Ua ee ‘Spe ie od aka el Pee | ee “a aa oot ‘ -e",
+      "saat fe : , ‘ Pe res tery ‘ ono Sah oe + ern lp ‘i ah Ue ae ae 3",
+      ". > TS 4 | asd ' f wh a = ° | : a ‘ a oo ; : ies = , ae ae = ee ; Eee oA ht SAG J id ors ‘gf be raed ames 5 ES = bes ea TAO te, Pe en 5 ee Se ee eh haba eh | “ er etre! Weis) Nie a. ste ve pi Sa. a? 5 pe A oi poet PrN ss oe",
+      "Sisk. 7 t ‘ POA Fins. ee aa e\" re , A ik Sty 7 ate Hep ! eects ; . 3 ee ee >",
+      "Se ae i , P t ‘ : Gal 3 LOC > ATAT ay . ies => it i oe ik a- it ae a manned “pr 7 Sat oy EA *) ig. a Sta = os tee eee ee r, “whe - nl Pes neme 33 Ee nd Lan \" era vs ANOS y aw. 5s 1 a",
+      "4 > . ewer =) eh ee The Westen ie ‘ + voeret.",
+      "5 r . Mae ote aa Poe ae 2a Piet tt, 2 s aS ies a 344",
+      ". 4 — i » a ey mh e",
+      "- : . 7 x < . , i i - & rig tx ne iP:",
+      "- Pat reek’,",
+      "at > . sph J j Ke = ts ; -",
+      "iy ~ ‘ a",
+      "\\ , oe So Meee -s Te : Vel Mats. x be Rgh eek ee x cee, > Pe ; = a a h _\" ia koe . a ee nes = eae ie Let) Pe Lay 1 ie fy Z Seas 32\" as Weakest arc aM a ee ean Ce ae Bier fie’ F. Se ie i, reed, ea : Nae 7 et « )",
+      "Vert -",
+      "ee ¥ } 2 J > - , + ? ry edie =—— eee Fe Qe ES, r NS eee ee ees a Tage 175 bit Wey Cad 4, I= yf eeu ad pe tewgs har taS ay",
+      "a SL a “se:",
+      "at “ey er: | ed Si . a airs ’ Ya 1 i > iene, A ar “",
+      "et — sik = Dom ry",
+      ": eo oft s : Ye\". Dp Ryetag S i~ Bee cee ICT cof k= yea a > on Bena",
+      "' ke 5 DF Sa hava, va 1%, ate £ nse — nett ar tee ees oi tS seey Tot Mipest [se eet hbe - ae ‘ hy, Mf, at tay ie et ce",
+      ". MAP of fee «aa ay Se 8 a ma Te PP cigs Ne | 4 eh Fad BOT artes. at ed ne Sok! ex BS $5 a vaaae preage sg>s, | ye ead ‘ . Fab ee ibe! ae os vate “3 me 44",
+      "ea» ie ee <a Fs 4% Aes eS “0 ie eo Bs . oe ‘ ba gee > = al , *e wa Oa Se mt Fak. ee - . ve, pee tree aly (SALA a) Sa = ee rays , = ees as Mea arg “hoya ! bat +8 Ae",
+      "et Ree Ls 7 te es x",
+      "2 is Sip hie Bi ‘ dd > . : “ \"¥ » ee peek vat} > | Sees . a = ‘ wee (ee",
+      "Pye Wie : ve iS - res eS \"rel",
+      "¥ : J Rae 4 i ; * ee a hot Pe? RAD; \"5 ta: Ne, p> Py) ¥ Tae =, oy ‘4 ’ i ooh Pet",
+      "ae ee od SER eet Oe me ee Ss oe Fe ae + : i AS 7 at > tlt poh, aes ae aaa: i> Is ‘—: ie “a oe! 4 “3 v y SP Ty tee Le f aa vtan Sv ra, Pict sare + ieu",
+      "SS 4 x } Moo a * F ae | a ees Oe ss",
+      "tye: . wr te",
+      "BS wie = tn : ft ; es at ry ay 2 Caw Fe \"4 ‘ Mier’ bn > le ee 4",
+      "tt a i. : ut ie P-. p ~ ¥ ev",
+      "} a +s ESE Fa mis wad hes Re , * Th: TN tase h ee Pied &",
+      "% : ae et ,* ripe os) o's a oer oe, ae MA * Piem Aad = x SAA, eth: ‘ Fae Co 5 Sead “ ae lh “* , x te r oe. ita ae 8 2 Seid Fy we fa, j 4 eter \" 4 4 dk BD es (Tas - at hee pare Oe. Poo ” © + Taek - 4 * ly",
+      "7 o Dee Mies p=... \\ a i : 7A, i be p | ; ; : 4 + fs 54 igual i Sees Mie aia fii Pee WB, shes. ts hae tie aa Torr 25 & — . — 9 ee ee we Bs Skee wt “",
+      "“ $3 Pa! : © (Peek fot = r. ° ay a ; : : | et She _ a ’ Mes mapt Sat “ Tales CMI, 4 ete mi Sy SEE ae RS. B TASES pies coe",
+      "aR ; a. Dee",
+      "ad te 7 * er : ith Ue pet Ga oy, ae co . sf rae T ae",
+      "+ 4 ara . “4 a oe in \\n : ll ‘ Se eh ‘ae ee rar Pe SES J a. on | ae A Sn ie ore sa + ‘ y + 7 Pa oh et “4 yom sees ese oa ere ee a ees) eS . eae a , 3 ” ate Spat 4! ae Bite) 05 ‘4 73\" ae fs",
+      "\" ye rae) sp as]",
+      "a . oP ae 5 a &",
+      "’ Taper satay aa nf i ” ‘a s7t . 7 hee e xs ak ee oY a7 oe _ oe fe) , : ne rms . Cyl eerie}",
+      "Sule ey ii a aie ue ~ e -",
+      "7 nf ~ og ‘ . Jig 4 : : q ¢ ee a4 Ques . 7 one yrs Pid 6 {Me WV ey aR See +3<es ees | Veen “ate ~ CS rd =as8 en ace i hee Safytes fate Pos, * >i ne ee oy eT Ai Ee , lpia Bits) Pg < Pdi Na by > Be Vea) PS aN ° be) py oy Se Pid > os ear bet -“ a ioe oF",
+      "v 7 +28 on",
+      "We 7. i ear “ sy iN; avy ms : 3 F ale 4 — > i> 2 ‘bee os ¢ a aa Ph * 5%. Lee a — = = rar +f es eae + * ge at oS fae x OR ee vi 2 f* Ce rer eee '",
+      "aty ‘gheb ae ~ * bad eo) A Youre fh 7: - ~ ne ‘ ’ * sata. Sees Sta a <<",
+      "5 ht ame = Aree A ‘ | ¢ ~~. ats 15 ct “Sh. Te ¢ ee wie : a A ae 6 Ad os os ‘ i ho 7k . Raye oe tA ies: ia 7 + at iy na * 1S ae ere a ear. a re Ae Se :",
+      "eet ae oy , a. c, SS 24 See ae : eh eu?” 4 eo . £ Lane ares ; i 4 me Fe. yy a tee : “t e ; : ; - rs : . : see tT ae ¥ Cts. yaar. ar ahs 2 \\ Re Sats —- > Me ‘Fe Jay fF ys i b> * wT ri capt, a r fF sol v reach teehee ie\" Th bie a . we eet { mger ws ip. ry ye ate Bias Moga gear ee wD At Ne = Lak A al A wl. / ot 4 ie oe ae Sao Ap. RS : aS if. po e on “4 = , iete Pee. ae) meta a A wir et — 4 ao cr ayia, Da vars bh re at wins ape Be. ABM of ee. ag aes a Ks ye i ae roa x, Res ee oat s eal % ed ihe 4) Beats: Pe! e an tr ea \"\"Pilae Mp ee =F Pe fF } , it te te »’",
+      "aMeseait Dt ¥ etree “ dd Faececet ae r/ a ars",
+      "ae, ai, > 7 a 4, > U4 4 4 Je 4 Ca {tc eeeg Peer ae an ri ee At SG rere 2’. . er mide anata al Sy",
+      "oa reat ta SEN. 7) «* : Nester Ae eR",
+      "z Sau +4) % ar oe ne. SOO eT eau a = io Se ae ae 8 Ue",
+      "=k",
+      "5 Othe Ps fo AR oa A L Dene gis + F oy a i. ee Cue * A Ale jad p< i Tuy % a, 7 io fo 3 ~S es lower. YP. “fie ~’ we patti Ree pe, oe me lh Prat” Si ye eS Feet een? J 2A Grant he Ser. APS, ce oe Fens Yc ae ne 2 ~ S « <h",
+      "i i iy ‘Se Aa ie, f he 4 Be . ’ P<) et x cae - Ar * SS Bert aay Re aie sg rch Live D aaa ean s I We 52 - y",
+      "hee roots,",
+      "Ot ae trys SS.",
+      "aa 7 a ee T > oe - e eee J",
+      ">. Fe \"| L Peres an ako ate a. at, BOG tony wee ‘ Bm ta 4a or te A Vag |",
+      "ia ‘earr> f Ales | Vee Pig on Se - a LENS noo i—% 1 cad",
+      "S Yer ya a >t Sd da: = Wen Reseaie ae See s r b i +. ae one ae s Yar i fie eae ha RP hy .. é ee ’ ~ Aes V4 5",
+      "He Se ae “ eet",
+      "4 ft bt = 4 OQ Y, i Biss a? ee Xb -y J .",
+      "pen ‘ ¢ » B pty oi ae",
+      ":",
+      "a bones < rs vos",
+      "ae Nee mS > i * i eA ae ee : Dy ee rire t- meee = af - Hy = Pens Pa",
+      "alee) tee 4 3 tat Be 2.",
+      "yee, Leet Ne eg re et ; = ere ae i OF 4 ck a ate = fremereh FS tes hues el",
+      "iy dey ; he gos ad \" at ‘ . a Ve ea te poy tae <2.5 bg OA A, 4 ee f ier?) o a Swen aera,",
+      "aes. abe < 5 ree * ata ~l 4 y ae } hee ee Reis, +t sank s 7) pas aa rr cts é sts ra bee a, Se ee | i",
+      "te ee a St we 2) 2 . . Fim",
+      "Wan i. 4 ;",
+      "? Ot ae ne A eae ae eos pen As,",
+      "foe trea ig ee aL ‘a Se ee ol | ha ; er Shae rier ti tL t- Bie ‘z ote aN Sg ¥ a A . oY ooo Sok edt La A a en ; ae 1s = wots TS es Dh ‘how aes ae, pe oe i.",
+      "7 ie erate",
+      ": aa} Cee",
+      "a ' re, i re “| rue ae, ae ati el fees Tait Sat ae RPE",
+      ", \" < - in = cs. , ‘ “ri wad ag = < vo es a tek 2 Seda A. hat Se ry",
+      ". dm x » Y 4 ov 7 1 ee Nees Aap hos a: a ve Me fides Sa eS, ae > Ese, le i — f Nee, Bh <et ae]",
+      "A oe! a = & he Bhp RloAN CA bet - <%ie :",
+      "Po “y Ti) 7 i ea es ae a Et ow A",
+      "ke” ed > ' ; wt:",
+      "4s SN a fea Ao he * Sys iS Ne ¢ ae ee a Le",
+      "Aj a a“ Ae :",
+      "; Ay oy Pea * <3 . ;",
+      "out ' 9",
+      "‘",
+      "> ,",
+      "7 i,",
+      ")",
+      "- ‘ta i Pree \"* ‘ AA ‘ Ss ate : $e ee . Ww.\" )t-* Sap ; :",
+      ":",
+      "$",
+      ":",
+      ":",
+      "Y deme * Somes . >",
+      "' i",
+      "” 5 ht . we ;",
+      "7",
+      "y pe . iy 4",
+      "h i) tom Pt ‘",
+      "Z 49 a",
+      ". whoa , .",
+      "< 4 ; an oy ¥ a eu - aa, . os if pote , e,",
+      ".",
+      ".",
+      "a at ie ‘ whAe v re at pete",
+      ":",
+      "«2 \" a tr",
+      "hy",
+      "aa eget a Eee i ie,",
+      "gt ae i ;",
+      ". + Fate",
+      "feck ie Te rt. . :",
+      "eae ees c rap AW: »",
+      ":",
+      "~",
+      "LS ish oe ey i Ae iF Ba . ig eRe a - :",
+      "Pass LV = e, iste",
+      "ae y= oe VS : Bey ze ait ‘",
+      ", 4 ’ as. J fe —_ “ > ao",
+      "vs hte : ar st",
+      "ap te, ~¢ f' ‘+e -. 4 205 any Ro 5 x . eon = : ao ra ‘",
+      "ee a ia: ;",
+      "} tee > Z ,",
+      "ee ‘",
+      "ite ‘o: ped",
+      "fe a ;",
+      "J een ae",
+      "on",
+      ": -",
+      "= : ms aS f, = A - ~ d ay eae eee be + ae",
+      "' ¥",
+      ".¥ i,",
+      "F",
+      "‘+",
+      "|",
+      "\"7",
+      "|",
+      ":",
+      "-",
+      "wt,",
+      ", ea",
+      "7",
+      "7 :",
+      "ae s Fs Ke ae US \"",
+      "Fan, Ht PN",
+      "ag",
+      ":",
+      "P",
+      "rca 5",
+      "OO)",
+      "rs",
+      ":",
+      ":",
+      "J",
+      ": ,",
+      "/ y",
+      "MENS",
+      "=",
+      "2h",
+      ".",
+      "1",
+      "C .",
+      "‘ *s -",
+      "a? ne 4",
+      ":",
+      "‘ .",
+      "a -",
+      ".",
+      "- .",
+      "a e",
+      "f",
+      ".",
+      "’",
+      ".",
+      "’ -",
+      "a sy",
+      "¥",
+      "Sy",
+      ":",
+      "|",
+      "» - ."
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "A e wD. “i I a Do 4 1 ew ; Oe ee ine ey Y et >i) a - ae",
+          "cnt": "7",
+          "price": "0",
+          "sub": [
+            {
+              "nm": "te A"
+            }
+          ]
+        },
+        {
+          "nm": "r . Mae ote aa Poe ae 2a Piet tt, 2 s aS ies a",
+          "cnt": "5",
+          "price": "344",
+          "sub": [
+            {
+              "nm": ". 7 < . , i i - & rig tx ne iP"
+            },
+            {
+              "nm": "Pat reek’,"
+            }
+          ]
+        }
+      ],
+      "sub_total": {
+        "tax_price": "2"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "THAI ICED TEA (L)",
+        "unitprice": "16,363",
+        "cnt": "1",
+        "price": "16.363"
+      },
+      "sub_total": {
+        "subtotal_price": "16.363",
+        "tax_price": "1,636"
+      },
+      "total": {
+        "total_price": "17,999",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "i a"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "AOP Seafood",
+          "cnt": "1",
+          "price": "85,000"
+        },
+        {
+          "nm": "Omurice Katsu Curry",
+          "cnt": "1",
+          "price": "95,000"
+        },
+        {
+          "nm": "Earl Gray Tea",
+          "cnt": "1",
+          "price": "35,000"
+        },
+        {
+          "nm": "Hot Tea",
+          "cnt": "1",
+          "price": "25,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "240,000",
+        "service_price": "21,600",
+        "tax_price": "26,160"
+      },
+      "total": {
+        "total_price": "287,760"
+      }
+    }
+  },
+  {
+    "lines": [
+      "| 22,000 22,000",
+      "“any",
+      "i TOTAL"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "MARBLE CASTELA",
+        "unitprice": "22,000",
+        "cnt": "1",
+        "price": "22,000"
+      },
+      "total": {
+        "total_price": "22,000",
+        "cashprice": "22,000",
+        "changeprice": "0",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "3",
+      "J . rene.",
+      "°o",
+      "-Sedang",
+      ": 1 42,000 |",
+      "iTeMs:1 42,000 |",
+      "=",
+      "= Pay Total......-- Cash 50,000 Change ‘8,000 &"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Sedang",
+          "cnt": "1",
+          "price": "42,000"
+        },
+        {
+          "nm": "iTeMs:1",
+          "price": "42,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "changeprice": "50,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Seaweed Chicken",
+        "cnt": "1",
+        "price": "42,000",
+        "sub": {
+          "nm": "- Sedang",
+          "cnt": "1",
+          "price": "0"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "42,000"
+      },
+      "total": {
+        "total_price": "42,000",
+        "cashprice": "50,000",
+        "changeprice": "8,000",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "| SB 1 OR 28,636",
+      "| Chakocha Flt 13,636",
+      "1 Bbq Bento 13,636",
+      "Sub Total 59, 908",
+      "P.Rest 10 % 9,992",
+      "Total 6 , 000",
+      "Cash 70,000",
+      "Kembal | §, 500",
+      "|",
+      "i i Oe",
+      "Bem A Ree See"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "SB 1 OR",
+          "price": "28,636"
+        },
+        {
+          "nm": "Chakocha Flt",
+          "price": "13,636"
+        },
+        {
+          "nm": "Bbq Bento",
+          "cnt": "1",
+          "price": "13,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "59,908",
+        "tax_price": "9,992"
+      },
+      "total": {
+        "total_price": "6,000",
+        "cashprice": "70,000",
+        "changeprice": "500"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SB 1 OR",
+          "cnt": "1",
+          "price": "28,636"
+        },
+        {
+          "nm": "Chokocha Flt",
+          "cnt": "1",
+          "price": "13,636"
+        },
+        {
+          "nm": "Bbq Bento",
+          "cnt": "1",
+          "price": "13,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "55,908",
+        "tax_price": "5,592"
+      },
+      "total": {
+        "total_price": "61,500",
+        "cashprice": "70,000",
+        "changeprice": "8,500",
+        "menuqty_cnt": "3"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ne LL >» 7 rt",
+      "1x 52.000 52. 000 i",
+      "Nasi CampurBali ay",
+      "1x 22. 000 22. 000",
+      "|",
+      "Lefion",
+      "SubT Tt. 74. 000",
+      "|",
+      "omer 7",
+      "OAK 7. 400",
+      "p CASH 61. 400",
+      ")",
+      "oe Cerne Bee)",
+      "ae oe"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Nasi CampurBali ay",
+          "cnt": "1x",
+          "price": "22.000",
+          "unitprice": "22.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "74.000"
+      },
+      "total": {
+        "cashprice": "61.400"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Nasi CampurBali",
+          "unitprice": "52.000",
+          "cnt": "1x",
+          "price": "52.000"
+        },
+        {
+          "nm": "Lemon",
+          "unitprice": "22.000",
+          "cnt": "1x",
+          "price": "22.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "74.000",
+        "tax_price": "7.400"
+      },
+      "total": {
+        "cashprice": "81.400"
+      }
+    }
+  },
+  {
+    "lines": [
+      ", Oa eerie — _—_",
+      "TOTAL 26 ,000",
+      "CASH 26 ,000",
+      "—"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "26,000",
+        "cashprice": "26,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "CHOCOLATE ECLAIR",
+        "cnt": "2",
+        "price": "26,000"
+      },
+      "total": {
+        "total_price": "26,000",
+        "cashprice": "26,000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "—",
+      "ae",
+      "a",
+      "= la SS -",
+      "a",
+      "eR oe ;",
+      "’ o",
+      ",",
+      "exe wt’ ag",
+      "en a",
+      "‘S, SEE Set OO eto",
+      "——— Sgr",
+      "\" 5",
+      "-",
+      "a CEmas <-r3 ee",
+      "% fg",
+      "_— ee gl en",
+      "% :",
+      "mitt",
+      "“Sages ——— ee mn ae one Pia eer re roy :",
+      "——— ——- ee ere ‘ r*",
+      "= : ie",
+      "Ss ‘",
+      "5 c :",
+      "————",
+      ":",
+      "SLL",
+      "S : 7 i ee a ee a OE",
+      "n",
+      "118 Round Wagyu (19r) 47.200 ee",
+      "ee 1 Wagyu Rice Box 10.000 §&",
+      ":",
+      "-—--",
+      "a",
+      "52",
+      "57.200 Zz",
+      "5 TOTAL !",
+      "Z",
+      "€ ¥ I eee bam a > eS = Mee ee 7 gi < : eee",
+      "F",
+      "SP es &*"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "5"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Round Wagyu (1gr)",
+          "cnt": "118",
+          "price": "47.200"
+        },
+        {
+          "nm": "Wagyu Rice Box",
+          "cnt": "1",
+          "price": "10.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "57.200"
+      },
+      "total": {
+        "total_price": "57.200",
+        "creditcardprice": "57.200"
+      }
+    }
+  },
+  {
+    "lines": [
+      "CRS ae",
+      "Ny pithy yi *. A hs oa",
+      "Ni Meeaigitc aicee aN",
+      "$i ta CASE a Lee £2 es.",
+      "‘",
+      "SMe as ots wiege ay",
+      "ARTE fo 20 XA",
+      "BN Meese ye",
+      "Y",
+      "‘ BA bo e Ai",
+      "a",
+      "KROL te 26, 1 ATS: 2 KENTHIR 2 42 .000",
+      "Preeti pe taes 2 KOL GORENG 6 000 |",
+      "ge 2 TEH MANIS 8.000",
+      "SHH 4 ne ook. aru) hee",
+      "pe eres subtotal 56 600",
+      ".",
+      "|",
+      "ants Total 56. 060 ?",
+      "np ae CASH 56.800",
+      "Voisrae Kembal]ian 0",
+      "ee Be"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "KROL te 26, 1 ATS: 2 KENTHIR",
+          "cnt": "2",
+          "price": "42.000"
+        },
+        {
+          "nm": "Preeti pe taes 2 KOL GORENG",
+          "cnt": "6",
+          "price": "000"
+        },
+        {
+          "nm": "ge 2 TEH MANIS",
+          "price": "8.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "600"
+      },
+      "total": {
+        "total_price": "56.060",
+        "cashprice": "56.800",
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "KENTHIR 2",
+          "cnt": "2",
+          "price": "42.000"
+        },
+        {
+          "nm": "KOL GORENG",
+          "cnt": "2",
+          "price": "6.000"
+        },
+        {
+          "nm": "TEH MANIS",
+          "cnt": "2",
+          "price": "8.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "56.000"
+      },
+      "total": {
+        "total_price": "56.000",
+        "cashprice": "56.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "“peers op ei 41.000",
+      "1 *RhUM 0",
+      "1 Pastry Keju 20.000",
+      "4 Total 31.000 —",
+      "Bayar 40.000",
+      "Kembali 3 000",
+      "|",
+      "3 |",
+      "sa",
+      "| = ”"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "“peers op ei",
+          "price": "41.000"
+        },
+        {
+          "nm": "*RhUM",
+          "cnt": "1",
+          "price": "0"
+        },
+        {
+          "nm": "Pastry Keju",
+          "cnt": "1",
+          "price": "20.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "31.000",
+        "cashprice": "40.000",
+        "changeprice": "000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Large 1",
+          "cnt": "1",
+          "price": "11.000",
+          "sub": {
+            "nm": "*Rhum",
+            "cnt": "1",
+            "price": "0"
+          }
+        },
+        {
+          "nm": "Pastry Keju",
+          "cnt": "1",
+          "price": "20.000",
+          "sub": {
+            "nm": "*Plastik kcl",
+            "cnt": "1",
+            "price": "0"
+          }
+        }
+      ],
+      "total": {
+        "total_price": "31.000",
+        "cashprice": "40.000",
+        "changeprice": "9.000",
+        "menuqty_cnt": "4"
+      }
+    }
+  },
+  {
+    "lines": [
+      "600i-Flastic Rag Small",
+      ":",
+      "fotal Items z",
+      "_ Total.",
+      "40.000",
+      "Cash",
+      "- Tendered: e",
+      "Spee"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "4003-Blueberry Fuji",
+          "unitprice": "40.000",
+          "cnt": "x1",
+          "price": "40.000"
+        },
+        {
+          "nm": "6001-Plastic Bag Small",
+          "unitprice": "0",
+          "cnt": "x1",
+          "price": "0"
+        }
+      ],
+      "total": {
+        "total_price": "40.000",
+        "cashprice": "50.000",
+        "changeprice": "10.000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Cha Keaw L... x2 » 60.000",
+      "Cha Keaw L... x2 » 60.000",
+      "BCA PAY... (100%) 60.000)",
+      "Total » 60.000",
+      "EDC 60.000",
+      "i)",
+      "©"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Cha Keaw L... x2 »",
+          "price": "60.000"
+        },
+        {
+          "nm": "Cha Keaw L... x2 »",
+          "price": "60.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "creditcardprice": "60.000)",
+        "total_price": "60.000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Cha Keaw L...",
+          "cnt": "x2",
+          "price": "60.000"
+        },
+        {
+          "nm": "Cha Keaw L...",
+          "cnt": "x2",
+          "discountprice": "60.000)",
+          "price": "60.000"
+        }
+      ],
+      "total": {
+        "total_price": "60.000",
+        "creditcardprice": "60.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Thai Iced T..x1 20.000",
+      "\"",
+      "Subtotal 20.000",
+      "Cash Change » 2% ~ 7\"",
+      "©"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Thai Iced T..x1",
+          "price": "20.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "20.000"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Thai Iced T. .x1",
+        "price": "20.000"
+      },
+      "sub_total": {
+        "subtotal_price": "20.000"
+      },
+      "total": {
+        "total_price": "20.000",
+        "cashprice": "20.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      ". a” a . a b ‘ .",
+      ". \\",
+      "A We o* @ eH. ‘ ; . . ¥ a . eat <",
+      "j :",
+      "t : ¢ ¥ *",
+      "” eo “",
+      "Ny os 4a, fe f",
+      "s",
+      "-",
+      "‘",
+      "<a \"e",
+      ".",
+      "os \"4",
+      "o",
+      ". ,",
+      "*",
+      ".",
+      "‘ ,",
+      "¢",
+      "ee. ‘ ‘",
+      "“* . .",
+      "teed",
+      "* - oo",
+      "= Se ee eee ee ae ree Sa te",
+      "eet SS SS SSS SSS SS SSS Se Se",
+      "‘ot ~ |",
+      "as 2 =",
+      "ae a ere",
+      "PAA ite aie ages ache ee nen",
+      "Be \"",
+      "Ee ron aa oe ee eee",
+      "Sa ECAC oa te cal etee ee oe ee,",
+      ":",
+      "ROR ce ee ei",
+      "Mere ola Weer asc Ne sPeapeeeg an vases ae",
+      "Sis Pee er een Aenea Rete, aig",
+      "TRS ad ig neta Se A Sits See eee dae Seen"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SEAFOOD MARINARA",
+          "cnt": "1",
+          "price": "85,000"
+        },
+        {
+          "nm": "CREAMY MARINARA SALMON",
+          "cnt": "1",
+          "price": "85.500"
+        },
+        {
+          "nm": "LYCHEE ICE TEA",
+          "cnt": "2",
+          "price": "77,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "247,500",
+        "service_price": "14,850",
+        "tax_price": "26,235"
+      },
+      "total": {
+        "total_price": "288,585"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ro",
+      "Se .",
+      "1 Viet Milk Coffee 25 .000",
+      "+Hot",
+      "+M",
+      "Subtotal : 25.000",
+      "Total 25.000",
+      "CH 25,000",
+      "Kenbal ian Ro 0",
+      "i"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Viet Milk Coffee",
+          "cnt": "1",
+          "price": "25.000",
+          "sub": [
+            {
+              "nm": "Hot"
+            }
+          ]
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "25.000"
+      },
+      "total": {
+        "total_price": "25.000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Viet Milk Coffee",
+        "cnt": "1",
+        "price": "25.000",
+        "sub": [
+          {
+            "nm": "+Hot"
+          },
+          {
+            "nm": "+M"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "25.000"
+      },
+      "total": {
+        "total_price": "25.000",
+        "cashprice": "25.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "?",
+      "2",
+      "' 2. ~ ¢ ,",
+      "' -",
+      "ay > & @ \"’",
+      "~ ). we",
+      "‘ . >",
+      "7 %",
+      "s",
+      "5",
+      "- ae > 3",
+      "aA & % a",
+      "v _ ~~ * ‘",
+      ">",
+      "i",
+      ";",
+      "-F oe = ert 4",
+      "- tts :",
+      ". y . . _. “* i s q : . «hae a aw oe | yo 5 she ™ if i > 2 Ps eo!’ Py",
+      "Teer : tar ey Prise? i. Fler teste Lass - , ok f y¢ Aa y .",
+      "a. + > & Ses » tog’ ee a -~ “ae “We ? Sa 8 AD v",
+      "+ . i #* Fe ; wre 3 : 5 \"> me 24 £G",
+      "5 : . v ss",
+      "7 =e =",
+      "sud 4",
+      ". rm 4 , SS A: ‘",
+      "Pe = os",
+      ": ae » > * i, ‘ Lal « we r 9 .",
+      "[+2 Pi Ps at _ . - ee! . v Y ei 2 4 YF",
+      ">® t :",
+      "7",
+      "afi 2%,",
+      "Fg. a | As *4 24 Stk . ec on 3 Ff op of",
+      ",",
+      "- % was | ., £@ § a 4 im Be FE",
+      ": ef §",
+      "maby 7h ke ean’ ; + a",
+      "Rare” pd a : ee ee “ . _",
+      "«9 . % ¥ > a 2% oe Ene + Wie : . s 4 r _ “~",
+      "4 » ’ 5 3",
+      "F Pega PS ee Fey ests : - 7- :",
+      ">",
+      "ee ’ ¢ Be’? @ = hme 7 77> wr?",
+      ". .",
+      "wr .",
+      "° ¢ . t . ‘ © a\" ; , . .",
+      "“~ :",
+      "‘ : ‘as ‘. 5 is 2 5 b a ; - : ; ‘",
+      "% at Fe abet ’ P p",
+      "oe",
+      "a -",
+      ".",
+      ": wei 4 ‘ .",
+      "®",
+      "J",
+      ", .",
+      ",",
+      "> ms 4 4 Ts }9 i\" :",
+      "sah",
+      "P",
+      "7? wat eee! vie Ya 7 Fae | “>",
+      "‘ > \\SiF fe FS y pt i :",
+      ".",
+      "£",
+      ": . ° Te “ : of se & Tet Pi \"ote “Wao bat.",
+      "OF",
+      ".",
+      "+ . ho te. s",
+      "Pa .",
+      "~ a",
+      "2",
+      "“a 4 - 7",
+      "14",
+      "-",
+      ". ” =",
+      "-",
+      ">",
+      "d ,",
+      "tas ' = d",
+      "«",
+      "| mn .",
+      "* —_ oe",
+      "3: ao are, 3 ra . ;",
+      "t : s , } rs Sie A mS > She € 0. ‘ be , A * > 4 = é~ ‘",
+      "* rd | -",
+      "tone ae inten Ne Tis “Ee So 36 o SS 3 > ie eas wm Ss cs i xe “3 ‘ 33.5 z ent > =. : —— ‘e * rd 7 7 . .",
+      "a",
+      "— Sota of <a> =",
+      ": ‘ . *. * ¢, et, = >",
+      "i ou oat —, sa, . ="
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "XLB Org Pork 10x",
+          "cnt": "1",
+          "price": "78,000"
+        },
+        {
+          "nm": "Sicito Babi",
+          "cnt": "1",
+          "price": "65,000"
+        },
+        {
+          "nm": "Hotplate Tahu",
+          "cnt": "1",
+          "price": "58,000"
+        },
+        {
+          "nm": "DF Fish Fillet Garlc",
+          "cnt": "1",
+          "price": "108,000"
+        },
+        {
+          "nm": "LM Pork Belly",
+          "cnt": "1",
+          "price": "88,000"
+        },
+        {
+          "nm": "Siew Mai",
+          "cnt": "1",
+          "price": "38,800"
+        },
+        {
+          "nm": "Kwan Yin Cup",
+          "cnt": "5",
+          "price": "50,000"
+        },
+        {
+          "nm": "Herbal Jelly",
+          "cnt": "1",
+          "price": "38,000"
+        },
+        {
+          "nm": "Onde-Onde",
+          "cnt": "1",
+          "price": "38,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "561,800",
+        "service_price": "42,135",
+        "tax_price": "60,394"
+      },
+      "total": {
+        "total_price": "664,329",
+        "menuqty_cnt": "13"
+      }
+    }
+  },
+  {
+    "lines": [
+      "bat I Pes “TS me ree ang Te May",
+      "5",
+      "tite, a Re th =k wine an = = | Rn",
+      "ee",
+      ":",
+      "= * en",
+      "~ ales =",
+      "~ eo mane",
+      "ta",
+      "SS ay =",
+      "; aS = Sa Sa Te”, =",
+      "= — FT eS",
+      "ah. ee",
+      "ee HS — ee Siero",
+      "© Spans weg ~~ bea ee Se ee",
+      "aaneee rt Fa oes eh a tm a mia gs SETS nn",
+      "ee 4 Ey on eg --- ~~ = = =",
+      "Fetes oS Tae se",
+      "a, ae (Pi plies mg",
+      "Fetes Ree eee",
+      "SaL? Suse",
+      "TN TO Bi Te v= Smee SSS Sarasa a= eer Ses Ss",
+      ":",
+      "WG-5 Sem es s Se oe",
+      "eto ar Wee 9 WA i 7 f ) } ny! Rn ANA Ee OE ee eee",
+      "2g eee ea aes BASE STs",
+      "Bian eee a a ee a a mm do et | See ee ae",
+      "PRESSE Oo eee ok eee SO ag ees: Sronneas",
+      "Ces inne a ae",
+      "oe OP OGIRE Wty ne 3 2: SO ac ~ pam",
+      "Pel",
+      "SS Soe core Poe eee",
+      "aa ge ORS wee ce es SS os",
+      "~s . - pee",
+      "c Paes ae",
+      "ee",
+      "x See. SEG NOUS ye ne ete a",
+      "Se ee ne ae",
+      "Mise oe Se, :",
+      "5",
+      "Pate",
+      "ee AE ee cen",
+      "<",
+      "‘ FAB a te aes",
+      "An ne Rpts ea",
+      "i, pel heb iees 4",
+      "nck ae a",
+      "Y 2 gt Lene lite: os ner ean aia ai na ann ee",
+      "~",
+      "a",
+      "Sa 3 = ae",
+      "eee",
+      "ge Pa, ae",
+      "= So",
+      "ng ee,",
+      "a Lise"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "VANILLA CHOCO HEART CAKE",
+        "cnt": "1",
+        "price": "180,000"
+      },
+      "total": {
+        "total_price": "180,000",
+        "creditcardprice": "180,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "a oe",
+      "ee",
+      "o",
+      "—— .——",
+      "Populaire Cho .Jate",
+      "1 4,500 4,600",
+      "Paddle Pop Ch .:o Magma",
+      "1» 3,000 3,000",
+      "Sub Tota} 1,800",
+      "Pajak Resto (10%) 180",
+      "Total Bayar 8, 2h0",
+      "Uang Bayar | 10,000",
+      "Free Kembali.in 50",
+      "Tota] Kemba ian 1,800"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Populaire Cho .Jate",
+          "cnt": "1",
+          "price": "4,600",
+          "unitprice": "4,500"
+        },
+        {
+          "nm": "Paddle Pop Ch .:o Magma",
+          "price": "3,000",
+          "unitprice": "3,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "1,800",
+        "tax_price": "180"
+      },
+      "total": {
+        "cashprice": "10,000",
+        "changeprice": "50"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Populaire Chocolate",
+          "unitprice": "4,500",
+          "cnt": "1",
+          "price": "4,500"
+        },
+        {
+          "nm": "Paddle Pop Choco Magma",
+          "unitprice": "3,000",
+          "cnt": "1",
+          "price": "3,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "7,500",
+        "tax_price": "750"
+      },
+      "total": {
+        "total_price": "8,250",
+        "total_etc": "50",
+        "cashprice": "10,000",
+        "changeprice": "1,800"
+      }
+    }
+  },
+  {
+    "lines": [
+      "A Py \\, aes",
+      "-",
+      "i es",
+      "a ' : S",
+      "2 Cheese) Burger 36, 364 4",
+      "1 Milo 9, 9] =",
+      "| a",
+      "SUBTOTAL 56,",
+      "364 | i",
+      "| PBI o/s, f 6, 636",
+      "TA, Y. 62, GOO ;",
+      "Aum",
+      "1A UASH 4 ), 100, 000 :",
+      "Unanige 38, 000 y",
+      "y ?"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "2 Cheese) Burger",
+          "cnt": "4",
+          "price": "36,364"
+        }
+      ],
+      "sub_total": {
+        "tax_price": "6,636"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "French Fries",
+          "cnt": "1",
+          "price": "10,909"
+        },
+        {
+          "nm": "Cheese Burger",
+          "cnt": "2",
+          "price": "36,364"
+        },
+        {
+          "nm": "Milo",
+          "cnt": "1",
+          "price": "9.091"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "56,364",
+        "tax_price": "5,636"
+      },
+      "total": {
+        "total_price": "62,000",
+        "cashprice": "100,000",
+        "changeprice": "38,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "%",
+      "be Sg ied Pe er ed Ms",
+      "AMTMERAL BOL 1 8.000 8.008 =",
+      "4 cen tora. 54,000 >",
+      "3 OTUMI 110,000",
+      "“— SG . o i “4 , se fh HAAN Gg ms “ag ‘pt",
+      "Bd ee ‘ wr ; a “™, vated a ANS"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "AMTMERAL BOL",
+          "cnt": "1",
+          "price": "8.008",
+          "unitprice": "8.000"
+        },
+        {
+          "nm": "OTUMI",
+          "cnt": "3",
+          "price": "110,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "ISI CAMPUR",
+          "unitprice": "43,636",
+          "cnt": "1",
+          "price": "43.636"
+        },
+        {
+          "nm": "A.MINERAL BOTOL",
+          "unitprice": "8.000",
+          "cnt": "1",
+          "price": "8.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "51,636",
+        "tax_price": "5,164"
+      },
+      "total": {
+        "total_price": "56,800",
+        "cashprice": "110,000",
+        "changeprice": "53.200"
+      }
+    }
+  },
+  {
+    "lines": [
+      "TOTAL 20,000",
+      "|",
+      "CHANGE 80,000",
+      "|",
+      "jpn"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "20,000",
+        "changeprice": "80,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "WHOLE WHEAT PAN BREAD",
+        "cnt": "1",
+        "price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "100,000",
+        "changeprice": "80,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "f",
+      ";",
+      "‘",
+      "2 * ‘| a",
+      "Day",
+      "NOMA",
+      "ve \\ae",
+      "a f [Pon",
+      "- ; ¥",
+      "we “aa /",
+      "<",
+      "siehe” ry",
+      "4",
+      "4",
+      "4",
+      "i",
+      ".",
+      "a be",
+      "; Sa. ; ea",
+      "2,",
+      "&",
+      "it",
+      "veversae aeeree PTY TOT TT eT TTT... 1...) 1 ielsh biebtetelieh hhh 1. oeieiaiemneeeneneiaiel prot",
+      "sonsncerenesaamenenocscossnsenpyee seaee Ce eet CPeREee settee SOOO T TL AHES inssensestevsuarsnan-seaeeteconarccevevressoyrevseceuressencta 66H EPHSEEAENPORS ORES Ree RE RRO ey tpnvacceserenenevevensenamanensnenaesnersedtnneeeaentensec ane .",
+      ":",
+      "*e, ‘eas \\ ry /",
+      "oe",
+      "}",
+      ",",
+      "v",
+      "oe 2 eae a) 2 Pre - —e : ~E i 5s aeat #5 mt ; “t 5, . oi serene aA : So «\" . bed C9) i . * enone e<«f on = Gund é Me : Fed seep % be 2 fen FY a9 “0 Soe BJ |",
+      "con",
+      ". ee oe el",
+      "a? “rs we ope of s mr #1 2% . eae ee '",
+      "Phd tarey Bs a ; PLATS oa 43 PPL *; ho : 3 te i ~~ £8 VAY ty td A a fH ¥ wh os —4",
+      "£ i 3 : i~e . é 7 ‘aed oe &",
+      "ou Mi",
+      "wees ot oh OFT Oy",
+      "H mA i ae #",
+      "rN",
+      "cova TTT 4.40 , Ce",
+      "oe aa et oer - ‘ ‘4",
+      "4",
+      "|",
+      "Pie eal . >",
+      "et Ne NU",
+      "peateanentehenberenmrentelsrentetsess st i so aaa aniincienemates aeamienemtent ese | recceartatas Acar mabey efpramrate",
+      "ak \\ ny waitin",
+      "Vide it aD c ;",
+      "yw * » Mea VEN UV ‘",
+      "a . «tk"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "BASO TAHU",
+          "unitprice": "43.636",
+          "cnt": "1",
+          "price": "43.636"
+        },
+        {
+          "nm": "NASI PUTIH",
+          "unitprice": "6.000",
+          "cnt": "1",
+          "price": "6.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "49.636",
+        "tax_price": "4.964"
+      },
+      "total": {
+        "total_price": "54.600",
+        "cashprice": "60.100",
+        "changeprice": "5.500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Tt. ceae be",
+      "eae",
+      "be ae",
+      "AIR MINERAL 7000 eon"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "AIR MINERAL",
+        "price": "7,000"
+      },
+      "total": {
+        "total_price": "7,000",
+        "cashprice": "7,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "4 1 ; LEPTUR Timmy thi 7 it) rr rit [ER A Yair} UEL",
+      "SUBTOTAL OY UT]"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "PAKET BER2",
+        "cnt": "1",
+        "price": "69,091",
+        "sub": [
+          {
+            "nm": "BREAD N CHEESE DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "MAC N CHEESE DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "PEPSI DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "P/P THUOSAND ISL DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "LIPTON ICE TEA DEL",
+            "cnt": "1"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "69,091",
+        "tax_price": "6,909"
+      },
+      "total": {
+        "total_price": "76,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "2X 13,000",
+      "Honey Mandarin +26, 000",
+      "LOTAL > 726. OOO",
+      "CASH *30, 000",
+      "CHANG! *4,000"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Honey Mandarin",
+        "unitprice": "13,000",
+        "cnt": "2 X",
+        "price": "26,000"
+      },
+      "total": {
+        "total_price": "26,000",
+        "cashprice": "30,000",
+        "changeprice": "4,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "moadyrvindechrradnatheos eth eee",
+      "Te benepebebarotenbheastunhetehetadasebesshorsdooekensde",
+      "heer",
+      "Terre etter fi a bres",
+      "Sern WOSY monn OhOD suse wARS cove waee cascionce wees sone oy: see nee eeme Gteu Paneer ba gh us cash tome Shab bate Coyp cent Pace",
+      "cave oahu Gee TERE 5",
+      "“i AOmS oes auke wees bas boas p4by none mbes pubs nets OUFE RAE F4% bane",
+      ":",
+      ",",
+      "= Behe oar) komt aia oe b iy is a wis pectone",
+      ": bees eee Oe a 2 x a ee",
+      "Rae ochre os 7 Ft etd an SEP is boro hss 3305s EiseE 3 Fae CATS hE oreo hc US 43 Sead se ng * bE\" ¥ NG “ated Stee “om te B53 3e5 8",
+      ". m oo% Ate gat eae St 88¢ nee wee . ‘ tae at SE teed ne",
+      "EASY ER S Se ead e ech e -",
+      ": : SE FS Sorel ecseds $2 : ere om 8 8 re: a",
+      ":",
+      "Me eS Tee | TLL 4 <5 oe fe 80s",
+      ":",
+      "‘ Yet Lm feat",
+      "‘ ea ee",
+      "ts reins cers seh nrve cas",
+      "5 Par Ue is RisvaD Nt esol aba oC Kehoe 4 ARGS aime frog ee |",
+      "~ 3 i See’ Mea SPERAS eos SR UE 5 Se “eee” e gevee. lee cateeere Smee bi § Fee FHP rbesene Ry 8 EL Aik ates BOE : (2542 Vise Ratio tnek Siac Sanu os V3 : : é sreveeg Ses tad “4s et gt 2 Net URS cee bone oe AS Rae er NS",
+      "Spartan are cee nhs ws 0 Ove Sac bswess eas onan ¢aty aney dns ary ots nid hey gens seed Cd eaee oaNG asec ce cose Note ce dake ccc oaee sae nese ence",
+      "$e a nS « aks 2 rar ody . oan a : . we 2\" peer ee oe",
+      "“abirriiei ai A : tia Scans seu so",
+      ":",
+      "ae Prep Sae* se tel Ve nek ole Cease Mae itt",
+      "ae the wad ade 2 Met NS AS",
+      "=",
+      "; Oe Pact PRET ba » hs a 2 to «ft TE, tees teen, ¥ eee 8 : \\ Rens: at pte Ate tere",
+      ": AES RT Tag TELS Bt par gece Fatt 2k zt",
+      "eld ob aB lig et 39 SN : ? eon",
+      "3 rata SF Ee Fae Sed Ft S452 Basi cad de lame ab tnd, , i 2 aes eae tice",
+      "a 2 nad",
+      "$3 5",
+      "Bp SM gtAe tie rece ane + :",
+      "foo\" PES IR hr te Teer, a is a ae Sanna, eas We : ar * base eaters a6e sa see",
+      "€ 5 teres, ake * 4 Teast RDA tone me ASHE . ‘ Pe Sek ee edi ONE Pad",
+      "> he Net Sot SA",
+      "Pe = ay i fs",
+      "; , P",
+      "Boa fees. ae ‘ 4 tae SO oe tee",
+      ";",
+      "eae Sr nan * Goer axe fos Bid. 02 5) poy ES ae ae Pre fry 4 ‘i ‘ . °. Ser RTA wb S REX Pastis",
+      "Te ariel <> Lath",
+      "RE Pee ea He eee . oe \\",
+      "Soda AS eee < Bo Say > 4 Che RAM",
+      "wee FT out Mead ted",
+      "ot Si",
+      "BOT oe ns",
+      "t pa",
+      "on",
+      "Se",
+      "* .",
+      "Beh",
+      "f"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SOTO MEDAN+NASI",
+          "cnt": "1",
+          "price": "59.500"
+        },
+        {
+          "nm": "GADO-GADO",
+          "cnt": "1",
+          "price": "34.500"
+        },
+        {
+          "nm": "SOTO BETAWI + NASI",
+          "cnt": "1",
+          "price": "57.500"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "151.500",
+        "service_price": "7.575",
+        "tax_price": "15.908"
+      },
+      "total": {
+        "total_price": "174.983"
+      }
+    }
+  },
+  {
+    "lines": [
+      "> as = « &",
+      "Zt o>",
+      "__1 ee 1 Leson Ocha Hot Plate’ ee $3\" i5,000 p00 F",
+      "STO AL ee ae",
+      "> a = —”—«CiC 774. ee 47S Oe",
+      "‘het itea ¢ 3 Total aty 3"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "3"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "KaraageCurryTeishoku",
+          "cnt": "1",
+          "price": "69,000"
+        },
+        {
+          "nm": "Lemon Plate",
+          "cnt": "1",
+          "price": "19,000"
+        },
+        {
+          "nm": "Ocha Hot",
+          "cnt": "1",
+          "price": "15,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "103,000",
+        "service_price": "7,725",
+        "tax_price": "11,073"
+      },
+      "total": {
+        "total_price": "121,798",
+        "menutype_cnt": "3",
+        "menuqty_cnt": "3"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ea 1 Dum Qum Thai Coffee 19,000 nee",
+      ":",
+      "ae cubtatal 0,000 ees",
+      "rn 20,000"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {
+        "subtotal_price": "0,000"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Dum Dum Thai Coffee",
+        "cnt": "1",
+        "price": "19.000",
+        "sub": {
+          "nm": "Ice",
+          "cnt": "1",
+          "price": "1.000"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "20.000"
+      },
+      "total": {
+        "total_price": "20.000",
+        "cashprice": "50.000",
+        "changeprice": "30.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "AUVEET LARS URLAL RAN YLLLAT ES UROL ERS",
+      "BE SVAN i AYA as ‘ aay MMR",
+      "x",
+      "STIX CINNAMON",
+      "49,000",
+      "1 A 19,000 be",
+      "TRIPPLE CHEESE",
+      "1 x 17,000 17,000",
+      "SUB TOTAL 36 000",
+      "GRAND TOTAL 36 000",
+      "MASTER 4607 36.000",
+      "CHANGE DUE 0",
+      "i"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "STIX CINNAMON",
+          "price": "49,000"
+        },
+        {
+          "nm": "TRIPPLE CHEESE",
+          "cnt": "1",
+          "price": "17,000",
+          "unitprice": "17,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "000"
+      },
+      "total": {
+        "total_price": "000",
+        "creditcardprice": "36.000",
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "STIX CINNAMON",
+          "unitprice": "19,000",
+          "cnt": "1 x",
+          "price": "19,000"
+        },
+        {
+          "nm": "TRIPPLE CHEESE",
+          "unitprice": "17,000",
+          "cnt": "1 x",
+          "price": "17,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "36,000"
+      },
+      "total": {
+        "total_price": "36,000",
+        "changeprice": "0",
+        "creditcardprice": "36,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "e",
+      "ws",
+      "3 ge",
+      ". th } 2",
+      "a 4 oe",
+      "\" ae",
+      "ay",
+      "50,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ay",
+          "price": "50,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "ICED TT",
+        "price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "50,000",
+        "changeprice": "30,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "=. _",
+      "1 20.000 20 .000",
+      "SUB-TOTAL 20.000",
+      "GRAND TOTAL 20,000",
+      "CASH 20,000",
+      "CHANGED 0"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {
+        "subtotal_price": "20.000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "20,000",
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "THAI ICED TEA",
+        "unitprice": "@20.000",
+        "cnt": "1",
+        "price": "20.000"
+      },
+      "sub_total": {
+        "subtotal_price": "20.000"
+      },
+      "total": {
+        "total_price": "20.000",
+        "cashprice": "20.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      ":",
+      "4",
+      "2 ~sCKFC Winger HC 40,000 |",
+      "‘ | Ori Bento 13,636",
+      "I Mango Float 9,909",
+      "1 F.Wngr GES-HC 0",
+      "ea CHARGE Te ke",
+      ". Sub Total 60,454.",
+      "P.Rest 10 % 6.045",
+      "Total E6500",
+      "Cash 100, 000",
+      "Kembal | 33,500",
+      "—~\" qtens,",
+      "“i",
+      ".",
+      "%"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "~sCKFC Winger HC",
+          "cnt": "2",
+          "price": "40,000"
+        },
+        {
+          "nm": "‘ Ori Bento",
+          "price": "13,636"
+        },
+        {
+          "nm": "I Mango Float",
+          "price": "9,909"
+        },
+        {
+          "nm": "F.Wngr GES-HC",
+          "cnt": "1",
+          "price": "0"
+        }
+      ],
+      "sub_total": {
+        "tax_price": "6.045"
+      },
+      "total": {
+        "cashprice": "100,000",
+        "changeprice": "33,500"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "KFC Winger HC",
+          "cnt": "2",
+          "price": "40,000"
+        },
+        {
+          "nm": "Ori Bento",
+          "cnt": "1",
+          "price": "13,636"
+        },
+        {
+          "nm": "Mango Float",
+          "cnt": "1",
+          "price": "5,909"
+        },
+        {
+          "nm": "F.Wngr GES-HC",
+          "cnt": "1",
+          "price": "0"
+        },
+        {
+          "nm": "CHARGE TA",
+          "cnt": "1",
+          "price": "909"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "60,454",
+        "tax_price": "6,046"
+      },
+      "total": {
+        "total_price": "66,500",
+        "cashprice": "100,000",
+        "changeprice": "33,500",
+        "menuqty_cnt": "6"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Ce Be Re Saree ne i cP CL nan abt tack Matec en al in tare wey, cers eel aay PS eee Bee",
+      "“",
+      "nnn",
+      "BE ~~~ =n nnn Rn nn =",
+      "~__Enting2 Dua Bandeng Ort 31.000",
+      "= 01069 1 31.000",
+      "|",
+      "Fat z= ae",
+      "___TAHU i BAKSO Grg Ayam VC [bij1 68 .000",
+      "oe 07165 10 © 6.800",
+      "ae eee ent te ten",
+      "e «OTY 11.0 ITEMS &2",
+      "| KARTU ie 89-000",
+      "teen nee I | ----------------"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "~__Enting2 Dua Bandeng Ort",
+          "price": "31.000"
+        },
+        {
+          "nm": "___TAHU i BAKSO Grg Ayam VC [bij1",
+          "price": "68.000"
+        },
+        {
+          "nm": "oe 07165 10 ©",
+          "price": "6.800"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Enting2 Dua Bandeng Ori",
+          "num": "01069",
+          "unitprice": "31.000",
+          "cnt": "1",
+          "price": "31.000"
+        },
+        {
+          "nm": "TAHU BAKSO Grg Ayam VC [biji",
+          "num": "07165",
+          "unitprice": "6.800",
+          "cnt": "10",
+          "price": "68.000"
+        }
+      ],
+      "total": {
+        "total_price": "99.000",
+        "creditcardprice": "99.000",
+        "menutype_cnt": "2",
+        "menuqty_cnt": "11"
+      }
+    }
+  },
+  {
+    "lines": [
+      "7 -",
+      "Hag",
+      "Subtota!: RPO. Ge",
+      "Tota) tax Inciuded >T",
+      "Total: RpABOOD Op",
+      "Customer Paid Cash RENNIN",
+      "Customer Change: R420"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Cheese Tart",
+        "cnt": "*2",
+        "price": "Rp 58000.00",
+        "sub": [
+          {
+            "nm": "Bag-S"
+          },
+          {
+            "nm": "PS Carrier"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "Rp 58000.00",
+        "tax_price": "Rp 5272.73"
+      },
+      "total": {
+        "total_price": "Rp 58000.00",
+        "cashprice": "Rp 100000.00",
+        "changeprice": "Rp 42000.00"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ce NS",
+      "Let eeTeeerTrrrrrr rT TTT ttt tise e228 ol .",
+      "-",
+      "2 Mineral Water 18 000",
+      "- 1 Teh Tawar Dingin 11.000",
+      "; 2 Soto Betawi 116 6000",
+      "1 NAS! PUTIH § 000",
+      "o-euptotakieiiies",
+      "154 000",
+      "4 ? 700",
+      "16 170",
+      "'"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "2 Mineral Water",
+          "cnt": "18",
+          "price": "000",
+          "sub": [
+            {
+              "nm": "Teh Tawar Dingin",
+              "cnt": "1",
+              "price": "11.000"
+            }
+          ]
+        },
+        {
+          "nm": "; 2 Soto Betawi",
+          "price": "6000",
+          "unitprice": "116"
+        },
+        {
+          "nm": "NAS! PUTIH §",
+          "cnt": "1",
+          "price": "000"
+        },
+        {
+          "nm": "o-euptotakieiiies",
+          "price": "000",
+          "unitprice": "154"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Mineral Water",
+          "cnt": "2",
+          "price": "18 000"
+        },
+        {
+          "nm": "Teh Tawar Dingin",
+          "cnt": "1",
+          "price": "11.000"
+        },
+        {
+          "nm": "Soto Betawi",
+          "cnt": "2",
+          "price": "116.000"
+        },
+        {
+          "nm": "NASI PUTIH",
+          "cnt": "1",
+          "price": "9.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "154 000",
+        "service_price": "7 700",
+        "tax_price": "16 170"
+      },
+      "total": {
+        "total_price": "177.870",
+        "menuqty_cnt": "6"
+      }
+    }
+  },
+  {
+    "lines": [
+      "tS",
+      ". ——",
+      "oe —_—",
+      "~~ ° swe wes gt",
+      "a",
+      "ore “ 3",
+      "a —",
+      "9.000",
+      "~~ 1 Crab Stick 10.000",
+      "S| 1 Bakso Sani Putih Lobster 7,000 8.000 | = : ———— SSS=",
+      "1 Jamur Enok’ 8.000 =",
+      "ee = 2 | Jamu Maling Kuping 24,000 === ee | =",
+      "ew :",
+      "1 Nasi (MLY) § .000",
+      "= 79.000 = ae",
+      "Subtotal"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ore “",
+          "price": "9.000"
+        },
+        {
+          "nm": "~~ 1 Crab Stick",
+          "price": "10.000"
+        },
+        {
+          "nm": "Jamur Enok’",
+          "cnt": "1",
+          "price": "8.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Crab Stick",
+          "cnt": "1",
+          "price": "9.000"
+        },
+        {
+          "nm": "Bakso Lobster",
+          "cnt": "1",
+          "price": "10.000"
+        },
+        {
+          "nm": "Sawi Putih",
+          "cnt": "1",
+          "price": "7.000"
+        },
+        {
+          "nm": "Jamur Enoki",
+          "cnt": "1",
+          "price": "8.000"
+        },
+        {
+          "nm": "Jamur Kuping",
+          "cnt": "1",
+          "price": "8.000"
+        },
+        {
+          "nm": "Maling",
+          "unitprice": "12000",
+          "cnt": "2",
+          "price": "24.000"
+        },
+        {
+          "nm": "Nasi (MLY)",
+          "cnt": "1",
+          "price": "6.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "72.000"
+      },
+      "total": {
+        "total_price": "72.000",
+        "creditcardprice": "72.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "1 Sate Padang 2. COO",
+      "|",
+      ":",
+      "1 Total 25.000",
+      "Casn i) 000",
+      "ES"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "25.000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Sate Padang",
+        "cnt": "1",
+        "price": "25.000"
+      },
+      "total": {
+        "total_price": "25.000",
+        "cashprice": "25.000",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "4 ee ee Ss OS a"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SURIMI",
+          "cnt": "1",
+          "price": "29,091"
+        },
+        {
+          "nm": "CREAMY CHK CLS FTC",
+          "cnt": "1",
+          "price": "42,727"
+        },
+        {
+          "nm": "MIX 4FUN CHOCOLATE",
+          "cnt": "1",
+          "price": "19,091"
+        },
+        {
+          "nm": "GREEN ITSODA PITCHER",
+          "cnt": "1",
+          "price": "60,909"
+        },
+        {
+          "nm": "SC/R GRILLED STEAK",
+          "cnt": "1",
+          "price": "99,091"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "250,909",
+        "tax_price": "25,091"
+      },
+      "total": {
+        "total_price": "276,000"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "PEARL CHOCO TEA",
+          "cnt": "1",
+          "price": "17.000"
+        },
+        {
+          "nm": "GREEN TEA LYCHEE",
+          "cnt": "1",
+          "price": "18.000"
+        },
+        {
+          "nm": "TUTUP SEAL",
+          "cnt": "2",
+          "price": "0"
+        },
+        {
+          "nm": "CUP 14 OZ",
+          "cnt": "2",
+          "price": "0"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "35.000"
+      },
+      "total": {
+        "total_price": "35.000",
+        "cashprice": "100.000",
+        "changeprice": "65.000",
+        "menuqty_cnt": "6"
+      }
+    }
+  },
+  {
+    "lines": [
+      "3 ~~",
+      "‘ he",
+      "i",
+      "mae ”",
+      ".",
+      ".",
+      "a Se eee \\\\\\",
+      "a ee. eee",
+      "_",
+      "+ 1X S-Milk tea @17,000 17,000",
+      "|",
+      "100%",
+      "AS",
+      "a oth Wei, ee eee a TTT",
+      "fey Subtotal: 17,000",
+      "cog Total: 17,000",
+      "OR",
+      "ie Cash: 17,000",
+      "a 4",
+      "é \\ >"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "S-Milk tea",
+          "cnt": "1X",
+          "price": "17,000",
+          "unitprice": "@17,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "17,000"
+      },
+      "total": {
+        "total_price": "17,000",
+        "cashprice": "17,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "S-Milk tea",
+        "unitprice": "@17,000",
+        "cnt": "1X",
+        "price": "17,000",
+        "sub": {
+          "nm": "100%"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "17,000",
+        "tax_price": "0"
+      },
+      "total": {
+        "total_price": "17,000",
+        "cashprice": "17,000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "~~",
+      "~",
+      "Va a",
+      "1 x HAZELNUT CHOCO HT (CR) 24,000",
+      "PEARL ( R ) 4,000",
+      "1 x HAZELNUT CHOCO HT ( R ) 24,000",
+      "a",
+      "Dm wennemweaman we",
+      "i",
+      "SUB TOTAL 52,000",
+      ":",
+      "ED ED OO SE OS OF OS ee wo on ae — +",
+      "a ee A 0 Ot OE OO OO ee a se",
+      "TOTAL SALES 52,000",
+      "TOTAL ITEMS 2",
+      "DEBIT BCA 52,000",
+      "te",
+      "B i —_£,"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "HAZELNUT CHOCO HT (CR)",
+          "cnt": "1",
+          "price": "24,000"
+        },
+        {
+          "nm": "PEARL ( R )",
+          "price": "4,000"
+        },
+        {
+          "nm": "HAZELNUT CHOCO HT ( R )",
+          "cnt": "1",
+          "price": "24,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "52,000"
+      },
+      "total": {
+        "total_price": "52,000",
+        "menuqty_cnt": "2",
+        "creditcardprice": "52,000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "HAZELNUT CHOCO MT (R)",
+          "cnt": "1 x",
+          "price": "24,000",
+          "sub": {
+            "nm": "PEARL (R)",
+            "price": "4,000"
+          }
+        },
+        {
+          "nm": "HAZELNUT CHOCO MT (R)",
+          "cnt": "1 x",
+          "price": "24,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "52,000"
+      },
+      "total": {
+        "total_price": "52,000",
+        "creditcardprice": "52,000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "; bh ; eet Aiel 5 . 4 : : % “Pie aoe he ey",
+      "y",
+      "\\ at",
+      "¢ a",
+      "5 A . - es “ ag _* 4 *~ aa «.",
+      "f fe IH",
+      "7s is: a . ia :",
+      "3? :",
+      "’ «Wea vote wr . Sy ee",
+      ":",
+      "‘ - —— os ‘>? fe | >: oy er tbe",
+      "a % Pe aety 3 we, x",
+      "; ite am . a : 7 : oa) VF",
+      "4 ~. \"vi a) | a",
+      ". ; . Cl",
+      "“ty ‘ j . is , , - >: ry , d - tt LN See ‘ a5",
+      "_ : ret. ee Soe 2 q :",
+      "etd",
+      "+ : . : :",
+      "’ : ae, AE Steer ee s >",
+      ", ‘s i” | . ie 1 ots Ss .",
+      "4 7” ‘ phe 3",
+      "a",
+      ". 7} < ew te ‘ . - an 7 Law : a” et = a i",
+      "‘",
+      "|",
+      ". :",
+      "? : = e ' ~.. ~ =z . asf",
+      "am * Fb a4 i - a ek hath ¥ ad -",
+      "4 ae 4 4",
+      "-*; 45 *%, .",
+      ". . ; 1. meee ; - ¢ 4 ‘ A oa + P J",
+      "ws f . me 4 ~~) i * u ; ; :",
+      "ba",
+      "\"",
+      "’ bs — i y % Pi eat A be *Y + ri = >",
+      "- ‘ 7 ‘ - ona 5;",
+      ". .",
+      "‘",
+      "% L ev) - rp | — | = ieee gd St Shee, ¥ : ; i",
+      "1 a",
+      ": iw oe * <> ‘",
+      "oS -",
+      "\\",
+      "4",
+      "- 7” 9 <~ y ‘ ft re rit wo phe . * - . - P .",
+      "a} j 5",
+      "+",
+      "< 2 , »",
+      "¥ : ,",
+      ". | | . - .",
+      "i t ‘4 ~ , ‘ — ,",
+      "* - rc a FE",
+      "7",
+      "x : é Aik it oe we -¥ f eer a Sd ; <4 ry",
+      ";",
+      "tas ; : * \" 7S 7 ‘:; “3 oo f rs 4 a 7“ : et 4 ast",
+      "5 eMrdur » nil i",
+      "oi Pons ae ‘. 3 ,",
+      "y",
+      "\" ee Yer 20d Xe - at” 27 :",
+      "- _ 4 * «> . i 7. a, # a ;- ¢ : \" + . r — a 'e Sit?",
+      "a + ‘ e at = f et af me ‘ f , 4 é",
+      ". ‘ be ¢",
+      "\\ r ne Cw 2 y= ri, be .",
+      "; i \" . cae bg al:",
+      "+",
+      "¢ ' ‘ ~ 4, ee ea Tn ‘",
+      "rer ‘A : my sf oe >: 7 -",
+      "*) - —a 4 . 4",
+      "° ‘ Pr",
+      "Sta 4 po ame eR, ras |: ii Te slits alla ie eee SOR Ss FE he ia ea",
+      "», .",
+      "Tels fo 2 4 (* « -_ | ~~ 7 2",
+      "\" ‘ 4 ~ Ff ji “eh = es =e or > aa 4",
+      "4 , | _ vo +",
+      "ae ? ME we if ‘ py —— ry) . 7 ate oe ee el e “Sato 2 op? od BB ot eee de",
+      "1 2 - ;",
+      "a6 . 4 \" . ‘ Rae. < 4 Payee Pa ip . , 7 ‘ ; - go j 5 ’ u rm Ts ‘ ' wil: 5 al 7: eed a : a re at > \" Bhs 4 eee. s ie _. ~ ; .",
+      "- . ‘ + 5 oy i ‘ - ‘ 5 * ie, or” é E a? me “ ry % ry LA ‘.",
+      "x",
+      ",",
+      "~ . uf Peet * fos). ed. ot es ae : at : ee) oe hua Ts ~~ © Wis ‘ : ~* - >t ik ow me? a ¥ ety 1 “ ‘ se <A Bie i fase ~ ‘ a ‘ a - . ee ia + J : ae = et abt Le * Se wh ee 4 aL os ‘ee - Be Cg a eat aw kl , v7, * as _, oS beet m. et aL, ae \" -.~ 4 7 ' . i : : 8 > ef > ; 7+ ys - by “ f-> of a. + : . < ie Paap “a “ i'd , by i / hws",
+      "eee, «= Ns we 4 Ties: ly Sep oa ; ‘ oe",
+      ";",
+      "252° :",
+      "j oe be a 2 Tae atin. iw es + = at od a eee : rT . 5. ip ‘ ? 7 Sap . ; ‘ r es es | ase :",
+      "- (et as ” “— aD \\ pie o : » is are - ' -",
+      "\" eee ae ae ip % .",
+      "Fes me . :",
+      "< -",
+      "oe =» rit we . : i “the A",
+      ";",
+      ",",
+      "be bs .",
+      "- |",
+      "3 J f",
+      "a. - a.“ vy ,, . -",
+      "* f ‘ -",
+      "r ‘ par",
+      "tahoe jv olny oh t ae “ Pe a + rt ae. 4 x , ty : fe. ; -",
+      "to > > 2 = lS ol <Any oe Aa! 2 y te ees - .",
+      "a",
+      "a *' . te Te Tine :",
+      "Cisko is Be J a Ts i ap i",
+      ":",
+      ";",
+      "“ry ai lle a}. xe — > £24. dow <_2i oR hw aes rer. a : , . a sohe ha J : =",
+      ",",
+      "PRE",
+      "he “Cie vt .",
+      "$ ‘ * , <",
+      "ST et vue es ; “ute",
+      "“a: : .",
+      "out 5 a : a}. 7 nA i a",
+      "=",
+      "Le i ve \\ > -",
+      "> be |",
+      ">",
+      "wh i A Tala = - _",
+      "“ater ond ot a “hr F 7 é eae -",
+      "~ :",
+      "ASS c reso ae ug | :",
+      ">",
+      "~—> = - :",
+      "—",
+      ", ~~ -",
+      "’",
+      "eit 4 | - . ete), ;",
+      "i =",
+      "4 4 Pah",
+      "= Se + ; 5 Ad: 4",
+      ",",
+      ": ¥ , s",
+      "~* Z : .",
+      "(te .",
+      "“Se , ge",
+      ".* ae ee | tien! wine t",
+      ". /",
+      "‘ jn Ge iS > ' a rake oT ap",
+      ":",
+      "}",
+      "Se = , 1 .",
+      "- ;",
+      "- ie \"",
+      ": - * ey ' - » af v4 SS",
+      ":",
+      "*",
+      "> . ae %",
+      ". A i",
+      ":",
+      "7",
+      ",",
+      "Pry A eo",
+      ".",
+      "x — Ps ¥, F’ 75 Se ee",
+      "; . at ize, 7% / , d ,' ee Y =",
+      "-",
+      "y . ee >",
+      "dmere- t ur \\- « :",
+      "*",
+      ": “4 a ; . - AL sl . oro ‘ ae ayes",
+      "( ‘ '",
+      "“> g 6 .",
+      "mS fs “ H ay aoe",
+      ". y",
+      "‘ 5 a",
+      "¥ .",
+      "(",
+      "an Y - k + Pe bea ae aS o., ~ ne",
+      "— ' eese p os 2 : ae",
+      "a. t _ z r5 ; . : , ; ; . M = fre 4 ,",
+      "i] - § 3 a x a.",
+      "te afi A",
+      ": i",
+      ", : * é r a",
+      "Se",
+      ". J“ er 4",
+      "2",
+      ". . \"ue ee ae ‘",
+      "«",
+      "5",
+      ".",
+      "Mvy a” wl.",
+      ". ‘ _ -",
+      "? =",
+      ".",
+      "* Ao ptt - ie >",
+      ":",
+      "? , ¥ ef « * * ee 7",
+      "§",
+      ",;s ’ ‘» aet ere 25 4 ~~ ae",
+      ", ~~",
+      "As > / i i i ae ie t",
+      ". f Re Sates »",
+      "me a 4",
+      "wa Pe = ,\" ~~ i",
+      "- Bae ’ vf = : > : 9 Sa",
+      "|",
+      "7 : Say * b 4 ms * we",
+      "» . ’ .",
+      "“See 4 “ae",
+      "* ;",
+      "| « Carer Mad 7 ee) ara + i f “4 ) ae ae i * “3 | 1 Rk ee <e * oi; 2",
+      "’ -",
+      "’ \\e c",
+      "OSS a F ees 4 ae ne te",
+      "os Sd Pd) ft ” i \\ 5 mn ex: af ee",
+      "i, =e ers : j ‘ of ee Ve eR",
+      "ui = : ) S50 ae Oe ee",
+      ". ee 7 aa .",
+      "“ ‘ t lee",
+      "*, Qo ee are » ry he wo",
+      "; ate BO Yes RSS ae ee ‘ ‘ ? L j P oe ieee ons i ttn ewe ee fs ea” “am rj",
+      "ber",
+      "tet te > LAPS om ae ae",
+      "onl -",
+      "*~ ah , <2",
+      "> le, A",
+      "Jy hee or i + “se : ‘ _- &, ; tar Oe",
+      ";",
+      "ORY tee eC os oe Be ea SS Ane eee j gS S ce ¥eee, ae” > eee stig De",
+      "3",
+      ": t a. “_",
+      "Set ig ' Te *",
+      "Deeg awe? bw eres. gg: : , . . >>",
+      "LOGE lie Geena ee | ath ates Shey",
+      ". et 3 3h",
+      ":",
+      "aa ar . ehh Gre rs 4 ~ a 7 ~~",
+      ", eae Dea - 4 ‘ : - s is ‘ ; ne ay ¢!",
+      "is vet ; ¥ abe",
+      "\"5 pe earer e - on. 5p Ars Re anes.",
+      "al Ris 3 . ie",
+      "Ae oo Se ; cel 4 As: as",
+      "ay es ay =P mae” te eT oe ee . y * 3 ‘ . +. Soler Sy re",
+      "SF ee : , ’ nek Shee. se",
+      "3 fe ~“) at oe _ * 4 7 i : ; > q i cage ees",
+      "’ ‘ rR © ee ae ; a / x = 4 ; ber Oe get rite *.--",
+      "- x :",
+      "\\ | » a",
+      "| J an: pee ve & (-. ~ Pa bi ow,",
+      "Ce eot eee Eos Nee A a) ae as ” ‘ 7 , t a 5 ree mat",
+      "Ss. ay “soe Vibe 4 ¥ * ; ety : r { - » ha Pa Wai | ae",
+      "‘ %",
+      ",",
+      "ae",
+      "“Lo gtaee * ter ome et a, Ween a ae ia, I a os ae. tte METS? Les sit . - | et Ee te Wy el g",
+      "ae",
+      "Bg el oe ee a eee eee es oe : es see Y",
+      "; its uieron Soe ne ans See aes eh Ne, SS me a *. Si Fa a Be ree Par of ys + Se ‘wit - * 5 ie Sede eS oe. aa mt os ava xy",
+      "‘ Sethe mt ieee. aR Cn thot oon",
+      "- ime Pee Wed Oy : \" 29x, eh ad ey le 56, | a ae ee, _ lt. ty’ hid eae Bh tai ot - > él AT teh das -e exe aw) ie ies miy — wo s sel \"ide z, Bs af. at ae an Oe se",
+      "ay ih eae “i ’ zy ‘ ee oth. Tatil et % et oy ser KC",
+      "igs a oy ter oe No t Be SES rae. F Re 13.1 go ee SLY hte\". NT Se ae —y fe . ee he Jss Ohta je. ae eee + 4 Ligne a s ie? he ee - ian. Se a ; : La i > oe ok ae ak Fibre Sep ~ } fon\" Se",
+      "1",
+      "a J Ow see oe ae a ae eae nal be mur <a eee eee Le Pe ag) ' Ri * aoe >. .» oe",
+      "Bc ns de peu ss sh dae Ae eee we Sig a Re RY . >). Lait aaa",
+      "Re Li lik Sapa’ or . “}1 : al th a Cay Lu wher mary. Sa od Ae? ele so ‘ey? oe Leer) ae i ee aod = Ga { a ais lY fie wor — a sila Sa pts a FA pee A ae ee ie ee weet oa, eT ae = L's : he mage” 7 oe trl > Ty aa 8 kell i Ste ee ee ry ae Pa ey ib ty Ses eae ‘ FM = ie A ¥s. ’ 20g EY Das Pail) ay ore aie Beas em fo ot) te “See : ’ .",
+      "ye “ ae Pp ¥a a F.",
+      "ae) ?en\" aw = See tbs a oa ; ee = gee - J oi te at a eee. 3: Mabaso ee et ee ee Ee eee SO ‘Lae 1 GT Pe oat Lat BD OFS ee Dy nd ivr T4F | nh a Ss 14 Sue 1 ee Sr tes HAD ei tees a: ; ed 70",
+      ":",
+      "o ma, x -» 12s be es - «",
+      "i sd “ * ° a | - cot oe ae vite , oF",
+      "; es",
+      ", oar : Ab : ; . at > s vee Noe i te tue Vader © re ‘",
+      "a ‘ =e ‘ : he “ire >) se oe",
+      "- ; a: Te ay byes rie",
+      "ate é ‘ “ ‘a pape ae : » ‘ ay",
+      "4 ~~ > ile ef t ae mst =",
+      "&",
+      "e",
+      "sn ay : oe bad PA rs ’",
+      "A",
+      "+ ie i.",
+      "t- , . P : : ~ Er = fMRI Ss pd he ¢ - “eg",
+      ";",
+      "'",
+      "7 i “lle eo, . . ” ere =e - - 7 i ae!",
+      "os",
+      ", 7 \\ ra! ‘~ . mes SLR a . a ie a Aut",
+      "uy",
+      ": a ;",
+      ": :",
+      ": =) Sh hare ee. \\ alas)",
+      "; - gn <2 » oe",
+      ":",
+      ".",
+      "a ty",
+      "A. EY ek ite nh - a *, t Yo, ;",
+      "*",
+      "7 = ar CS) RRR»",
+      "i",
+      "o . “yan et oe} on) ay *% J",
+      "= aay yor,",
+      ". a. Sr UC et “ .",
+      "7 = i",
+      "7 é . jn b ae af ae Lee eee! -*",
+      "r ‘",
+      ".",
+      ". Rat) ~~",
+      ". y",
+      "j - ie :",
+      ", = ¥",
+      ": bir",
+      ".",
+      "-",
+      ". » = a",
+      "- ¢ are",
+      "; ‘ cy",
+      "* f- “ash. : 4",
+      ":",
+      ";",
+      "fal 4 :",
+      ">",
+      "4",
+      "4",
+      "‘ av, ? ie, we",
+      ". Pe.",
+      ";",
+      ".",
+      "- ay ¥ :",
+      "-” >",
+      "~ 4 2"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Peanut & Cheese",
+        "cnt": "1",
+        "price": "13,636"
+      },
+      "sub_total": {
+        "subtotal_price": "13,636",
+        "tax_price": "1,364"
+      },
+      "total": {
+        "total_price": "15,000",
+        "cashprice": "20,000",
+        "changeprice": "5,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "LEMONADE 2202",
+      "1 26,000 26,000",
+      "SC*#C#",
+      "Seer C—(“<—=i‘“<i‘i‘“‘i‘ SCN",
+      "GRAND TOTAL 26,000",
+      "OVO 0176 26,000",
+      "CHANGE DUE 0",
+      "ss -- Sed oe -"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "LEMONADE",
+          "price": "2202"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "26,000",
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "LEMONADE22OZ",
+        "cnt": "1",
+        "price": "26,000",
+        "sub": {
+          "price": "26,000"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "26,000"
+      },
+      "total": {
+        "total_price": "26,000",
+        "changeprice": "0",
+        "emoneyprice": "26,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "aa",
+      "rDi: rw < fi _",
+      "4",
+      "r -",
+      "abeleta \"790 OM",
+      "7 :",
+      "T 1OTai: - 7 me £35 ,\\AK PL",
+      "of ANN",
+      "Mi,unrr + ARS",
+      "’ > > (et",
+      "7 .. a",
+      ":",
+      "’ - —_",
+      "— = °",
+      ","
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "M-Passion Fruit Mac",
+        "unitprice": "@29,000",
+        "cnt": "1X",
+        "price": "29,000",
+        "sub": [
+          {
+            "nm": "25%"
+          },
+          {
+            "nm": "Less Ice"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "29,000",
+        "tax_price": "0"
+      },
+      "total": {
+        "total_price": "29,000",
+        "cashprice": "30,000",
+        "changeprice": "1,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "i PAKET BERS UP 154,545",
+      "i BREAD # CHEESE DEL",
+      "i TUNA DEL",
+      "i CRABSTICK FUSILLI DEL",
+      "1 LEMON TEA HAWSAT TEL",
+      "i BLACKCURRANT DFL",
+      "1 SC/P THOUSAND IS VEL",
+      "i SCSC/P BEG BEEF DEL",
+      "1 CR/P BEEF HAYO DEL",
+      "1 SUNRISE ITALIAN SOLA",
+      "1 SUNRISE ITALIAN SODA",
+      "SUBTOTAL 154,545",
+      "TAX 15,455",
+      "TOTAL 170,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "i PAKET BERS UP",
+          "price": "154,545"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "154,545",
+        "tax_price": "15,455"
+      },
+      "total": {
+        "total_price": "170,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "PAKET BER4 UP3",
+        "cnt": "1",
+        "price": "154,545",
+        "sub": [
+          {
+            "nm": "BREAD N CHEESE DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "TUNA DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "CRABSTICK FUSILLI DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "LEMON TEA HANGAT DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "BLACKCURRANT DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "SC/P THOUSAND IS DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "SCSC/P BBQ BEEF DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "CR/P BEEF MAYO DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "SUNRISE ITALIAN SODA",
+            "cnt": "1"
+          },
+          {
+            "nm": "SUNRISE ITALIAN SODA",
+            "cnt": "1"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "154,545",
+        "tax_price": "15,455"
+      },
+      "total": {
+        "total_price": "170,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Cash",
+      "ba Pe be As i"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Chocochip & Walnut",
+          "num": "1023-",
+          "unitprice": "29.000",
+          "cnt": "x1",
+          "price": "29.000"
+        },
+        {
+          "nm": "Plastic Bag Small",
+          "num": "6001-",
+          "unitprice": "0",
+          "cnt": "x1",
+          "price": "0"
+        }
+      ],
+      "total": {
+        "total_price": "29.000",
+        "cashprice": "100.000",
+        "changeprice": "71.000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ae :- Total Due 70000, 00 ES",
+      "2 me = COFFLINE.PRCMO © 70000.00",
+      "4 q Change. °\\ 0.00"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "00",
+        "changeprice": "4"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "REGULAR",
+        "unitprice": "35000.00",
+        "cnt": "2",
+        "price": "70000.00"
+      },
+      "total": {
+        "total_price": "70000.00",
+        "total_etc": "70000.00",
+        "changeprice": "0.00"
+      }
+    }
+  },
+  {
+    "lines": [
+      "aay oy vee ae",
+      "Tat Sth >",
+      "ae alta Res 1M",
+      "eon",
+      "i",
+      "Tetve tt",
+      ": : ;",
+      "Jaa Daa",
+      "a ‘",
+      "pipes",
+      "#1",
+      "Baars",
+      "% PEE",
+      "‘",
+      "go",
+      ":",
+      "ces) ae",
+      "At",
+      "“ &§",
+      "a",
+      "Ae ate Dee Be ence",
+      "44g",
+      ", i"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "K7 1217",
+        "price": "39,091",
+        "sub": {
+          "nm": "ADD CHICKEN BOX",
+          "price": "909"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "40,000",
+        "tax_price": "4,000"
+      },
+      "total": {
+        "total_price": "44,000",
+        "cashprice": "Rp. 50,000",
+        "changeprice": "Rp. 6,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Mila",
+      ".",
+      "So a Mee, hag oc a: ne ith",
+      "ee | -_ aa",
+      "ac",
+      "1 0 Winger HC 20, JUL e-",
+      "e - &",
+      "ao | SHARGE TA we di",
+      "jee er ier ger he wie",
+      "f",
+      "ita Sub Tote 20,30",
+      "ge",
+      "& a »* :",
+      "aM. cacien a. gaa aan ‘§ oe",
+      "|",
+      "* Kembel | ¢, JU o.",
+      "2 Items,"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "<FC Winger HC",
+          "cnt": "1",
+          "price": "20,000"
+        },
+        {
+          "nm": "CHARGE TA",
+          "cnt": "1",
+          "price": "909"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "20,909",
+        "tax_price": "2,091"
+      },
+      "total": {
+        "total_price": "23,000",
+        "cashprice": "25,000",
+        "changeprice": "2,000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "| =a",
+      "— ‘ q",
+      "r { PARET BER4",
+      "138.182 x",
+      "{ BREAD N CHEESE pep oe",
+      "1 BREAD N CHEESE pe,",
+      "{ CRABSTICK FUSTLL YD pep",
+      "1 LIME SQUASH jc,",
+      "|",
+      ": { LIME SQUASH pep",
+      "| 1 P/P-SPICY Tuna pe,",
+      "1 P/P THUOSAND Is) pep",
+      "1 P/P BEEF corn",
+      "j SUNRISE rpg, rauesone y f",
+      "4 LIPTON Ice TEA BEF fe",
+      "A SUBTOTAL 156, 364",
+      "ih Oo Tak 5,440 -_",
+      "r aroTaL i7e@004",
+      "oe SSSsSSSzsS=2-",
+      ";",
+      "\\"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "r { PARET BER4",
+          "price": "138.182"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "156,364"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "PAKET BER4",
+          "cnt": "1",
+          "price": "138,182",
+          "sub": [
+            {
+              "nm": "BREAD N CHEESE DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "BREAD N CHEESE DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "CRABSTICK FUSILLI DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "LIME SQUASH DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "LIME SQUASH DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "P/P SPICY TUNA DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "P/P THUOSAND ISL DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "P/P BEEF CORN",
+              "cnt": "1"
+            },
+            {
+              "nm": "SUNRISE ITALIAN SODA",
+              "cnt": "1"
+            },
+            {
+              "nm": "LIPTON ICE TEA DEL",
+              "cnt": "1"
+            }
+          ]
+        },
+        {
+          "nm": "50% CHICKEN ROYAL",
+          "cnt": "1",
+          "price": "18,182"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "156,364",
+        "tax_price": "15,636"
+      },
+      "total": {
+        "total_price": "172,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "— <F",
+      "‘",
+      "ti co « lara",
+      "baseteet’",
+      "69.000 :",
+      "Scampi",
+      "4 Emily § shrimp !",
+      "Fettucine 69,000",
+      "SUB TOTAL 0",
+      ";",
+      "DISCOUNT 3.795",
+      "SERVICE 7.280",
+      "OTHERS +25",
+      "ROUNDING",
+      "80 400",
+      "GRAND TOTAL af",
+      "80 400",
+      "TADA EGIFT",
+      "0",
+      "CHANGES",
+      ".",
+      "e"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "baseteet’",
+          "price": "69.000"
+        },
+        {
+          "nm": "Fettucine",
+          "price": "69,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "0",
+        "discount_price": "3.795",
+        "service_price": "7.280"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Emily's Shrimp Scampi Fettucine",
+        "cnt": "1",
+        "price": "69.000"
+      },
+      "sub_total": {
+        "subtotal_price": "69.000",
+        "discount_price": "0",
+        "service_price": "3.795",
+        "etc": [
+          "7.280",
+          "+25"
+        ]
+      },
+      "total": {
+        "total_price": "80.100",
+        "total_etc": "80.100",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      ":",
+      "f",
+      "1 PAHA BAWAH 13,636 |",
+      "Subtotal 27,272",
+      "P Resto 104 2,700",
+      "2 Total 30,000 i",
+      "Tendered so.coo",
+      ".",
+      "Sg pec",
+      "Kembali 20,000 - a ages",
+      "ae = 7",
+      "re 2",
+      "ne"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "PAHA BAWAH",
+          "cnt": "1",
+          "price": "13,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "27,272"
+      },
+      "total": {
+        "total_price": "30,000",
+        "changeprice": "20,000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SAYAP",
+          "cnt": "1",
+          "price": "13,636"
+        },
+        {
+          "nm": "PAHA BAWAH",
+          "cnt": "1",
+          "price": "13,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "27,272",
+        "tax_price": "2,700"
+      },
+      "total": {
+        "total_price": "30,000",
+        "cashprice": "50,000",
+        "changeprice": "20,000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "RE",
+      "3",
+      "wo",
+      ",",
+      "a",
+      "as",
+      "ees",
+      "-"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Choco Cheese",
+        "unitprice": "13,636",
+        "cnt": "1",
+        "discountprice": "-2,045"
+      },
+      "sub_total": {
+        "subtotal_price": "13,636",
+        "discount_price": "-2,045",
+        "tax_price": "1,159"
+      },
+      "total": {
+        "total_price": "12,750",
+        "cashprice": "12,750"
+      }
+    }
+  },
+  {
+    "lines": [
+      "|",
+      "25.000",
+      "\\ Lemon Tea (L)",
+      "29,000",
+      "TOTAL",
+      "CASH 30.000 —",
+      "CHANGED 0.000",
+      "}"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "\\ Lemon Tea (L)",
+          "price": "29,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "cashprice": "30.000",
+        "changeprice": "0.000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Lemon Tea (L)",
+        "cnt": "1",
+        "price": "25.000"
+      },
+      "total": {
+        "total_price": "25.000",
+        "cashprice": "30.000",
+        "changeprice": "5.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      ":",
+      "Pai",
+      "ary",
+      "ry nr",
+      "‘AA AK",
+      "wwiwWw",
+      "AL",
+      "UT",
+      "AC ann 00.000 nn",
+      "vA",
+      "AUAUIREN UNANGELU 0"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "AUAUIREN UNANGELU",
+          "price": "0"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Hulk Topper Package",
+        "cnt": "1",
+        "price": "100.000"
+      },
+      "total": {
+        "total_price": "100.000",
+        "cashprice": "100.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      ",¢ @n~-+ +o rr .",
+      "’",
+      "Giant x1 Rp. 39.000",
+      "© Squid",
+      "I Cut 0",
+      "CFinishing - Rp.",
+      "|",
+      "Level Extreme Hot 0",
+      "B.Spicy - Rp.",
+      "A.Flavour Salt & 0",
+      "- Pepper Rp.",
+      "Subtotal eats Rp. 39.000",
+      "Ee Total Rp. 39.000",
+      "Cash",
+      "Rp. 50.000",
+      "Enange",
+      "Rp. 11.000",
+      "mumne Las:"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Giant",
+          "cnt": "x1",
+          "price": "39.000"
+        },
+        {
+          "nm": "I Cut",
+          "price": "0"
+        },
+        {
+          "nm": "Level Extreme Hot",
+          "price": "0"
+        },
+        {
+          "nm": "A.Flavour Salt &",
+          "price": "0",
+          "sub": [
+            {
+              "nm": "Pepper"
+            }
+          ]
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "39.000"
+      },
+      "total": {
+        "total_price": "39.000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Giant Squid",
+        "cnt": "x1",
+        "price": "Rp. 39.000",
+        "sub": [
+          {
+            "nm": "C.Finishing - Cut",
+            "price": "Rp. 0"
+          },
+          {
+            "nm": "B.Spicy Level - Extreme Hot",
+            "price": "Rp. 0"
+          },
+          {
+            "nm": "A.Flavour- Salt & Pepper",
+            "price": "Rp. 0"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "Rp. 39.000"
+      },
+      "total": {
+        "total_price": "Rp. 39.000",
+        "cashprice": "Rp. 50.000",
+        "changeprice": "Rp. 11.000"
+      }
+    }
+  }
+]
