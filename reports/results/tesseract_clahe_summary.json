@@ -1,0 +1,9 @@
+{
+    "method": "clahe",
+    "tickets_evaluated": 20,
+    "correct_fields": 8,
+    "incorrect_fields": 33,
+    "missing_fields": 194,
+    "extra_fields": 10,
+    "field_accuracy": 0.0326530612244898
+}

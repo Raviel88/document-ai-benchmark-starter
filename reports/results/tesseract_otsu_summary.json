@@ -1,9 +1,9 @@
 {
     "method": "otsu",
     "tickets_evaluated": 20,
-    "correct_fields": 4,
-    "incorrect_fields": 26,
-    "missing_fields": 205,
+    "correct_fields": 3,
+    "incorrect_fields": 29,
+    "missing_fields": 203,
     "extra_fields": 10,
-    "field_accuracy": 0.0163265306122449
+    "field_accuracy": 0.012244897959183673
 }

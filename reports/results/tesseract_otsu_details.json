@@ -35,8 +35,8 @@
         "prediction": {
             "menu": [
                 {
-                    "nm": "re ' VVatya ra} Oo 3",
-                    "cnt": "’"
+                    "nm": "ra}",
+                    "cnt": "_"
                 }
             ],
             "sub_total": {},
@@ -98,8 +98,8 @@
     },
     {
         "ticket": 6,
-        "correct": 1,
-        "incorrect": 3,
+        "correct": 0,
+        "incorrect": 4,
         "missing": 3,
         "extra": 1,
         "reference_fields": 7,
@@ -107,9 +107,9 @@
         "prediction": {
             "menu": [
                 {
-                    "nm": "TRAD KY TOAST",
-                    "cnt": "CARTE",
-                    "price": "28.182"
+                    "nm": "TRAD KY TOAST CARTE 28.182",
+                    "cnt": "ITEMS",
+                    "price": "1.00"
                 }
             ],
             "sub_total": {},
@@ -132,7 +132,7 @@
                 {
                     "nm": "1 2GG TART 13. 990",
                     "cnt": "2",
-                    "price": "24,36"
+                    "price": "-24,36"
                 }
             ],
             "sub_total": {},
@@ -194,16 +194,15 @@
         "correct": 1,
         "incorrect": 2,
         "missing": 5,
-        "extra": 1,
+        "extra": 0,
         "reference_fields": 8,
-        "predicted_fields": 4,
+        "predicted_fields": 3,
         "prediction": {
             "menu": [
                 {
                     "nm": "CINNAMON SUGAR",
                     "cnt": "1",
-                    "price": "17.000",
-                    "itemsubtotal": "17,000"
+                    "price": "17.000"
                 }
             ],
             "sub_total": {},
@@ -255,22 +254,26 @@
     {
         "ticket": 15,
         "correct": 0,
-        "incorrect": 3,
-        "missing": 22,
-        "extra": 0,
+        "incorrect": 5,
+        "missing": 20,
+        "extra": 1,
         "reference_fields": 25,
-        "predicted_fields": 3,
+        "predicted_fields": 6,
         "prediction": {
             "menu": [
                 {
-                    "nm": "ac",
-                    "cnt": "a"
+                    "nm": "ac a",
+                    "cnt": "(0",
+                    "price": "0",
+                    "itemsubtotal": "20"
                 }
             ],
             "sub_total": {
                 "subtotal_price": "000"
             },
-            "total": {}
+            "total": {
+                "total_price": "281,455"
+            }
         }
     },
     {
@@ -336,8 +339,8 @@
         "prediction": {
             "menu": [
                 {
-                    "nm": "rege} t g",
-                    "cnt": "4"
+                    "nm": "rege} t",
+                    "cnt": "CN"
                 }
             ],
             "sub_total": {},

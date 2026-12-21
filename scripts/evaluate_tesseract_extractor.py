@@ -72,23 +72,19 @@ def preprocess_image(image, method):
     if method == "resize":
         processed = resized
 
-    elif method == "adaptive":
-        processed = cv2.adaptiveThreshold(
-            resized,
-            255,
-            cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
-            cv2.THRESH_BINARY,
-            31,
-            11
+    elif method == "clahe":
+
+        # Amélioration locale du contraste
+        clahe = cv2.createCLAHE(
+            clipLimit=2.0,
+            tileGridSize=(8, 8)
         )
 
-    elif method == "otsu":
-        _, processed = cv2.threshold(
-            resized,
-            0,
-            255,
-            cv2.THRESH_BINARY + cv2.THRESH_OTSU
-        )
+        processed = clahe.apply(resized)
+
+        # Réduction légère du bruit
+        processed = cv2.medianBlur(processed, 3)
+
 
     else:
         raise ValueError(f"Méthode inconnue : {method}")
@@ -99,6 +95,7 @@ def preprocess_image(image, method):
 # ============================================================
 # RECONSTRUCTION DES LIGNES
 # ============================================================
+
 
 def reconstruct_lines(image, preprocessing="resize"):
 
@@ -111,7 +108,7 @@ def reconstruct_lines(image, preprocessing="resize"):
         output_type=Output.DICT
     )
 
-    words = []
+    grouped_lines = {}
 
     for i, text in enumerate(data["text"]):
 
@@ -120,41 +117,46 @@ def reconstruct_lines(image, preprocessing="resize"):
         if not text:
             continue
 
-        words.append({
+        # Identifiant unique de la ligne Tesseract
+        line_id = (
+            data["page_num"][i],
+            data["block_num"][i],
+            data["par_num"][i],
+            data["line_num"][i]
+        )
+
+        word = {
             "text": text,
             "x": data["left"][i],
             "y": data["top"][i],
             "width": data["width"][i],
             "height": data["height"][i],
             "confidence": float(data["conf"][i])
-        })
+        }
+
+        if line_id not in grouped_lines:
+            grouped_lines[line_id] = []
+
+        grouped_lines[line_id].append(word)
 
     lines = []
 
-    for word in words:
+    for words in grouped_lines.values():
 
-        matching_line = None
+        words.sort(key=lambda word: word["x"])
 
-        for line in lines:
-            if abs(word["y"] - line["y"]) <= 12:
-                matching_line = line
-                break
+        average_y = sum(
+            word["y"] for word in words
+        ) / len(words)
 
-        if matching_line is None:
-            lines.append({
-                "y": word["y"],
-                "words": [word]
-            })
-        else:
-            matching_line["words"].append(word)
+        lines.append({
+            "y": average_y,
+            "words": words
+        })
 
     lines.sort(key=lambda line: line["y"])
 
-    for line in lines:
-        line["words"].sort(key=lambda word: word["x"])
-
     return lines
-
 
 # ============================================================
 # EXTRACTION STRUCTUREE
@@ -372,7 +374,7 @@ test_dataset = dataset["test"]
 
 number_to_evaluate = min(N_TICKETS, len(test_dataset))
 
-methods = ["resize", "adaptive", "otsu"]
+methods = ["resize","clahe"]
 
 global_results = []
 

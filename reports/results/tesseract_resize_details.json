@@ -37,8 +37,8 @@
         "prediction": {
             "menu": [
                 {
-                    "nm": "WV) \" = C2 — »",
-                    "cnt": "oT"
+                    "nm": "C2",
+                    "cnt": "a"
                 }
             ],
             "sub_total": {},
@@ -100,8 +100,8 @@
     },
     {
         "ticket": 6,
-        "correct": 2,
-        "incorrect": 1,
+        "correct": 1,
+        "incorrect": 2,
         "missing": 4,
         "extra": 1,
         "reference_fields": 7,
@@ -109,9 +109,9 @@
         "prediction": {
             "menu": [
                 {
-                    "nm": "TRAD KY TOAST",
-                    "cnt": "CARTE",
-                    "price": "28.182"
+                    "nm": "TRAD KY TOAST CARTE 28.182",
+                    "cnt": "ITEMS",
+                    "price": "1.00"
                 }
             ],
             "sub_total": {},
@@ -196,16 +196,15 @@
         "correct": 1,
         "incorrect": 2,
         "missing": 5,
-        "extra": 1,
+        "extra": 0,
         "reference_fields": 8,
-        "predicted_fields": 4,
+        "predicted_fields": 3,
         "prediction": {
             "menu": [
                 {
                     "nm": "CINNAMON SUGAR",
                     "cnt": "1",
-                    "price": "417000",
-                    "itemsubtotal": "17,000"
+                    "price": "417000"
                 }
             ],
             "sub_total": {},
@@ -257,22 +256,24 @@
     {
         "ticket": 15,
         "correct": 0,
-        "incorrect": 3,
-        "missing": 22,
+        "incorrect": 4,
+        "missing": 21,
         "extra": 0,
         "reference_fields": 25,
-        "predicted_fields": 3,
+        "predicted_fields": 4,
         "prediction": {
             "menu": [
                 {
-                    "nm": "——",
-                    "cnt": "@"
+                    "nm": "—— @",
+                    "cnt": "Amt"
                 }
             ],
             "sub_total": {
                 "subtotal_price": "000"
             },
-            "total": {}
+            "total": {
+                "total_price": "281,455"
+            }
         }
     },
     {
@@ -338,8 +339,8 @@
         "prediction": {
             "menu": [
                 {
-                    "nm": "ey {",
-                    "cnt": "‘"
+                    "nm": "os ey {",
+                    "cnt": "WORTHY"
                 }
             ],
             "sub_total": {},

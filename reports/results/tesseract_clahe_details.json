@@ -1,0 +1,398 @@
+[
+    {
+        "ticket": 1,
+        "correct": 0,
+        "incorrect": 3,
+        "missing": 8,
+        "extra": 2,
+        "reference_fields": 11,
+        "predicted_fields": 5,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "-TICKET CP",
+                    "cnt": "901016"
+                }
+            ],
+            "sub_total": {
+                "tax_price": "5455",
+                "subtotal_price": "0.000"
+            },
+            "total": {
+                "total_price": "2.0060,000"
+            }
+        }
+    },
+    {
+        "ticket": 2,
+        "correct": 1,
+        "incorrect": 0,
+        "missing": 7,
+        "extra": 1,
+        "reference_fields": 8,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "J.STB PROMO",
+                    "cnt": "¥.B.BAT"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 3,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 8,
+        "extra": 0,
+        "reference_fields": 10,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "ou",
+                    "cnt": "&"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 4,
+        "correct": 1,
+        "incorrect": 3,
+        "missing": 4,
+        "extra": 0,
+        "reference_fields": 8,
+        "predicted_fields": 4,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "Dis fart & Gere",
+                    "cnt": "‘",
+                    "price": "11000"
+                }
+            ],
+            "sub_total": {
+                "subtotal_price": "11,000"
+            },
+            "total": {}
+        }
+    },
+    {
+        "ticket": 5,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 12,
+        "extra": 0,
+        "reference_fields": 14,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "d",
+                    "cnt": "sei"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 6,
+        "correct": 1,
+        "incorrect": 1,
+        "missing": 5,
+        "extra": 1,
+        "reference_fields": 7,
+        "predicted_fields": 3,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "¥ et",
+                    "cnt": "=e"
+                }
+            ],
+            "sub_total": {},
+            "total": {
+                "total_price": "31.000"
+            }
+        }
+    },
+    {
+        "ticket": 7,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 10,
+        "extra": 0,
+        "reference_fields": 12,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "Sa es a",
+                    "cnt": "so."
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 8,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 6,
+        "extra": 1,
+        "reference_fields": 8,
+        "predicted_fields": 3,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "Kupor35",
+                    "cnt": "ADD"
+                }
+            ],
+            "sub_total": {},
+            "total": {
+                "total_price": "00"
+            }
+        }
+    },
+    {
+        "ticket": 9,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 14,
+        "extra": 0,
+        "reference_fields": 14,
+        "predicted_fields": 0,
+        "prediction": {
+            "menu": [],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 10,
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 5,
+        "extra": 1,
+        "reference_fields": 6,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "*-*",
+                    "cnt": "~~"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 11,
+        "correct": 0,
+        "incorrect": 3,
+        "missing": 5,
+        "extra": 1,
+        "reference_fields": 8,
+        "predicted_fields": 4,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "CY Seeretioc An... >",
+                    "cnt": "ee",
+                    "price": "4",
+                    "itemsubtotal": "2"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 12,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 4,
+        "extra": 0,
+        "reference_fields": 6,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "se",
+                    "cnt": "a"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 13,
+        "correct": 0,
+        "incorrect": 0,
+        "missing": 16,
+        "extra": 3,
+        "reference_fields": 16,
+        "predicted_fields": 3,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "OS71- — BLUS WNITA",
+                    "cnt": "#120,",
+                    "price": "000"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 14,
+        "correct": 0,
+        "incorrect": 1,
+        "missing": 13,
+        "extra": 0,
+        "reference_fields": 14,
+        "predicted_fields": 1,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "1 3,000"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 15,
+        "correct": 1,
+        "incorrect": 3,
+        "missing": 21,
+        "extra": 0,
+        "reference_fields": 25,
+        "predicted_fields": 4,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "4",
+                    "cnt": "4."
+                }
+            ],
+            "sub_total": {
+                "subtotal_price": "230,000"
+            },
+            "total": {
+                "total_price": "281,435"
+            }
+        }
+    },
+    {
+        "ticket": 16,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 7,
+        "extra": 0,
+        "reference_fields": 9,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "Bh, ne",
+                    "cnt": "Sy"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 17,
+        "correct": 1,
+        "incorrect": 1,
+        "missing": 19,
+        "extra": 0,
+        "reference_fields": 21,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "1 [LG] BLACK SAKURA",
+                    "cnt": "1"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 18,
+        "correct": 2,
+        "incorrect": 1,
+        "missing": 19,
+        "extra": 0,
+        "reference_fields": 22,
+        "predicted_fields": 3,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "Goblin's Mace",
+                    "cnt": "Mozarella"
+                }
+            ],
+            "sub_total": {
+                "subtotal_price": "91,000"
+            },
+            "total": {}
+        }
+    },
+    {
+        "ticket": 19,
+        "correct": 1,
+        "incorrect": 2,
+        "missing": 4,
+        "extra": 0,
+        "reference_fields": 7,
+        "predicted_fields": 3,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "Propolis Cair 1 s",
+                    "cnt": "156000",
+                    "price": "156000"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    },
+    {
+        "ticket": 20,
+        "correct": 0,
+        "incorrect": 2,
+        "missing": 7,
+        "extra": 0,
+        "reference_fields": 9,
+        "predicted_fields": 2,
+        "prediction": {
+            "menu": [
+                {
+                    "nm": "Y",
+                    "cnt": "nw"
+                }
+            ],
+            "sub_total": {},
+            "total": {}
+        }
+    }
+]
