@@ -1,0 +1,20 @@
+{
+  "tesseract": {
+    "precision": 0.626641651031895,
+    "recall": 0.27399507793273176,
+    "f1": 0.3812785388127854,
+    "exact_match": 0.01,
+    "latence_mediane_ms": 267.99014999414794,
+    "latence_p95_ms": 2354.6492000459693
+  },
+  "donut_fp16": {
+    "precision": 0.8946932006633499,
+    "recall": 0.8851517637407711,
+    "f1": 0.8898969072164947,
+    "exact_match": 0.52,
+    "latence_mediane_ms": 324.4429000187665,
+    "latence_p95_ms": 543.7885000137612,
+    "vram_pic_gib": 1.0121774673461914,
+    "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU"
+  }
+}
