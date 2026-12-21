@@ -1,0 +1,4780 @@
+[
+  {
+    "lines": [
+      "16, 500",
+      "13,000",
+      "16,000",
+      "4, 500"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "REAL GANACHE",
+          "cnt": "1",
+          "price": "16,500"
+        },
+        {
+          "nm": "EGG TART",
+          "cnt": "1",
+          "price": "13,000"
+        },
+        {
+          "nm": "PIZZA TOAST",
+          "cnt": "1",
+          "price": "16,000"
+        }
+      ],
+      "total": {
+        "total_price": "45,500",
+        "cashprice": "50,000",
+        "changeprice": "4,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "TW ite Ge The",
+      "erdedet = rape tans «Hote",
+      "ai) '",
+      "inet “tM",
+      "eer",
+      "23.000",
+      "50.000",
+      "Kemba | 4 27,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "eer",
+          "price": "23.000"
+        },
+        {
+          "nm": "Kemba",
+          "cnt": "4",
+          "price": "27,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Kopi Susu Kolonel",
+        "cnt": "1",
+        "price": "23.000"
+      },
+      "total": {
+        "total_price": "23.000",
+        "cashprice": "50.000",
+        "changeprice": "27.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ww",
+      "-_",
+      ":",
+      "—*",
+      "wooo ogg 20,000",
+      "1,818",
+      "Subtotal: Total: Cash: PBI: 100,000 20,000 18,181",
+      "Chance: 80,000",
+      "‘we"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "wooo ogg",
+          "price": "20,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "18,181"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "S-Ovaltine 50%",
+        "unitprice": "20,000",
+        "cnt": "1",
+        "price": "20,000",
+        "vatyn": "10% Tax Included"
+      },
+      "sub_total": {
+        "subtotal_price": "18,181",
+        "tax_price": "1,818"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "100,000",
+        "changeprice": "80,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "— aa ae Ew eae ee ee",
+      "1% M-Carame] B",
+      "70%",
+      "tess Ice",
+      "Subtota |",
+      "Tota]"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "M-Caramel Black Tea",
+        "unitprice": "@28,000",
+        "cnt": "1X",
+        "price": "28,000",
+        "sub": [
+          {
+            "nm": "70%"
+          },
+          {
+            "nm": "Less Ice"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "28,000",
+        "tax_price": "0"
+      },
+      "total": {
+        "total_price": "28,000",
+        "cashprice": "28,000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      ":",
+      "| sit :",
+      "vt :",
+      "a...",
+      "-",
+      "-o",
+      "aussasess",
+      "BQ Chicken 41.000",
+      "0"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "BQ Chicken",
+          "price": "41.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "BBQ Chicken",
+        "cnt": "1",
+        "price": "41,000",
+        "sub": {
+          "nm": "Sedang",
+          "cnt": "1",
+          "price": "0"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "41,000"
+      },
+      "total": {
+        "total_price": "41,000",
+        "cashprice": "50.000",
+        "changeprice": ":9,000",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "g RAPS Re",
+      "Tak ANT",
+      "CASH",
+      "eee ie a we"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "LE MINERAL",
+        "cnt": "1.00",
+        "price": "8,000"
+      },
+      "sub_total": {
+        "subtotal_price": "7,273",
+        "tax_price": "727"
+      },
+      "total": {
+        "total_price": "8,000",
+        "cashprice": "8,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "H Thy > JR",
+      "“T POTATO SAUSAGE BREAD 19,000",
+      "1 OREO GREEN TEA SPREAD 2,000",
+      "1 WHITE CHOCO BANANA SPREAD 52,000",
+      "TOTAL 123 ,|00",
+      "CARD 123 ,'300",
+      "tan! -",
+      "oe",
+      "ee",
+      "th"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "“T POTATO SAUSAGE BREAD",
+          "price": "19,000"
+        },
+        {
+          "nm": "OREO GREEN TEA SPREAD",
+          "cnt": "1",
+          "price": "2,000"
+        },
+        {
+          "nm": "WHITE CHOCO BANANA SPREAD",
+          "cnt": "1",
+          "price": "52,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "123",
+        "creditcardprice": "123"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "POTATO SAUSAGE BREAD",
+          "cnt": "1",
+          "price": "19,000"
+        },
+        {
+          "nm": "OREO GREEN TEA SPREAD",
+          "cnt": "1",
+          "price": "52,000"
+        },
+        {
+          "nm": "WHITE CHOCO BANANA SPREAD",
+          "cnt": "1",
+          "price": "52,000"
+        }
+      ],
+      "total": {
+        "total_price": "123,000",
+        "creditcardprice": "123,000"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Choco Devil",
+        "cnt": "4",
+        "discountprice": "-9,545",
+        "price": "63,636"
+      },
+      "sub_total": {
+        "subtotal_price": "63,636",
+        "discount_price": "-9,545",
+        "tax_price": "5,409"
+      },
+      "total": {
+        "total_price": "59,500",
+        "cashprice": "100,000",
+        "changeprice": "40,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Udegurt",
+      "en ae",
+      "3x 46500",
+      "TALAM UNGU",
+      "DISC ITEH",
+      "AMOUNT",
+      "1X @0",
+      "MIKA KECIL",
+      "4. 00xITENs",
+      "SUBTOTAL",
+      "TOTAL",
+      "CASH",
+      "CHANGE"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "en ae",
+          "cnt": "3x",
+          "price": "46500"
+        },
+        {
+          "nm": "AMOUNT",
+          "cnt": "1X",
+          "price": "@0"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "TALAM UNGU",
+          "unitprice": "@6500",
+          "cnt": "3X",
+          "discountprice": "-7,800",
+          "price": "19,500"
+        },
+        {
+          "nm": "MIKA KECIL",
+          "unitprice": "@0",
+          "cnt": "1X",
+          "price": "0"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "11,700"
+      },
+      "total": {
+        "total_price": "11,700",
+        "cashprice": "20,000",
+        "changeprice": "8,300",
+        "menuqty_cnt": "4.00xITEMs"
+      }
+    }
+  },
+  {
+    "lines": [
+      "20. 000",
+      "00"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Tahu Ikan Oma Giok",
+        "cnt": "1",
+        "price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "20,000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ee",
+      "2 Choco Peanut Bread",
+      "ror. «O00 »",
+      "CASH",
+      "60. 000",
+      "CHANGED",
+      "sees carr te ley me 0 mas Lm Smt I RY fs mn et et ee mee"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Serbu 1",
+          "cnt": "2",
+          "price": "40.000"
+        },
+        {
+          "nm": "Choco Peanut Bread",
+          "cnt": "2",
+          "price": "20.000"
+        }
+      ],
+      "total": {
+        "total_price": "60.000",
+        "cashprice": "60.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Se'I Sapi Sambal Matah ( R )",
+      "Se'l Ssoi Lada Hitam (J) 91",
+      "_",
+      "~ Nasi Putih 2",
+      "Milk Shake Coklat",
+      "Subtotal]",
+      "PB 1 10%",
+      "Kembali"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {
+        "tax_price": "1"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Se'I Sapi Sambal Matah ( R )",
+          "cnt": "1",
+          "price": "20.000"
+        },
+        {
+          "nm": "Se'I Sapi Lada Hitam (J)",
+          "cnt": "1",
+          "price": "35.000"
+        },
+        {
+          "nm": "Nasi Putih",
+          "cnt": "2",
+          "price": "10.000"
+        },
+        {
+          "nm": "Milk Shake Coklat",
+          "cnt": "1",
+          "price": "16.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "81.000",
+        "tax_price": "8.100"
+      },
+      "total": {
+        "total_price": "89.100",
+        "changeprice": "0",
+        "creditcardprice": "89.100"
+      }
+    }
+  },
+  {
+    "lines": [
+      "“ a oe",
+      "= &",
+      "ee Hee",
+      "—_ bo nee",
+      "~~ + eee",
+      "LL A AS SN a I a HN SO Ke Me no we",
+      "ES KOPI SUSU 4 72.000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ES KOPI SUSU",
+          "cnt": "4",
+          "price": "72.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "ES KOPI SUSU",
+        "cnt": "4",
+        "price": "72.000"
+      },
+      "total": {
+        "total_price": "72.000",
+        "changeprice": "0",
+        "emoneyprice": "72.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "BOPNGA aor",
+      "socce EE Mb stew",
+      "ompee+",
+      "> are",
+      "1 MINERAL 600 ML o/2i",
+      "1 BULGOGI RICE R 33,636",
+      "Subtotal 41,364",
+      "Tax 4,136",
+      "Total 45,500",
+      "CASH 50,000",
+      "Cash CHANGE -4,500"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "BULGOGI RICE R",
+          "cnt": "1",
+          "price": "33,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "41,364",
+        "tax_price": "4,136"
+      },
+      "total": {
+        "total_price": "45,500",
+        "cashprice": "50,000",
+        "changeprice": "-4,500"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "MINERAL 600 ML",
+          "cnt": "1",
+          "price": "7,727"
+        },
+        {
+          "nm": "BULGOGI RICE R",
+          "cnt": "1",
+          "price": "33,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "41,364",
+        "tax_price": "4,136"
+      },
+      "total": {
+        "total_price": "45,500",
+        "cashprice": "50,000",
+        "changeprice": "-4,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "i",
+      "ats",
+      "a",
+      "-",
+      "Rp 36.000",
+      "Rp 3.600",
+      "Rp 39.600"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ats",
+          "price": "36.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Arem Arem",
+          "unitprice": "@ 12.000",
+          "cnt": "2 x",
+          "price": "24.000"
+        },
+        {
+          "nm": "Kroket",
+          "unitprice": "@ 12.000",
+          "cnt": "1 x",
+          "price": "12.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "Rp 36.000",
+        "tax_price": "Rp 3.600"
+      },
+      "total": {
+        "total_price": "Rp 39.600",
+        "emoneyprice": "Rp 39.600"
+      }
+    }
+  },
+  {
+    "lines": [
+      "a -™",
+      "te) ee *",
+      "en ”",
+      "teeweeeen ome",
+      "‘ ttt ee",
+      "re © arene ae",
+      "-=-_ =",
+      "Arem Arem",
+      "2m 12.000 24.000",
+      "Pepenero Pastel",
+      "2m 15.000 30.006",
+      "Subtotal Rp 54.000",
+      "Tax (10.0%) Rp 5.400",
+      "Total Rp 59.400",
+      "Cash Rp 100.000",
+      "Rp 40.600",
+      "i ee ee ca ne ha rm mk aN a A"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Arem Arem",
+          "price": "24.000",
+          "unitprice": "12.000"
+        },
+        {
+          "nm": "Pepenero Pastel",
+          "price": "30.006",
+          "unitprice": "15.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "54.000",
+        "tax_price": "5.400"
+      },
+      "total": {
+        "total_price": "59.400",
+        "cashprice": "100.000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Arem Arem",
+          "unitprice": "12.000",
+          "cnt": "2",
+          "price": "24.000"
+        },
+        {
+          "nm": "Pepenero Pastel",
+          "unitprice": "15.000",
+          "cnt": "2",
+          "price": "30.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "Rp 54.000",
+        "tax_price": "Rp 5.400"
+      },
+      "total": {
+        "total_price": "Rp 59.400",
+        "cashprice": "Rp 100.000",
+        "changeprice": "Rp 40.600"
+      }
+    }
+  },
+  {
+    "lines": [
+      "¢",
+      "20,000",
+      "TT 20,000",
+      "TOTAL Sojouou",
+      "100,000",
+      "CASH |",
+      "CHANGE 80,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "TT",
+          "price": "20,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "changeprice": "80,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "TT",
+        "unitprice": "20,000",
+        "cnt": "1",
+        "price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "100,000",
+        "changeprice": "80,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "LEMONADE 1602",
+      "1 x 20,000",
+      "SUB TOTAL",
+      "GRAND TOTAL",
+      "CASH IDR",
+      "CHANGE DUE"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "LEMONADE",
+          "price": "1602"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "LEMONADE 16OZ",
+        "unitprice": "20,000",
+        "cnt": "1",
+        "price": "20,000"
+      },
+      "sub_total": {
+        "subtotal_price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "100,000",
+        "changeprice": "80.000"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "beef C roll 3pcs",
+          "unitprice": "10,000",
+          "cnt": "1",
+          "price": "10,000"
+        },
+        {
+          "nm": "kaya bred",
+          "unitprice": "15,000",
+          "cnt": "1",
+          "price": "15,000"
+        }
+      ],
+      "total": {
+        "total_price": "25,000",
+        "cashprice": "100,000",
+        "changeprice": "75,000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ee a ee — es a",
+      "TAMI 17 GREEN TEA (CLAS 12,500",
+      "T TART 13,000",
+      "G IN CROQUE MONSIEUR 17,000",
+      "42,900",
+      "50,000",
+      "7,500"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "TAMI 17 GREEN TEA (CLAS",
+          "price": "12,500"
+        },
+        {
+          "nm": "T TART",
+          "price": "13,000"
+        },
+        {
+          "nm": "G IN CROQUE MONSIEUR",
+          "price": "17,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "FUTAMI 17 GREEN TEA (CLAS",
+          "cnt": "1",
+          "price": "12,500"
+        },
+        {
+          "nm": "EGG TART",
+          "cnt": "1",
+          "price": "13,000"
+        },
+        {
+          "nm": "GRAIN CROQUE MONSIEUR",
+          "cnt": "1",
+          "price": "17,000"
+        }
+      ],
+      "total": {
+        "total_price": "42,500",
+        "cashprice": "50,000",
+        "changeprice": "7,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "10, 000",
+      "5, 000",
+      "ee ST",
+      "ee",
+      "15, 000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ee",
+          "price": "15,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "JAMUR",
+          "cnt": "2",
+          "price": "10,000"
+        },
+        {
+          "nm": "TAHU",
+          "cnt": "1",
+          "price": "5,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "15,000",
+        "tax_price": "1,500"
+      },
+      "total": {
+        "total_price": "16,500",
+        "cashprice": "20,000",
+        "changeprice": "3,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "1 Mango Lemon Tea Rp29 ,090",
+      "1 Sliders Set Rp113 ,636",
+      "1 Chicken Yege Rice Bow] Rp86 , 363",
+      "1 Discount BCA 15% -Rp34 , 363",
+      "Rp 194,726",
+      "Rp3, 736",
+      "Rp20 , 446"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Mango Lemon Tea",
+          "cnt": "1",
+          "price": "Rp29,090"
+        },
+        {
+          "nm": "Sliders Set",
+          "cnt": "1",
+          "price": "Rp113,636"
+        },
+        {
+          "nm": "Chicken Yege Rice Bow]",
+          "cnt": "1",
+          "price": "Rp86,363",
+          "discountprice": "1"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Mango Lemon Tea",
+          "cnt": "1",
+          "price": "Rp 29,090"
+        },
+        {
+          "nm": "Sliders Set",
+          "cnt": "1",
+          "price": "Rp 113,636"
+        },
+        {
+          "nm": "Chicken Vege Rice Bowl",
+          "cnt": "1",
+          "price": "Rp 86,363"
+        },
+        {
+          "nm": "Discount BCA 15%",
+          "cnt": "1",
+          "price": "-Rp 34,363"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "Rp 194,726",
+        "service_price": "Rp 9,736",
+        "tax_price": "Rp 20,446"
+      },
+      "total": {
+        "total_price": "Rp 224,908",
+        "creditcardprice": "Rp 224,908"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "RedVelvet Nutella",
+        "cnt": "1",
+        "price": "280,000",
+        "sub": [
+          {
+            "nm": "Free Mini Candle",
+            "cnt": ".5"
+          },
+          {
+            "nm": "Large Box",
+            "cnt": "1"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "280,000",
+        "tax_price": "28,000"
+      },
+      "total": {
+        "total_price": "308,000",
+        "creditcardprice": "308,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "See oteolietese teak",
+      "ae",
+      "20,000",
+      "20,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ae",
+          "price": "20,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "BUBBLE GUM",
+        "cnt": "1",
+        "price": "18,182"
+      },
+      "sub_total": {
+        "subtotal_price": "18,182",
+        "tax_price": "1,818"
+      },
+      "total": {
+        "total_price": "20.000",
+        "cashprice": "20.000",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ee he | ow IAs.",
+      "ms c",
+      ":",
+      "> on |",
+      "1 1 PAIN CHOCO AU CUSTARD CHOCOLATE PASTRY 11,000 12,000 9,000",
+      "1 on MILK EAL PASTRY CHEESE ROLL INSIDE BREAD «13,900 15,000",
+      "BREAD 20,000",
+      "USAGE CHEESE BREAD",
+      "JAN FLAT",
+      "Pe ded",
+      "fas pak open ee",
+      "laa",
+      "Sy",
+      "500",
+      "CASH 19,500"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "1 PAIN CHOCO AU CUSTARD CHOCOLATE PASTRY",
+          "cnt": "1",
+          "price": "9,000",
+          "unitprice": "12,000"
+        },
+        {
+          "nm": "on MILK EAL PASTRY CHEESE ROLL INSIDE BREAD «13,900",
+          "cnt": "1",
+          "price": "15,000"
+        },
+        {
+          "nm": "BREAD",
+          "price": "20,000"
+        },
+        {
+          "nm": "Sy",
+          "price": "500"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "cashprice": "19,500"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "PAIN AU CHOCOLATE",
+          "cnt": "1",
+          "price": "11,000"
+        },
+        {
+          "nm": "CHOCO CUSTARD PASTRY",
+          "cnt": "1",
+          "price": "12,000"
+        },
+        {
+          "nm": "MILK PASTRY ROLL",
+          "cnt": "1",
+          "price": "9,000"
+        },
+        {
+          "nm": "REAL CHEESE INSIDE BREAD",
+          "cnt": "1",
+          "price": "13,500"
+        },
+        {
+          "nm": "SAUSAGE BREAD",
+          "cnt": "1",
+          "price": "15,000"
+        },
+        {
+          "nm": "HAM CHEESE FLAT BREAD",
+          "cnt": "1",
+          "price": "20,000"
+        }
+      ],
+      "total": {
+        "total_price": "80,500",
+        "cashprice": "100,000",
+        "changeprice": "19,500"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Sop Sui Jiao",
+          "cnt": "1Prs",
+          "price": "33,000"
+        },
+        {
+          "nm": "Ha Kaou Udng",
+          "cnt": "1Prs",
+          "price": "28,000"
+        },
+        {
+          "nm": "Sio May Kpting",
+          "cnt": "1Prs",
+          "price": "23,500"
+        },
+        {
+          "nm": "Siomay Kmbinasi",
+          "cnt": "1Prs",
+          "price": "23,000"
+        },
+        {
+          "nm": "Leng Hong Kien",
+          "cnt": "1Prs",
+          "price": "30,000"
+        },
+        {
+          "nm": "Mie Trsi Kgkung",
+          "cnt": "1Prs",
+          "price": "35,500"
+        },
+        {
+          "nm": "Es Teh Tawar",
+          "cnt": "1Gls",
+          "price": "7,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "180,000",
+        "service_price": "9,000",
+        "tax_price": "18,900"
+      },
+      "total": {
+        "total_price": "207,900",
+        "menutype_cnt": "7",
+        "menuqty_cnt": "7"
+      }
+    }
+  },
+  {
+    "lines": [
+      "1x 2.000 —",
+      "AYAM",
+      "1x 14.000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "AYAM",
+          "cnt": "1x",
+          "price": "14.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "NASI MERAH/PUTIH",
+          "unitprice": "5.000",
+          "cnt": "1x",
+          "price": "5.000"
+        },
+        {
+          "nm": "SAYUR",
+          "unitprice": "4.000",
+          "cnt": "2x",
+          "price": "8.000"
+        },
+        {
+          "nm": "KERUPUK/SAMBEL",
+          "unitprice": "2.000",
+          "cnt": "1x",
+          "price": "2.000"
+        },
+        {
+          "nm": "AYAM",
+          "unitprice": "14.000",
+          "cnt": "1x",
+          "price": "14.000"
+        },
+        {
+          "nm": "MINUMAN KEMASAN/REFILL",
+          "unitprice": "6.000",
+          "cnt": "1x",
+          "price": "6.000"
+        }
+      ],
+      "total": {
+        "total_price": "Rp. 35.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "SmUIMS SSA sas Se",
+      "et",
+      "ve",
+      "THAT ICED 1 7",
+      "Jualah Item —",
+      "Sub Total",
+      "Paar oe"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "THAI ICED TEA (L)",
+        "unitprice": "16,363",
+        "cnt": "1",
+        "price": "16.363"
+      },
+      "sub_total": {
+        "subtotal_price": "16,363",
+        "tax_price": "1,636"
+      },
+      "total": {
+        "total_price": "17,999",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ELEPHANT READ BEAN",
+      "| 12,000 12,060",
+      "chapsal twister donnut",
+      "10,000 10,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ELEPHANT READ BEAN",
+          "price": "12,060",
+          "unitprice": "12,000"
+        },
+        {
+          "nm": "chapsal twister donnut",
+          "price": "10,000",
+          "unitprice": "10,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "ELEPHANT READ BEAN",
+          "unitprice": "12,000",
+          "cnt": "1",
+          "price": "12,000"
+        },
+        {
+          "nm": "chapsal twister donnut",
+          "unitprice": "10,000",
+          "cnt": "1",
+          "price": "10,000"
+        }
+      ],
+      "total": {
+        "total_price": "22,000",
+        "cashprice": "22,000",
+        "changeprice": "0",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "——— —",
+      "re aorta cee <<<",
+      "SabunB ete cement ane",
+      "tig 5",
+      "30000 30000",
+      "Sub Total",
+      "Discount (0 %)",
+      "Tunai",
+      "Kembalian"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "tig",
+          "price": "30000",
+          "unitprice": "30000",
+          "discountprice": "(0"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Sabun Beras",
+        "unitprice": "30000",
+        "cnt": "1",
+        "price": "30000"
+      },
+      "sub_total": {
+        "subtotal_price": "30000",
+        "discount_price": "Discount(0%)"
+      },
+      "total": {
+        "cashprice": "50000",
+        "changeprice": "20000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "= oe a om - ae te _—— ee ee Cl ow",
+      "= ‘a te 7 —m",
+      "ons ee oe ee ee eT ee",
+      "= ee Se aes FP eee — —— ae ee ee ce eo ee eee eee ee oe ee OS A A A A LE ——— — — = oe",
+      "1 REDBEAN BRE! D 9,000",
+      "FRUT S/USA3E ROLL —«-12, 000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "REDBEAN BRE! D",
+          "cnt": "1",
+          "price": "9,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "REDBEAN BRE/D",
+          "cnt": "1",
+          "price": "9,000"
+        },
+        {
+          "nm": "FRANKFRUT S/USAGE ROLL",
+          "cnt": "1",
+          "price": "12,000"
+        }
+      ],
+      "total": {
+        "total_price": "21,000",
+        "cashprice": "50,000",
+        "changeprice": "29,000"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "PREMIUM TOAST PAN BREAD",
+        "cnt": "1",
+        "price": "24,000"
+      },
+      "total": {
+        "total_price": "24,000",
+        "cashprice": "24,000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "foo",
+      "7",
+      "H beer",
+      ": +",
+      "oo -* oH",
+      "-— =",
+      "» -",
+      "1 Nasi (MLY) 6.000",
+      "Subtotal 6.000",
+      "TOTAL 6.000",
+      "Go-Pay static QR 6.000",
+      "~~ te Se ree Pe",
+      "— &F"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Nasi (MLY)",
+          "cnt": "1",
+          "price": "6.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "6.000"
+      },
+      "total": {
+        "total_price": "6.000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Nasi (MLY)",
+        "cnt": "1",
+        "price": "6.000"
+      },
+      "sub_total": {
+        "subtotal_price": "6.000"
+      },
+      "total": {
+        "total_price": "6.000",
+        "emoneyprice": "6.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "- ow ian @e",
+      "1 GRAINS PAN BREAD",
+      "1 ICED HIBISCUS LYCHEE TEA 37,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ICED HIBISCUS LYCHEE TEA",
+          "cnt": "1",
+          "price": "37,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "GRAINS PAN BREAD",
+          "cnt": "1",
+          "price": "20,500"
+        },
+        {
+          "nm": "ICED HIBISCUS LYCHEE TEA",
+          "cnt": "1",
+          "price": "37,000"
+        }
+      ],
+      "total": {
+        "total_price": "57,500",
+        "total_etc": "50,000",
+        "cashprice": "7,500",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "tie ohn",
+      "HS tinct ae,",
+      "he “er © HO",
+      "Viet Ghiet Mee",
+      "1 GRILLED BABY POTATO (R 50,500",
+      "1 TRUFFLE CREAM 76, 000",
+      "1 CARBONARA 70,500",
+      "ji ORIGINAL BREWED TEA 46, 000",
+      "SUBTTL 243, 000",
+      "SUC CHG 6% 14,580",
+      "PBI 10% 25, 758",
+      "TOTAL 283, 338",
+      "VISA 283,338",
+      "5962"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "GRILLED BABY POTATO (R",
+          "cnt": "1",
+          "price": "50,500"
+        },
+        {
+          "nm": "TRUFFLE CREAM",
+          "cnt": "1",
+          "price": "76,000"
+        },
+        {
+          "nm": "CARBONARA",
+          "cnt": "1",
+          "price": "70,500"
+        },
+        {
+          "nm": "ji ORIGINAL BREWED TEA",
+          "price": "46,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "243,000",
+        "service_price": "14,580",
+        "tax_price": "25,758"
+      },
+      "total": {
+        "total_price": "283,338",
+        "creditcardprice": "283,338"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "GRILLED BABY POTATO (R",
+          "cnt": "1",
+          "price": "50,500"
+        },
+        {
+          "nm": "TRUFFLE CREAM",
+          "cnt": "1",
+          "price": "76,000"
+        },
+        {
+          "nm": "CARBONARA",
+          "cnt": "1",
+          "price": "70,500"
+        },
+        {
+          "nm": "ORIGINAL BREWED TEA",
+          "cnt": "2",
+          "price": "46,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "243,000",
+        "service_price": "14,580",
+        "tax_price": "25,758"
+      },
+      "total": {
+        "total_price": "283,338",
+        "creditcardprice": [
+          "283,338",
+          "5962"
+        ]
+      }
+    }
+  },
+  {
+    "lines": [
+      "—",
+      "—",
+      "= ~_ — =— = = So en a — ae -_ = —",
+      "— = =p se —— os",
+      "= — a oe oe eee ee ee ae ee ee oue ae i ee ee NE A NS ON Se -",
+      ". ae meee ee eee _",
+      "= — =—— OE ee es",
+      "—_ = a —— ——- — se ee eee eee — ss 2 a oS Be — <a a ee ee ee ee",
+      "= ee eS a ome i A Ee a ey Ne -_—--",
+      "QUARTO FORMANGGI PASTA",
+      "3",
+      "= 9 BREEN (GINAL TEA BREWED WITH CRUMBLE TEA 56,000 46 ,000",
+      "=",
+      "= SUBTTL",
+      "PB1 10k 27.606",
+      ">",
+      "T OTAL 304 ,326",
+      "ee."
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "BREEN (GINAL TEA BREWED WITH CRUMBLE TEA",
+          "cnt": "9",
+          "price": "46,000",
+          "unitprice": "56,000"
+        }
+      ],
+      "sub_total": {
+        "tax_price": "27.606"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "BLACK PEPPER MEATBALL",
+          "cnt": "1",
+          "price": "76,500"
+        },
+        {
+          "nm": "QUARTO FORMANGGI PASTA",
+          "cnt": "1",
+          "price": "82,500"
+        },
+        {
+          "nm": "GREEN TEA WITH CRUMBLE",
+          "cnt": "1",
+          "price": "56,000"
+        },
+        {
+          "nm": "ORIGINAL BREWED TEA",
+          "cnt": "2",
+          "price": "46,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "261,000",
+        "service_price": "15,660",
+        "tax_price": "27,666"
+      },
+      "total": {
+        "total_price": "304,326"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Soft Ori 3 Top",
+        "cnt": "1",
+        "price": "17,272",
+        "sub": [
+          {
+            "nm": "Top Oreo",
+            "price": "0"
+          },
+          {
+            "nm": "Top Oreo",
+            "price": "0"
+          },
+          {
+            "nm": "Top Banana",
+            "price": "0"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "17,272",
+        "tax_price": "1,727"
+      },
+      "total": {
+        "total_price": "18,999",
+        "cashprice": "18,999"
+      }
+    }
+  },
+  {
+    "lines": [
+      "=~",
+      "Ice Lemon Tea 13,656",
+      "Gyro Platter ~ Regular 50, 008",
+      "Subtotal 63,636",
+      "PRI-TAX Tax 6, 344",
+      "For Here Total 70,000",
+      "Cash - 70,000",
+      "|"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Ice Lemon Tea",
+          "price": "13,656"
+        },
+        {
+          "nm": "Gyro Platter ~ Regular",
+          "price": "50,008"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "63,636",
+        "tax_price": "6,344"
+      },
+      "total": {
+        "total_price": "70,000",
+        "cashprice": "70,000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Ice Lemon Tea",
+          "price": "13,636"
+        },
+        {
+          "nm": [
+            "-",
+            "Gyro Platter Regular"
+          ],
+          "price": "50,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "63,636",
+        "tax_price": "6,364"
+      },
+      "total": {
+        "total_price": "70,000",
+        "cashprice": "70,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "R20, 000",
+      "|",
+      "TT “20,000",
+      "TOTAL 2ojoo0a",
+      "CASH 100,000",
+      "CHANGE -30,000"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "cashprice": "100,000",
+        "changeprice": "-30,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "TT",
+        "unitprice": "20,000",
+        "cnt": "1",
+        "price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "100,000",
+        "changeprice": "80,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "a“?",
+      "%",
+      "pari) 23 ,000",
+      "SBL GR ATI/AMPLA 20 ,000",
+      "NESTLE 330 ML 8,000",
+      "| 5 .OOxITEMS",
+      "ss SUBTOTAL 89,000",
+      "ee! = =TAX 10%"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "pari)",
+          "price": "23,000"
+        },
+        {
+          "nm": "SBL GR ATI/AMPLA",
+          "price": "20,000"
+        },
+        {
+          "nm": "NESTLE 330 ML",
+          "price": "8,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "89,000"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "PKT TELOR/PERKEDEL",
+          "price": "26,000"
+        },
+        {
+          "nm": "TERONG",
+          "price": "12,000"
+        },
+        {
+          "nm": "PARU",
+          "price": "23,000"
+        },
+        {
+          "nm": "SBL GR ATI/AMPLA",
+          "price": "20,000"
+        },
+        {
+          "nm": "NESTLE 330 ML",
+          "price": "8,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "89,000",
+        "tax_price": "8,900"
+      },
+      "total": {
+        "total_price": "97,900",
+        "cashprice": "100,000",
+        "changeprice": "2,100",
+        "menuqty_cnt": "5.00"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Chilli Sauce H",
+      "Gojek Chicken 4 180,000",
+      "Soy Sauce F",
+      "Gojek French",
+      "Sub Total 345 000",
+      "Service 0",
+      "Tax 34 500",
+      "Discount"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Gojek Chicken",
+          "cnt": "4",
+          "price": "180,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "000",
+        "service_price": "0",
+        "tax_price": "500"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Gojek Chicken Chilli Sauce H",
+          "cnt": "1",
+          "price": "95,000"
+        },
+        {
+          "nm": "Gojek Chicken Soy Sauce F",
+          "cnt": "1",
+          "price": "180,000"
+        },
+        {
+          "nm": "Gojek French Fries",
+          "cnt": "1",
+          "price": "70,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "345,000",
+        "discount_price": "0",
+        "service_price": "0",
+        "tax_price": "34,500"
+      },
+      "total": {
+        "total_price": "379,500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "y 0243780773",
+      "‘sir",
+      "sable",
+      "SOGOG! JAPCHAE 4 150,000",
+      "i =GONG GIBAB 7 105,000",
+      "qi CHULPAN CHEESE 1 230,000",
+      "DAK GALBI",
+      "CREAM TEOKPOKI 1 95,000",
+      "EL KEUN 4 120,000",
+      "HWANGTAE",
+      "SUNDUBU(TUKBEG))",
+      "CHAM KKOT SAL 2 620,000",
+      "USAMG U SEOL> GEN ae WAG : 2 290,000 we 000",
+      "US 0",
+      "ICEIGOFFE MIX 33 SN @)",
+      "ICEIBLACK CaFFE “1h )) )",
+      "pee |",
+      "sry",
+      "Sub Total 2,000,000",
+      "Service ee",
+      "—~342,460 ae",
+      "Tax----—",
+      "Discount S",
+      "2,352, 46! 0",
+      "a TAL",
+      "ead 2,352,460",
+      "CHANGE 0"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "SOGOG! JAPCHAE",
+          "cnt": "4",
+          "price": "150,000"
+        },
+        {
+          "nm": "i =GONG GIBAB",
+          "cnt": "7",
+          "price": "105,000"
+        },
+        {
+          "nm": "qi CHULPAN CHEESE",
+          "cnt": "1",
+          "price": "230,000"
+        },
+        {
+          "nm": "CREAM TEOKPOKI",
+          "cnt": "1",
+          "price": "95,000"
+        },
+        {
+          "nm": "EL KEUN",
+          "cnt": "4",
+          "price": "120,000"
+        },
+        {
+          "nm": "CHAM KKOT SAL",
+          "cnt": "2",
+          "price": "620,000"
+        },
+        {
+          "nm": "USAMG U SEOL> GEN ae WAG 2 290,000 we",
+          "price": "000"
+        },
+        {
+          "nm": "US",
+          "price": "0"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "2,000,000"
+      },
+      "total": {
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SOGOGI JAPCHAE",
+          "cnt": "1",
+          "price": "150,000"
+        },
+        {
+          "nm": "GONG GIBAB",
+          "cnt": "7",
+          "price": "105,000"
+        },
+        {
+          "nm": "CHULPAN CHEESE DAK GALBI",
+          "cnt": "1",
+          "price": "230,000"
+        },
+        {
+          "nm": "CREAM TEOK PO KI",
+          "cnt": "1",
+          "price": "95,000"
+        },
+        {
+          "nm": "EL KEUN HWANGTAE",
+          "cnt": "1",
+          "price": "120,000"
+        },
+        {
+          "nm": "SUNDUBU(TUKBEGI) CHAM KKOT SAL",
+          "cnt": "2",
+          "price": "620,000"
+        },
+        {
+          "nm": "U SAM GYEOP",
+          "cnt": "2",
+          "price": "290,000"
+        },
+        {
+          "nm": "U SEOL",
+          "cnt": "2",
+          "price": "390,000"
+        },
+        {
+          "nm": "U SAM GYEOP",
+          "cnt": "1",
+          "price": "0"
+        },
+        {
+          "nm": "ICE COFFE MIX",
+          "cnt": "3",
+          "price": "0"
+        },
+        {
+          "nm": "ICE BLACK COFFE",
+          "cnt": "1",
+          "price": "0"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "2,000,000",
+        "discount_price": "0",
+        "service_price": "140,000",
+        "tax_price": "212,460"
+      },
+      "total": {
+        "total_price": "2,352,460",
+        "changeprice": "0",
+        "creditcardprice": "2,352,460"
+      }
+    }
+  },
+  {
+    "lines": [
+      "=",
+      "(Oe",
+      "STIX CINNAMON",
+      "1 19,000",
+      "CINNAMON SUGAR",
+      "1 17,000",
+      "TRIPPLE CHEESE",
+      "1 17,000",
+      "SUB TOTAL",
+      "GRAND TOTAL",
+      "VISA 1851"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "STIX CINNAMON",
+          "cnt": "1",
+          "price": "19,000"
+        },
+        {
+          "nm": "CINNAMON SUGAR",
+          "cnt": "1",
+          "price": "17,000"
+        },
+        {
+          "nm": "TRIPPLE CHEESE",
+          "cnt": "1",
+          "price": "17,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "creditcardprice": "1851"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "STIX CINNAMON",
+          "unitprice": "19,000",
+          "cnt": "1",
+          "price": "19,000"
+        },
+        {
+          "nm": "CINNAMON SUGAR",
+          "unitprice": "17,000",
+          "cnt": "1",
+          "price": "17,000"
+        },
+        {
+          "nm": "TRIPPLE CHEESE",
+          "unitprice": "17,000",
+          "cnt": "1",
+          "price": "17,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "53,000"
+      },
+      "total": {
+        "total_price": "53,000",
+        "changeprice": "0",
+        "creditcardprice": "53,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ROTI UNYIL 170 272.000",
+      "PAPER BAG BESAR : 6.000",
+      "a",
+      "Total rh N90 278.000",
+      "fel waSri 500.000 TN 99n",
+      "Kembali ren ee aA 000 on",
+      "ees",
+      "=",
+      "Ee 4 =",
+      "Total et Qty. 171",
+      ":"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ROTI UNYIL",
+          "price": "272.000",
+          "unitprice": "170"
+        },
+        {
+          "nm": "PAPER BAG BESAR",
+          "price": "6.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "171",
+        "changeprice": "000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "ROTI UNYIL",
+          "cnt": "170",
+          "price": "272.000"
+        },
+        {
+          "nm": "PAPER BAG BESAR",
+          "cnt": "1",
+          "price": "6.000"
+        }
+      ],
+      "total": {
+        "total_price": "278.000",
+        "cashprice": "300.000",
+        "changeprice": "22.000",
+        "menuqty_cnt": "171"
+      }
+    }
+  },
+  {
+    "lines": [
+      "SmUIMS SSA sas Se",
+      "et",
+      "ve",
+      "THAT ICED 1 7",
+      "Jualah Item —",
+      "Sub Total",
+      "Paar oe"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "THAI ICED TEA (L)",
+        "unitprice": "16,363",
+        "cnt": "1",
+        "price": "16.363"
+      },
+      "sub_total": {
+        "subtotal_price": "16.363",
+        "tax_price": "1,636"
+      },
+      "total": {
+        "total_price": "17,999",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "AOP Seafood",
+          "cnt": "1",
+          "price": "85,000"
+        },
+        {
+          "nm": "Omurice Katsu Curry",
+          "cnt": "1",
+          "price": "95,000"
+        },
+        {
+          "nm": "Earl Gray Tea",
+          "cnt": "1",
+          "price": "35,000"
+        },
+        {
+          "nm": "Hot Tea",
+          "cnt": "1",
+          "price": "25,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "240,000",
+        "service_price": "21,600",
+        "tax_price": "26,160"
+      },
+      "total": {
+        "total_price": "287,760"
+      }
+    }
+  },
+  {
+    "lines": [
+      "MARBLE CASTELA",
+      "| 22,000 22,000",
+      "» YOTAL 22,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "MARBLE CASTELA",
+          "price": "22,000",
+          "unitprice": "22,000"
+        },
+        {
+          "nm": "» YOTAL",
+          "price": "22,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "MARBLE CASTELA",
+        "unitprice": "22,000",
+        "cnt": "1",
+        "price": "22,000"
+      },
+      "total": {
+        "total_price": "22,000",
+        "cashprice": "22,000",
+        "changeprice": "0",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "aeacaRcecnsnsalsnneyverseenwer",
+      "eweeeseoeee*® maaweed Se Chicken",
+      "iis alors aan gem na rae ence en NET",
+      "ener",
+      "Change 8,000",
+      "—",
+      "oe",
+      "| een",
+      "|",
+      ";"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "changeprice": "8,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Seaweed Chicken",
+        "cnt": "1",
+        "price": "42,000",
+        "sub": {
+          "nm": "- Sedang",
+          "cnt": "1",
+          "price": "0"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "42,000"
+      },
+      "total": {
+        "total_price": "42,000",
+        "cashprice": "50,000",
+        "changeprice": "8,000",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [
+      "SB 1 OR 28,636",
+      "Chakocha Flt 13,636",
+      "Bbq Bento 13,636",
+      "Sub Total 30, 908",
+      "P.Rest 10 % 5,992",
+      "Total 61 500",
+      "Cash 70,000",
+      "Sa moe te te ie ne a. pe",
+      "Kemba | |",
+      "3 Items,"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "SB 1 OR",
+          "price": "28,636"
+        },
+        {
+          "nm": "Chakocha Flt",
+          "price": "13,636"
+        },
+        {
+          "nm": "Bbq Bento",
+          "price": "13,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "30,908",
+        "tax_price": "5,992"
+      },
+      "total": {
+        "total_price": "500",
+        "cashprice": "70,000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SB 1 OR",
+          "cnt": "1",
+          "price": "28,636"
+        },
+        {
+          "nm": "Chokocha Flt",
+          "cnt": "1",
+          "price": "13,636"
+        },
+        {
+          "nm": "Bbq Bento",
+          "cnt": "1",
+          "price": "13,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "55,908",
+        "tax_price": "5,592"
+      },
+      "total": {
+        "total_price": "61,500",
+        "cashprice": "70,000",
+        "changeprice": "8,500",
+        "menuqty_cnt": "3"
+      }
+    }
+  },
+  {
+    "lines": [
+      "perl gto",
+      "~~ ~",
+      "ee \" » -",
+      "oT ee ee",
+      "® bie + laa",
+      "1x 52.000 52.000",
+      "Nasi CainpurBali",
+      "1x 2?.000 22.000",
+      "| efion",
+      "SubTTt. 74. 000",
+      "omer yo?",
+      "TAX 7. 400",
+      "CASH 81. 400",
+      "oe Chet Bee",
+      "a te"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "® bie + laa",
+          "cnt": "1x",
+          "price": "52.000",
+          "unitprice": "52.000"
+        },
+        {
+          "nm": "Nasi CainpurBali",
+          "cnt": "1x",
+          "price": "22.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "74.000",
+        "tax_price": "7.400"
+      },
+      "total": {
+        "cashprice": "81.400"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Nasi CampurBali",
+          "unitprice": "52.000",
+          "cnt": "1x",
+          "price": "52.000"
+        },
+        {
+          "nm": "Lemon",
+          "unitprice": "22.000",
+          "cnt": "1x",
+          "price": "22.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "74.000",
+        "tax_price": "7.400"
+      },
+      "total": {
+        "cashprice": "81.400"
+      }
+    }
+  },
+  {
+    "lines": [
+      "0"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "CHOCOLATE ECLAIR",
+        "cnt": "2",
+        "price": "26,000"
+      },
+      "total": {
+        "total_price": "26,000",
+        "cashprice": "26,000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "118 Round Hagyu (1 \"",
+      "1 Wagyu Rice Box",
+      "cybtotal",
+      "TOTAL",
+      "BCA a a"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Round Wagyu (1gr)",
+          "cnt": "118",
+          "price": "47.200"
+        },
+        {
+          "nm": "Wagyu Rice Box",
+          "cnt": "1",
+          "price": "10.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "57.200"
+      },
+      "total": {
+        "total_price": "57.200",
+        "creditcardprice": "57.200"
+      }
+    }
+  },
+  {
+    "lines": [
+      "RE te",
+      "2 KENTHIR 2",
+      "2 KOL GORENG",
+      "2 TEH MANIS",
+      "Subtotal |",
+      "56.600",
+      "Kemba] ian Q",
+      "x",
+      "et int"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "KENTHIR 2",
+          "cnt": "2",
+          "price": "42.000"
+        },
+        {
+          "nm": "KOL GORENG",
+          "cnt": "2",
+          "price": "6.000"
+        },
+        {
+          "nm": "TEH MANIS",
+          "cnt": "2",
+          "price": "8.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "56.000"
+      },
+      "total": {
+        "total_price": "56.000",
+        "cashprice": "56.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Jleegce 1 11 000",
+      "1 *Rhum 0",
+      "PePeascice Keju 20.000",
+      "eeeiastak Kcl 0",
+      "4 Total 31.000",
+      "Bayar 40.000",
+      "Kembali 9.000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Jleegce 1",
+          "cnt": "11",
+          "price": "000"
+        },
+        {
+          "nm": "*Rhum",
+          "cnt": "1",
+          "price": "0"
+        },
+        {
+          "nm": "PePeascice Keju",
+          "price": "20.000"
+        },
+        {
+          "nm": "eeeiastak Kcl",
+          "price": "0"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "31.000",
+        "cashprice": "40.000",
+        "changeprice": "9.000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Large 1",
+          "cnt": "1",
+          "price": "11.000",
+          "sub": {
+            "nm": "*Rhum",
+            "cnt": "1",
+            "price": "0"
+          }
+        },
+        {
+          "nm": "Pastry Keju",
+          "cnt": "1",
+          "price": "20.000",
+          "sub": {
+            "nm": "*Plastik kcl",
+            "cnt": "1",
+            "price": "0"
+          }
+        }
+      ],
+      "total": {
+        "total_price": "31.000",
+        "cashprice": "40.000",
+        "changeprice": "9.000",
+        "menuqty_cnt": "4"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Total.",
+      "Cash"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "4003-Blueberry Fuji",
+          "unitprice": "40.000",
+          "cnt": "x1",
+          "price": "40.000"
+        },
+        {
+          "nm": "6001-Plastic Bag Small",
+          "unitprice": "0",
+          "cnt": "x1",
+          "price": "0"
+        }
+      ],
+      "total": {
+        "total_price": "40.000",
+        "cashprice": "50.000",
+        "changeprice": "10.000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Cha Keaw L... x2 » 60.000",
+      "Cha Keaw L... x2 » 60.000",
+      "BCA PAY... (100%) 60.000)"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Cha Keaw L... x2 »",
+          "price": "60.000"
+        },
+        {
+          "nm": "Cha Keaw L... x2 »",
+          "price": "60.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "creditcardprice": "60.000)"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Cha Keaw L...",
+          "cnt": "x2",
+          "price": "60.000"
+        },
+        {
+          "nm": "Cha Keaw L...",
+          "cnt": "x2",
+          "discountprice": "60.000)",
+          "price": "60.000"
+        }
+      ],
+      "total": {
+        "total_price": "60.000",
+        "creditcardprice": "60.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "he Ve",
+      "Thai Iced T..x1 20.000",
+      "Subtotal 20.0 :",
+      "Total » 20.000",
+      "Cash ~ 20.009"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Thai Iced T..x1",
+          "price": "20.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "20.000",
+        "cashprice": "20.009"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Thai Iced T. .x1",
+        "price": "20.000"
+      },
+      "sub_total": {
+        "subtotal_price": "20.000"
+      },
+      "total": {
+        "total_price": "20.000",
+        "cashprice": "20.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "+ ee bee",
+      "oe me me oe ae eae eS Oe ee ee",
+      "See ee",
+      "85, COC",
+      "RA SALMON 85.500",
+      "77,000",
+      ":",
+      "247,500",
+      "—"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "RA SALMON",
+          "price": "85.500"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SEAFOOD MARINARA",
+          "cnt": "1",
+          "price": "85,000"
+        },
+        {
+          "nm": "CREAMY MARINARA SALMON",
+          "cnt": "1",
+          "price": "85.500"
+        },
+        {
+          "nm": "LYCHEE ICE TEA",
+          "cnt": "2",
+          "price": "77,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "247,500",
+        "service_price": "14,850",
+        "tax_price": "26,235"
+      },
+      "total": {
+        "total_price": "288,585"
+      }
+    }
+  },
+  {
+    "lines": [
+      "° eee",
+      "ne",
+      "1 Viet Milk Coffee 25.000",
+      "+Hot",
+      "Subtotal",
+      "Total"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Viet Milk Coffee",
+          "cnt": "1",
+          "price": "25.000",
+          "sub": [
+            {
+              "nm": "Hot"
+            }
+          ]
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Viet Milk Coffee",
+        "cnt": "1",
+        "price": "25.000",
+        "sub": [
+          {
+            "nm": "+Hot"
+          },
+          {
+            "nm": "+M"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "25.000"
+      },
+      "total": {
+        "total_price": "25.000",
+        "cashprice": "25.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "XLB Org Pork 10x",
+          "cnt": "1",
+          "price": "78,000"
+        },
+        {
+          "nm": "Sicito Babi",
+          "cnt": "1",
+          "price": "65,000"
+        },
+        {
+          "nm": "Hotplate Tahu",
+          "cnt": "1",
+          "price": "58,000"
+        },
+        {
+          "nm": "DF Fish Fillet Garlc",
+          "cnt": "1",
+          "price": "108,000"
+        },
+        {
+          "nm": "LM Pork Belly",
+          "cnt": "1",
+          "price": "88,000"
+        },
+        {
+          "nm": "Siew Mai",
+          "cnt": "1",
+          "price": "38,800"
+        },
+        {
+          "nm": "Kwan Yin Cup",
+          "cnt": "5",
+          "price": "50,000"
+        },
+        {
+          "nm": "Herbal Jelly",
+          "cnt": "1",
+          "price": "38,000"
+        },
+        {
+          "nm": "Onde-Onde",
+          "cnt": "1",
+          "price": "38,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "561,800",
+        "service_price": "42,135",
+        "tax_price": "60,394"
+      },
+      "total": {
+        "total_price": "664,329",
+        "menuqty_cnt": "13"
+      }
+    }
+  },
+  {
+    "lines": [
+      "TOTAL 180 ,000",
+      "VISA CARD 180,000"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "180,000",
+        "creditcardprice": "180,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "VANILLA CHOCO HEART CAKE",
+        "cnt": "1",
+        "price": "180,000"
+      },
+      "total": {
+        "total_price": "180,000",
+        "creditcardprice": "180,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "«",
+      "fem ree °",
+      ")",
+      "w- w",
+      "@ se",
+      "SO ST ALUN SS NN a es NR oie em A a oe oe",
+      "El eB ee AEN ARS eG RL SG, SRN OO ee GE Ree On OG SNe anes stm? “em",
+      "Stinentietice lee Eee hn |",
+      "Populaire Cho late",
+      "4,600",
+      "Paddle Pop Ch oO Magma",
+      "1 3,000 3, 000",
+      "<a ee ORE ee De ReeD CES) ED MER Ee eee Sees mee Fe Ree See LEE CRS mis SED TE CARA SRG ETE SET aE, “GR ORR EA tome",
+      "Sub Total 7,00",
+      "Pajak Resto (10%) THN",
+      "Total Bayar 8,20",
+      "Uang Bayar 10,000",
+      "taabibbers age",
+      "| tH",
+      "Free Kembaliin 50",
+      "Total Kembaj ian 1,800",
+      "weeg Cares aes Gait + OR ee FAO Gem GEER UE HOT oan ea oe",
+      "res meme cee Teme ewe me Sent CER Genet SE Cee” NA SENS"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Populaire Cho late",
+          "price": "4,600"
+        },
+        {
+          "nm": "Paddle Pop Ch oO Magma",
+          "cnt": "1",
+          "price": "3,000",
+          "unitprice": "3,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "cashprice": "10,000",
+        "changeprice": "50",
+        "total_price": "1,800"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Populaire Chocolate",
+          "unitprice": "4,500",
+          "cnt": "1",
+          "price": "4,500"
+        },
+        {
+          "nm": "Paddle Pop Choco Magma",
+          "unitprice": "3,000",
+          "cnt": "1",
+          "price": "3,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "7,500",
+        "tax_price": "750"
+      },
+      "total": {
+        "total_price": "8,250",
+        "total_etc": "50",
+        "cashprice": "10,000",
+        "changeprice": "1,800"
+      }
+    }
+  },
+  {
+    "lines": [
+      "A 10 | ghne",
+      "| Epencll “res 16, 909",
+      "2 Cheese) Burger 36, 3f4",
+      "1 Hilo Leo \\ a\" he. Pall",
+      "SUBTOTAL TY P6364",
+      "PBI 9, 636",
+      "or AC + y (G2, 000",
+      "UASH /",
+      "ine Y"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Epencll “res",
+          "price": "16,909"
+        }
+      ],
+      "sub_total": {
+        "tax_price": "9,636"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "French Fries",
+          "cnt": "1",
+          "price": "10,909"
+        },
+        {
+          "nm": "Cheese Burger",
+          "cnt": "2",
+          "price": "36,364"
+        },
+        {
+          "nm": "Milo",
+          "cnt": "1",
+          "price": "9.091"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "56,364",
+        "tax_price": "5,636"
+      },
+      "total": {
+        "total_price": "62,000",
+        "cashprice": "100,000",
+        "changeprice": "38,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "AWPIMERAL GOTO.",
+      "TOTAL.",
+      "~",
+      "TAK 10.00 7 800",
+      "fs",
+      ". 5",
+      "110,000",
+      "NN ANG iy us 2)",
+      "MN “We iy mn Ny, i ”",
+      "re\" iy ;",
+      "rt che"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "TAK 10.00",
+          "cnt": "7",
+          "price": "800"
+        },
+        {
+          "nm": "fs",
+          "price": "110,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "ISI CAMPUR",
+          "unitprice": "43,636",
+          "cnt": "1",
+          "price": "43.636"
+        },
+        {
+          "nm": "A.MINERAL BOTOL",
+          "unitprice": "8.000",
+          "cnt": "1",
+          "price": "8.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "51,636",
+        "tax_price": "5,164"
+      },
+      "total": {
+        "total_price": "56,800",
+        "cashprice": "110,000",
+        "changeprice": "53.200"
+      }
+    }
+  },
+  {
+    "lines": [
+      "CHANGE 80,000"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "changeprice": "80,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "WHOLE WHEAT PAN BREAD",
+        "cnt": "1",
+        "price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "100,000",
+        "changeprice": "80,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "even eed senhede tent CASE EE regent Nee SsemnedeReeeeeeesenphenneh Semiet COERESE EEA EENTETREDRS OOH teneeeeeesaenennnshsad SPREE ANTE DOR ED snsannabinneneve MoeamnennseLTorTnes eibyevererenewinenchvonaeyseesensterse YrIvnsnasnensen rhs Ad edan eee 8 0660 vyevewwweeet NWT eNANEES SOs aes Cees qentanestetersansaananess oH ee PeenneewErer es ++",
+      "ewe cone",
+      "TALS I Ahm A? f Ch ee Fa ‘it Hn ny OOO ,~e 2",
+      "He ae a8 60",
+      "at | rth 6000 & 40D",
+      "— a8",
+      "we , pee, we if oor € 8 ia 67 r ia : é 3 an fo,\" ong wh A,",
+      "ww f fp 2% X 16 PA iy’ TY",
+      "sf % LLP",
+      "me “3374 *e & ¥:",
+      "ees %",
+      "ia = ep",
+      "- a",
+      "g v4 wes > % a",
+      "pee",
+      ": Th te +\" ma . Bi",
+      "s%,",
+      "eee ee Ome bes Reet Sad ERT hs ard FON Oe Oe OE",
+      "Dae ng nae ka pee Rete meme ee TEE De hs ONE RE",
+      "*",
+      "“> yee",
+      "o"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "BASO TAHU",
+          "unitprice": "43.636",
+          "cnt": "1",
+          "price": "43.636"
+        },
+        {
+          "nm": "NASI PUTIH",
+          "unitprice": "6.000",
+          "cnt": "1",
+          "price": "6.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "49.636",
+        "tax_price": "4.964"
+      },
+      "total": {
+        "total_price": "54.600",
+        "cashprice": "60.100",
+        "changeprice": "5.500"
+      }
+    }
+  },
+  {
+    "lines": [
+      "\"te. geae",
+      "1) ag ote oe |",
+      "ee 4 aber Oe",
+      "oted! 1088",
+      "AIR MINERAL -7, 000",
+      "TL 7, ©",
+      "CASH -7,000",
+      "S",
+      "ris",
+      "*"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "oted!",
+          "price": "1088"
+        },
+        {
+          "nm": "AIR MINERAL",
+          "price": "-7,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "cashprice": "-7,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "AIR MINERAL",
+        "price": "7,000"
+      },
+      "total": {
+        "total_price": "7,000",
+        "cashprice": "7,000"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "PAKET BER2",
+        "cnt": "1",
+        "price": "69,091",
+        "sub": [
+          {
+            "nm": "BREAD N CHEESE DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "MAC N CHEESE DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "PEPSI DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "P/P THUOSAND ISL DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "LIPTON ICE TEA DEL",
+            "cnt": "1"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "69,091",
+        "tax_price": "6,909"
+      },
+      "total": {
+        "total_price": "76,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "2x 13, 000",
+      "26,000",
+      "Honey Mandarin +",
+      "1OTAL 26. OO",
+      "CASH +30, 000",
+      "CHANGI ‘4,000",
+      "~"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Honey Mandarin",
+        "unitprice": "13,000",
+        "cnt": "2 X",
+        "price": "26,000"
+      },
+      "total": {
+        "total_price": "26,000",
+        "cashprice": "30,000",
+        "changeprice": "4,000"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SOTO MEDAN+NASI",
+          "cnt": "1",
+          "price": "59.500"
+        },
+        {
+          "nm": "GADO-GADO",
+          "cnt": "1",
+          "price": "34.500"
+        },
+        {
+          "nm": "SOTO BETAWI + NASI",
+          "cnt": "1",
+          "price": "57.500"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "151.500",
+        "service_price": "7.575",
+        "tax_price": "15.908"
+      },
+      "total": {
+        "total_price": "174.983"
+      }
+    }
+  },
+  {
+    "lines": [
+      ">a & «+ @",
+      "Zt °° -*> .",
+      "iS oe",
+      "°",
+      ": KarsageturryTei shale 49,000",
+      "i Ocha aon Hot P 1? 15,000 ,000",
+      "=",
+      "7,725",
+      "11,073",
+      "123 798"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "KarsageturryTei shale",
+          "price": "49,000"
+        },
+        {
+          "nm": "i Ocha aon Hot P 1?",
+          "price": "15,000,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "KaraageCurryTeishoku",
+          "cnt": "1",
+          "price": "69,000"
+        },
+        {
+          "nm": "Lemon Plate",
+          "cnt": "1",
+          "price": "19,000"
+        },
+        {
+          "nm": "Ocha Hot",
+          "cnt": "1",
+          "price": "15,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "103,000",
+        "service_price": "7,725",
+        "tax_price": "11,073"
+      },
+      "total": {
+        "total_price": "121,798",
+        "menutype_cnt": "3",
+        "menuqty_cnt": "3"
+      }
+    }
+  },
+  {
+    "lines": [
+      "1 Dum Dum Thai Coffee 19,000",
+      "w | Ice 1,000",
+      "subtotal 0,000",
+      "lhe",
+      "Cas",
+      "change Due",
+      "we"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Dum Dum Thai Coffee",
+          "cnt": "1",
+          "price": "19,000"
+        },
+        {
+          "nm": "w Ice",
+          "price": "1,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "0,000"
+      },
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Dum Dum Thai Coffee",
+        "cnt": "1",
+        "price": "19.000",
+        "sub": {
+          "nm": "Ice",
+          "cnt": "1",
+          "price": "1.000"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "20.000"
+      },
+      "total": {
+        "total_price": "20.000",
+        "cashprice": "50.000",
+        "changeprice": "30.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "STIX CINNAMON yn",
+      "49,000",
+      "1 x 19,000",
+      "TRIPPLE CHEESE",
+      "oe 17,000 17,000",
+      "SUB TOTAL 36,000",
+      "GRAND TOTAL a6 nn",
+      "MASTER 4607 meal",
+      "CHANGE DUE 0"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "STIX CINNAMON yn",
+          "price": "49,000"
+        },
+        {
+          "nm": "oe",
+          "price": "17,000",
+          "unitprice": "17,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "36,000"
+      },
+      "total": {
+        "creditcardprice": "4607",
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "STIX CINNAMON",
+          "unitprice": "19,000",
+          "cnt": "1 x",
+          "price": "19,000"
+        },
+        {
+          "nm": "TRIPPLE CHEESE",
+          "unitprice": "17,000",
+          "cnt": "1 x",
+          "price": "17,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "36,000"
+      },
+      "total": {
+        "total_price": "36,000",
+        "changeprice": "0",
+        "creditcardprice": "36,000"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "ICED TT",
+        "price": "20,000"
+      },
+      "total": {
+        "total_price": "20,000",
+        "cashprice": "50,000",
+        "changeprice": "30,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "THAT ICED TEA",
+      "1 @20,000 20.000",
+      "SUB-TOTAL 20.000",
+      "GRANDTOTAL 2,000",
+      "CASH 20.000",
+      "CHANGED 0"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "THAT ICED TEA",
+          "cnt": "1",
+          "price": "20.000",
+          "unitprice": "@20,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "20.000"
+      },
+      "total": {
+        "total_price": "2,000",
+        "cashprice": "20.000",
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "THAI ICED TEA",
+        "unitprice": "@20.000",
+        "cnt": "1",
+        "price": "20.000"
+      },
+      "sub_total": {
+        "subtotal_price": "20.000"
+      },
+      "total": {
+        "total_price": "20.000",
+        "cashprice": "20.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "74 KFC Winger HC 40,000",
+      "1 Ori Bento 13,636",
+      "| Mango Float 5,909",
+      "1 F.Wngr GES-HC 0",
+      "1 CHARGE TA go9",
+      "Sub Total 60, 454",
+      "P.Rest 10 % 6,046",
+      "Total 66,500",
+      "Cash 100, cao",
+      "Kembal | 33,500",
+      "5 IteNs:",
+      "oy"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "KFC Winger HC",
+          "cnt": "74",
+          "price": "40,000"
+        },
+        {
+          "nm": "Ori Bento",
+          "cnt": "1",
+          "price": "13,636"
+        },
+        {
+          "nm": "Mango Float",
+          "price": "5,909"
+        },
+        {
+          "nm": "F.Wngr GES-HC",
+          "cnt": "1",
+          "price": "0"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "60,454",
+        "tax_price": "6,046"
+      },
+      "total": {
+        "total_price": "66,500",
+        "changeprice": "33,500"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "KFC Winger HC",
+          "cnt": "2",
+          "price": "40,000"
+        },
+        {
+          "nm": "Ori Bento",
+          "cnt": "1",
+          "price": "13,636"
+        },
+        {
+          "nm": "Mango Float",
+          "cnt": "1",
+          "price": "5,909"
+        },
+        {
+          "nm": "F.Wngr GES-HC",
+          "cnt": "1",
+          "price": "0"
+        },
+        {
+          "nm": "CHARGE TA",
+          "cnt": "1",
+          "price": "909"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "60,454",
+        "tax_price": "6,046"
+      },
+      "total": {
+        "total_price": "66,500",
+        "cashprice": "100,000",
+        "changeprice": "33,500",
+        "menuqty_cnt": "6"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Enting? Dua Bandara Ori",
+      "01069 1 31.000",
+      "TAHU BAKSO Grg Ayam VC [biji 68 .000",
+      "07165 10 # 6. 600",
+      "ary \" ITEMS 2",
+      "TOTAL |"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Enting? Dua Bandara Ori",
+          "cnt": "1",
+          "price": "31.000",
+          "unitprice": "01069"
+        },
+        {
+          "nm": "TAHU BAKSO Grg Ayam VC [biji",
+          "price": "68.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Enting2 Dua Bandeng Ori",
+          "num": "01069",
+          "unitprice": "31.000",
+          "cnt": "1",
+          "price": "31.000"
+        },
+        {
+          "nm": "TAHU BAKSO Grg Ayam VC [biji",
+          "num": "07165",
+          "unitprice": "6.800",
+          "cnt": "10",
+          "price": "68.000"
+        }
+      ],
+      "total": {
+        "total_price": "99.000",
+        "creditcardprice": "99.000",
+        "menutype_cnt": "2",
+        "menuqty_cnt": "11"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Subtota!:",
+      "Total ja»",
+      "Total: RPABOOD OD",
+      "Customer Paid Cash",
+      "Customer Change:"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Cheese Tart",
+        "cnt": "*2",
+        "price": "Rp 58000.00",
+        "sub": [
+          {
+            "nm": "Bag-S"
+          },
+          {
+            "nm": "PS Carrier"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "Rp 58000.00",
+        "tax_price": "Rp 5272.73"
+      },
+      "total": {
+        "total_price": "Rp 58000.00",
+        "cashprice": "Rp 100000.00",
+        "changeprice": "Rp 42000.00"
+      }
+    }
+  },
+  {
+    "lines": [
+      "opto”",
+      "REREAD 8 eae ng a EREEERE EER EES ERTS ERR",
+      "2 Mineral Water 18 000",
+      "1 Teh Tawar Dingin 11.000",
+      "2 Soto Betawi 116 000",
+      "1 NASI PUTIH §$ 000",
+      "154 000",
+      "177.820",
+      "— LT"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "2 Mineral Water",
+          "cnt": "18",
+          "price": "000"
+        },
+        {
+          "nm": "Teh Tawar Dingin",
+          "cnt": "1",
+          "price": "11.000"
+        },
+        {
+          "nm": "Soto Betawi",
+          "cnt": "2",
+          "price": "000",
+          "unitprice": "116"
+        },
+        {
+          "nm": "NASI PUTIH §$",
+          "cnt": "1",
+          "price": "000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Mineral Water",
+          "cnt": "2",
+          "price": "18 000"
+        },
+        {
+          "nm": "Teh Tawar Dingin",
+          "cnt": "1",
+          "price": "11.000"
+        },
+        {
+          "nm": "Soto Betawi",
+          "cnt": "2",
+          "price": "116.000"
+        },
+        {
+          "nm": "NASI PUTIH",
+          "cnt": "1",
+          "price": "9.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "154 000",
+        "service_price": "7 700",
+        "tax_price": "16 170"
+      },
+      "total": {
+        "total_price": "177.870",
+        "menuqty_cnt": "6"
+      }
+    }
+  },
+  {
+    "lines": [
+      "1 Grab Stick",
+      "1 Bakso Lobster",
+      "| Sawi Putih",
+      "1 Jamur Enoki",
+      "—",
+      "1 Kuping",
+      "+ Jamur",
+      "i",
+      "1 Nasi (MLY)",
+      "subtotal",
+      "TOTAL",
+      "BCA",
+      "<a"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Crab Stick",
+          "cnt": "1",
+          "price": "9.000"
+        },
+        {
+          "nm": "Bakso Lobster",
+          "cnt": "1",
+          "price": "10.000"
+        },
+        {
+          "nm": "Sawi Putih",
+          "cnt": "1",
+          "price": "7.000"
+        },
+        {
+          "nm": "Jamur Enoki",
+          "cnt": "1",
+          "price": "8.000"
+        },
+        {
+          "nm": "Jamur Kuping",
+          "cnt": "1",
+          "price": "8.000"
+        },
+        {
+          "nm": "Maling",
+          "unitprice": "12000",
+          "cnt": "2",
+          "price": "24.000"
+        },
+        {
+          "nm": "Nasi (MLY)",
+          "cnt": "1",
+          "price": "6.000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "72.000"
+      },
+      "total": {
+        "total_price": "72.000",
+        "creditcardprice": "72.000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "1 Sate Padang",
+      "t Total 5000",
+      "Cash 5 000"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "5000",
+        "cashprice": "000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Sate Padang",
+        "cnt": "1",
+        "price": "25.000"
+      },
+      "total": {
+        "total_price": "25.000",
+        "cashprice": "25.000",
+        "menuqty_cnt": "1"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SURIMI",
+          "cnt": "1",
+          "price": "29,091"
+        },
+        {
+          "nm": "CREAMY CHK CLS FTC",
+          "cnt": "1",
+          "price": "42,727"
+        },
+        {
+          "nm": "MIX 4FUN CHOCOLATE",
+          "cnt": "1",
+          "price": "19,091"
+        },
+        {
+          "nm": "GREEN ITSODA PITCHER",
+          "cnt": "1",
+          "price": "60,909"
+        },
+        {
+          "nm": "SC/R GRILLED STEAK",
+          "cnt": "1",
+          "price": "99,091"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "250,909",
+        "tax_price": "25,091"
+      },
+      "total": {
+        "total_price": "276,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "»t3 “ane"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "PEARL CHOCO TEA",
+          "cnt": "1",
+          "price": "17.000"
+        },
+        {
+          "nm": "GREEN TEA LYCHEE",
+          "cnt": "1",
+          "price": "18.000"
+        },
+        {
+          "nm": "TUTUP SEAL",
+          "cnt": "2",
+          "price": "0"
+        },
+        {
+          "nm": "CUP 14 OZ",
+          "cnt": "2",
+          "price": "0"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "35.000"
+      },
+      "total": {
+        "total_price": "35.000",
+        "cashprice": "100.000",
+        "changeprice": "65.000",
+        "menuqty_cnt": "6"
+      }
+    }
+  },
+  {
+    "lines": [
+      "1X S-Milk tea 017,000 17,000",
+      "PBI: 0",
+      "Subtotal: 17,000",
+      "Total: 17,000",
+      "Cash: 17,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "S-Milk tea",
+          "cnt": "1X",
+          "price": "17,000",
+          "unitprice": "017,000"
+        }
+      ],
+      "sub_total": {
+        "tax_price": "0",
+        "subtotal_price": "17,000"
+      },
+      "total": {
+        "total_price": "17,000",
+        "cashprice": "17,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "S-Milk tea",
+        "unitprice": "@17,000",
+        "cnt": "1X",
+        "price": "17,000",
+        "sub": {
+          "nm": "100%"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "17,000",
+        "tax_price": "0"
+      },
+      "total": {
+        "total_price": "17,000",
+        "cashprice": "17,000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "eta",
+      "1X HAZELNUT CHOCO HT (RD 24,000",
+      "PEARL ( R ) 4,000",
+      "1 x HAZELNUT CHOCO MT (CR ) 24,000",
+      "-----4",
+      "SUB TOTAL 52,000",
+      "TOTAL SALES 2,000",
+      "TOTAL ITEMS 2",
+      "DEBIT BCA 92,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "HAZELNUT CHOCO HT (RD",
+          "cnt": "1X",
+          "price": "24,000"
+        },
+        {
+          "nm": "PEARL ( R )",
+          "price": "4,000"
+        },
+        {
+          "nm": "HAZELNUT CHOCO MT (CR )",
+          "cnt": "1",
+          "price": "24,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "52,000"
+      },
+      "total": {
+        "total_price": "2,000",
+        "menuqty_cnt": "2",
+        "creditcardprice": "92,000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "HAZELNUT CHOCO MT (R)",
+          "cnt": "1 x",
+          "price": "24,000",
+          "sub": {
+            "nm": "PEARL (R)",
+            "price": "4,000"
+          }
+        },
+        {
+          "nm": "HAZELNUT CHOCO MT (R)",
+          "cnt": "1 x",
+          "price": "24,000"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "52,000"
+      },
+      "total": {
+        "total_price": "52,000",
+        "creditcardprice": "52,000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "| i",
+      "_—_ «*",
+      "& Cheese",
+      "SubTotal",
+      "PRI"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Peanut & Cheese",
+        "cnt": "1",
+        "price": "13,636"
+      },
+      "sub_total": {
+        "subtotal_price": "13,636",
+        "tax_price": "1,364"
+      },
+      "total": {
+        "total_price": "15,000",
+        "cashprice": "20,000",
+        "changeprice": "5,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "LEMONADE 2202",
+      "26,000 26,000",
+      "SUB TOTAL 26,000",
+      "GRAND TOTAL 26,000",
+      "OVO 0176 26,000",
+      "CHANGE DUE 0",
+      "~~ ~- to --* oe -"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "LEMONADE",
+          "price": "2202"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "26,000"
+      },
+      "total": {
+        "total_price": "26,000",
+        "changeprice": "0"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "LEMONADE22OZ",
+        "cnt": "1",
+        "price": "26,000",
+        "sub": {
+          "price": "26,000"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "26,000"
+      },
+      "total": {
+        "total_price": "26,000",
+        "changeprice": "0",
+        "emoneyprice": "26,000"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "M-Passion Fruit Mac",
+        "unitprice": "@29,000",
+        "cnt": "1X",
+        "price": "29,000",
+        "sub": [
+          {
+            "nm": "25%"
+          },
+          {
+            "nm": "Less Ice"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "29,000",
+        "tax_price": "0"
+      },
+      "total": {
+        "total_price": "29,000",
+        "cashprice": "30,000",
+        "changeprice": "1,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "i PAKET BERS UP3 154,545",
+      "i BREAD # CHEESE DEL",
+      "i TUNA DEL",
+      "i CRABSTICK FUSILLI DEL",
+      "1 LEMON TEA HAWGAT TEL",
+      "i BLACKCURRANT DFL",
+      "1 SC/P THOUSAND IS wEL",
+      "i SCSC/P BEG BEEF DEL ~",
+      "1 CR/P BEEF HAYO DEL",
+      "1 SUNRISE ITALIAN SOLA",
+      "1 SUNRISE ITALIAN SODA",
+      "SUBTOTAL 154,545",
+      "TAX 15,455",
+      "TOTAL 170,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "i PAKET BERS UP3",
+          "price": "154,545"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "154,545",
+        "tax_price": "15,455"
+      },
+      "total": {
+        "total_price": "170,000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "PAKET BER4 UP3",
+        "cnt": "1",
+        "price": "154,545",
+        "sub": [
+          {
+            "nm": "BREAD N CHEESE DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "TUNA DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "CRABSTICK FUSILLI DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "LEMON TEA HANGAT DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "BLACKCURRANT DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "SC/P THOUSAND IS DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "SCSC/P BBQ BEEF DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "CR/P BEEF MAYO DEL",
+            "cnt": "1"
+          },
+          {
+            "nm": "SUNRISE ITALIAN SODA",
+            "cnt": "1"
+          },
+          {
+            "nm": "SUNRISE ITALIAN SODA",
+            "cnt": "1"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "154,545",
+        "tax_price": "15,455"
+      },
+      "total": {
+        "total_price": "170,000"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "Chocochip & Walnut",
+          "num": "1023-",
+          "unitprice": "29.000",
+          "cnt": "x1",
+          "price": "29.000"
+        },
+        {
+          "nm": "Plastic Bag Small",
+          "num": "6001-",
+          "unitprice": "0",
+          "cnt": "x1",
+          "price": "0"
+        }
+      ],
+      "total": {
+        "total_price": "29.000",
+        "cashprice": "100.000",
+        "changeprice": "71.000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "2 3500(.00 70000. 00",
+      "Total Due 70000, 00",
+      "OFFL INE. PROMO 70000. 00",
+      "Change” 0.00"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {
+        "total_price": "00"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "REGULAR",
+        "unitprice": "35000.00",
+        "cnt": "2",
+        "price": "70000.00"
+      },
+      "total": {
+        "total_price": "70000.00",
+        "total_etc": "70000.00",
+        "changeprice": "0.00"
+      }
+    }
+  },
+  {
+    "lines": [
+      "a7, 091",
+      "ee",
+      "40, 000",
+      "4,006",
+      "44,000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "ee",
+          "price": "40,000"
+        }
+      ],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "K7 1217",
+        "price": "39,091",
+        "sub": {
+          "nm": "ADD CHICKEN BOX",
+          "price": "909"
+        }
+      },
+      "sub_total": {
+        "subtotal_price": "40,000",
+        "tax_price": "4,000"
+      },
+      "total": {
+        "total_price": "44,000",
+        "cashprice": "Rp. 50,000",
+        "changeprice": "Rp. 6,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ee ~ —= — “ew — ee ee",
+      "we ee ee",
+      "cFC Winger HC",
+      "SHARGE Ti",
+      "Sue Total",
+      "P Pest 10 +",
+      "Tota |",
+      "Cash",
+      "Kemoe | |",
+      "duce adie",
+      "_—— cw cat tilee OP tetas nee Ome ies OP ORE «BY SO: tL OR Btw meme caRY mam Same =AE* hap pes wibz8 at —< os i"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "<FC Winger HC",
+          "cnt": "1",
+          "price": "20,000"
+        },
+        {
+          "nm": "CHARGE TA",
+          "cnt": "1",
+          "price": "909"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "20,909",
+        "tax_price": "2,091"
+      },
+      "total": {
+        "total_price": "23,000",
+        "cashprice": "25,000",
+        "changeprice": "2,000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [
+      "! PARET BER4",
+      "138.182 x",
+      "{ BREAR N CHEESE pe",
+      "1 BREAD N CHEESE ne;",
+      "L CRARSTICK FUSTLLT pep",
+      "1 LIME SQUASH pe,",
+      "i LIME SQUASH prey",
+      "1 p/P SPICY Tina DEL",
+      "i P/P atti ISL DEL",
+      "4 P/P REEF Corn",
+      "4 SUNRISE yay ranesena oy",
+      "1 LIPTON Ice TEA Et J",
+      "(50% CHICKEN ROYALe — ——_SBeRe",
+      "ff FP GURTOTAL TAX 5.40 56,364",
+      "toTaL 172,000",
+      "-_ ~~ aoe 8 6(¢",
+      "aane ©"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "! PARET BER4",
+          "price": "138.182"
+        }
+      ],
+      "sub_total": {
+        "tax_price": "56,364"
+      },
+      "total": {
+        "total_price": "172,000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "PAKET BER4",
+          "cnt": "1",
+          "price": "138,182",
+          "sub": [
+            {
+              "nm": "BREAD N CHEESE DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "BREAD N CHEESE DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "CRABSTICK FUSILLI DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "LIME SQUASH DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "LIME SQUASH DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "P/P SPICY TUNA DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "P/P THUOSAND ISL DEL",
+              "cnt": "1"
+            },
+            {
+              "nm": "P/P BEEF CORN",
+              "cnt": "1"
+            },
+            {
+              "nm": "SUNRISE ITALIAN SODA",
+              "cnt": "1"
+            },
+            {
+              "nm": "LIPTON ICE TEA DEL",
+              "cnt": "1"
+            }
+          ]
+        },
+        {
+          "nm": "50% CHICKEN ROYAL",
+          "cnt": "1",
+          "price": "18,182"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "156,364",
+        "tax_price": "15,636"
+      },
+      "total": {
+        "total_price": "172,000"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Scampi",
+      "4 Emily § shrimp",
+      "Fettucine",
+      "SUB TOTAL",
+      "DISCOUNT",
+      "SERVICE",
+      "OTHERS",
+      "OUNDING",
+      "GRAND TOTAL",
+      "TADA EGIFT",
+      "CHANGES"
+    ],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Emily's Shrimp Scampi Fettucine",
+        "cnt": "1",
+        "price": "69.000"
+      },
+      "sub_total": {
+        "subtotal_price": "69.000",
+        "discount_price": "0",
+        "service_price": "3.795",
+        "etc": [
+          "7.280",
+          "+25"
+        ]
+      },
+      "total": {
+        "total_price": "80.100",
+        "total_etc": "80.100",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "ft",
+      "1 SAYAP 13,636",
+      "1 PAHA BAWAH 13,636",
+      "Subtotal ate) PHP:",
+      "P Resto 104 2,700",
+      "2 Total",
+      "Tendered 50,000",
+      "Kembali"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "SAYAP",
+          "cnt": "1",
+          "price": "13,636"
+        },
+        {
+          "nm": "PAHA BAWAH",
+          "cnt": "1",
+          "price": "13,636"
+        },
+        {
+          "nm": "P Resto",
+          "price": "2,700",
+          "unitprice": "104"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "total_price": "2",
+        "cashprice": "50,000"
+      }
+    },
+    "reference": {
+      "menu": [
+        {
+          "nm": "SAYAP",
+          "cnt": "1",
+          "price": "13,636"
+        },
+        {
+          "nm": "PAHA BAWAH",
+          "cnt": "1",
+          "price": "13,636"
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "27,272",
+        "tax_price": "2,700"
+      },
+      "total": {
+        "total_price": "30,000",
+        "cashprice": "50,000",
+        "changeprice": "20,000",
+        "menuqty_cnt": "2"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Choco Cheese",
+        "unitprice": "13,636",
+        "cnt": "1",
+        "discountprice": "-2,045"
+      },
+      "sub_total": {
+        "subtotal_price": "13,636",
+        "discount_price": "-2,045",
+        "tax_price": "1,159"
+      },
+      "total": {
+        "total_price": "12,750",
+        "cashprice": "12,750"
+      }
+    }
+  },
+  {
+    "lines": [
+      "Rene ish 5.000",
+      "\\ Lemon Tea (L)",
+      "30.000",
+      "CASH",
+      "CHANGED 9.000"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "Rene ish",
+          "price": "5.000"
+        },
+        {
+          "nm": "\\ Lemon Tea (L)",
+          "price": "30.000"
+        }
+      ],
+      "sub_total": {},
+      "total": {
+        "changeprice": "9.000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Lemon Tea (L)",
+        "cnt": "1",
+        "price": "25.000"
+      },
+      "total": {
+        "total_price": "25.000",
+        "cashprice": "30.000",
+        "changeprice": "5.000"
+      }
+    }
+  },
+  {
+    "lines": [],
+    "prediction": {
+      "menu": [],
+      "sub_total": {},
+      "total": {}
+    },
+    "reference": {
+      "menu": {
+        "nm": "Hulk Topper Package",
+        "cnt": "1",
+        "price": "100.000"
+      },
+      "total": {
+        "total_price": "100.000",
+        "cashprice": "100.000",
+        "changeprice": "0"
+      }
+    }
+  },
+  {
+    "lines": [
+      "y Sos senor ganenllllial",
+      "v¢ e-- _* 7 A.",
+      "\" Giant Squid x1 Rp. 39.000",
+      "I Cut 0",
+      "C-Finishing - Rp.",
+      "|",
+      "Level Extreme Hot 0",
+      "B.Spicy - Rp.",
+      "A.Flavour Salt & 0",
+      "- Pepper Rp.",
+      "Subtotal Rp. 39.000",
+      "Total Rp. 39.000",
+      "Cash",
+      "Rp. 50.000",
+      "Change",
+      "Rp. 11.000",
+      "muesli",
+      "Q"
+    ],
+    "prediction": {
+      "menu": [
+        {
+          "nm": "\" Giant Squid",
+          "cnt": "x1",
+          "price": "39.000"
+        },
+        {
+          "nm": "I Cut",
+          "price": "0"
+        },
+        {
+          "nm": "Level Extreme Hot",
+          "price": "0"
+        },
+        {
+          "nm": "A.Flavour Salt &",
+          "price": "0",
+          "sub": [
+            {
+              "nm": "Pepper"
+            }
+          ]
+        }
+      ],
+      "sub_total": {
+        "subtotal_price": "39.000"
+      },
+      "total": {
+        "total_price": "39.000"
+      }
+    },
+    "reference": {
+      "menu": {
+        "nm": "Giant Squid",
+        "cnt": "x1",
+        "price": "Rp. 39.000",
+        "sub": [
+          {
+            "nm": "C.Finishing - Cut",
+            "price": "Rp. 0"
+          },
+          {
+            "nm": "B.Spicy Level - Extreme Hot",
+            "price": "Rp. 0"
+          },
+          {
+            "nm": "A.Flavour- Salt & Pepper",
+            "price": "Rp. 0"
+          }
+        ]
+      },
+      "sub_total": {
+        "subtotal_price": "Rp. 39.000"
+      },
+      "total": {
+        "total_price": "Rp. 39.000",
+        "cashprice": "Rp. 50.000",
+        "changeprice": "Rp. 11.000"
+      }
+    }
+  }
+]
