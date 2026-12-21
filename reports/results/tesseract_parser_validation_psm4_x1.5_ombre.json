@@ -84,7 +84,8 @@
       "sub_total": {},
       "total": {
         "total_price": "23.000",
-        "cashprice": "50.000"
+        "cashprice": "50.000",
+        "changeprice": "27,000"
       }
     },
     "reference": {
@@ -284,6 +285,11 @@
           "nm": "OREO GREEN TEA SPREAD",
           "cnt": "1",
           "price": "52,000"
+        },
+        {
+          "nm": "WHITE CHOCO BANANA SPREAD",
+          "cnt": "1",
+          "price": "32,000"
         }
       ],
       "sub_total": {},
@@ -476,7 +482,7 @@
           "price": "20.000"
         },
         {
-          "nm": "_Se'l Ssoi Lada Hitam (J) ©",
+          "nm": "Se'l Ssoi Lada Hitam (J) ©",
           "cnt": "1",
           "price": "35.000"
         },
@@ -868,6 +874,11 @@
           "nm": "EGG TART",
           "cnt": "1",
           "price": "13,000"
+        },
+        {
+          "nm": "GRAIN CROQUE MONSIEUR",
+          "cnt": "1",
+          "price": "7,000"
         }
       ],
       "sub_total": {},
@@ -965,7 +976,7 @@
           "price": "Rp113,636"
         },
         {
-          "nm": "Chicken Vege Rice Bow}",
+          "nm": "Chicken Vege Rice Bow",
           "cnt": "1",
           "price": "Rp86,363",
           "discountprice": "1"
@@ -1280,7 +1291,7 @@
           "unitprice": "6.000"
         },
         {
-          "nm": "Tota Rp,",
+          "nm": "Tota",
           "price": "35.000"
         }
       ],
@@ -1423,13 +1434,14 @@
     "prediction": {
       "menu": [
         {
-          "nm": "ae. oe",
+          "nm": "ae oe",
           "price": "30000",
-          "unitprice": "0000",
-          "discountprice": "(0"
+          "unitprice": "0000"
         }
       ],
-      "sub_total": {},
+      "sub_total": {
+        "discount_price": "(0"
+      },
       "total": {}
     },
     "reference": {
@@ -1510,7 +1522,7 @@
     "prediction": {
       "menu": [
         {
-          "nm": "REDBEAN BRE! D",
+          "nm": "REDBEAN BRE D",
           "cnt": "1",
           "price": "9,000"
         }
@@ -2040,7 +2052,7 @@
           "price": "70,000"
         },
         {
-          "nm": "Bip dom. a. wo",
+          "nm": "Bip dom a wo",
           "price": "345,000"
         }
       ],
@@ -2111,7 +2123,7 @@
     "prediction": {
       "menu": [
         {
-          "nm": "SOGOG]! JAPCHAE",
+          "nm": "SOGOG JAPCHAE",
           "cnt": "1",
           "price": "150,000"
         },
@@ -2144,7 +2156,7 @@
           "price": "290,000"
         },
         {
-          "nm": "u ie ac 4 iN], [ts os",
+          "nm": "u ie ac 4 iN ts os",
           "price": "000"
         },
         {
@@ -2159,6 +2171,7 @@
         "discount_price": "8"
       },
       "total": {
+        "creditcardprice": "2,352",
         "changeprice": "0"
       }
     },
@@ -2267,6 +2280,10 @@
           "cnt": "1",
           "price": "47,000",
           "unitprice": "17,000"
+        },
+        {
+          "nm": "Sniei e",
+          "price": "3,000"
         }
       ],
       "sub_total": {},
@@ -2431,7 +2448,7 @@
     "prediction": {
       "menu": [
         {
-          "nm": "IOTAL ~",
+          "nm": "IOTAL",
           "price": "22,000"
         }
       ],
@@ -2467,7 +2484,7 @@
     "prediction": {
       "menu": [
         {
-          "nm": "eovessnsonssoousoosasne® 1 Seaweed i“ Chicken",
+          "nm": "eovessnsonssoousoosasne® 1 Seaweed i Chicken",
           "price": "0",
           "unitprice": "42,000"
         },
@@ -2476,12 +2493,15 @@
           "price": "42,000"
         },
         {
-          "nm": "ITEMS :1",
+          "nm": "ITEMS",
+          "cnt": "1",
           "price": "42,000"
         }
       ],
       "sub_total": {},
-      "total": {}
+      "total": {
+        "changeprice": "8,000"
+      }
     },
     "reference": {
       "menu": {
@@ -2530,7 +2550,7 @@
           "price": "13,636"
         },
         {
-          "nm": "] Bbq Bento",
+          "nm": "Bbq Bento",
           "price": "13,636"
         }
       ],
@@ -2540,7 +2560,8 @@
       },
       "total": {
         "total_price": "200",
-        "cashprice": "70,000"
+        "cashprice": "70,000",
+        "changeprice": "8,500"
       }
     },
     "reference": {
@@ -2592,7 +2613,7 @@
     "prediction": {
       "menu": [
         {
-          "nm": "‘a a” ' or eepegm",
+          "nm": "a a or eepegm",
           "cnt": "1x",
           "price": "52.000",
           "unitprice": "52.000"
@@ -2772,7 +2793,7 @@
     "prediction": {
       "menu": [
         {
-          "nm": "*RhuUm",
+          "nm": "RhuUm",
           "cnt": "1",
           "price": "0"
         },
@@ -2868,11 +2889,11 @@
     "prediction": {
       "menu": [
         {
-          "nm": "Cha Keaw L... x2 »",
+          "nm": "Cha Keaw L x2 »",
           "price": "60.000"
         },
         {
-          "nm": "Cha Keaw L... x2 »",
+          "nm": "Cha Keaw L x2 »",
           "price": "60.000"
         }
       ],
@@ -2962,7 +2983,7 @@
           "price": "85.500"
         },
         {
-          "nm": "_LYCHEE ICE TEA",
+          "nm": "LYCHEE ICE TEA",
           "cnt": "2",
           "price": "77,000"
         }
@@ -3081,7 +3102,8 @@
           "price": "48,006",
           "sub": [
             {
-              "nm": "MS :1",
+              "nm": "MS",
+              "cnt": "1",
               "price": "561,800"
             }
           ]
@@ -3207,12 +3229,12 @@
     "prediction": {
       "menu": [
         {
-          "nm": "Populaire Cho. ijate",
+          "nm": "Populaire Cho ijate",
           "cnt": "4",
           "price": "500"
         },
         {
-          "nm": "Paddle Pop Ch .:o Magma",
+          "nm": "Paddle Pop Ch o Magma",
           "price": "3,000",
           "unitprice": "93,000"
         }
@@ -3353,7 +3375,7 @@
       "menu": [],
       "sub_total": {},
       "total": {
-        "changeprice": "00"
+        "changeprice": "0"
       }
     },
     "reference": {
@@ -3427,9 +3449,16 @@
       "oom hee Oe"
     ],
     "prediction": {
-      "menu": [],
+      "menu": [
+        {
+          "nm": "AIR MINERAL",
+          "price": "751000"
+        }
+      ],
       "sub_total": {},
-      "total": {}
+      "total": {
+        "cashprice": "7,000"
+      }
     },
     "reference": {
       "menu": {
@@ -3516,7 +3545,10 @@
     "prediction": {
       "menu": [],
       "sub_total": {},
-      "total": {}
+      "total": {
+        "total_price": "26",
+        "changeprice": "4,000"
+      }
     },
     "reference": {
       "menu": {
@@ -3581,7 +3613,7 @@
     "prediction": {
       "menu": [
         {
-          "nm": "i 1 L KaraageCurryTeishoku Ocha SAGES Hot spe ORAS shoku == &9 et we ,",
+          "nm": "i 1 L KaraageCurryTeishoku Ocha SAGES Hot spe ORAS shoku &9 et we",
           "price": "0",
           "unitprice": "000"
         },
@@ -3701,7 +3733,7 @@
           "price": "49,000"
         },
         {
-          "nm": "‘oe",
+          "nm": "oe",
           "price": "17,000",
           "unitprice": "47000"
         }
@@ -3748,7 +3780,12 @@
       "CHANGE -30,000"
     ],
     "prediction": {
-      "menu": [],
+      "menu": [
+        {
+          "nm": "ICED TT",
+          "price": "20,000"
+        }
+      ],
       "sub_total": {},
       "total": {
         "cashprice": "50,000",
@@ -3835,7 +3872,7 @@
           "price": "40,000"
         },
         {
-          "nm": "] Ori Bento",
+          "nm": "Ori Bento",
           "price": "13,636"
         },
         {
@@ -3855,7 +3892,8 @@
       },
       "total": {
         "total_price": "66,500",
-        "cashprice": "100,000"
+        "cashprice": "100,000",
+        "changeprice": "33,500"
       }
     },
     "reference": {
@@ -3925,7 +3963,7 @@
           "price": "31.000"
         },
         {
-          "nm": "TAHU BAKSO Grg Ayam VC [biji",
+          "nm": "TAHU BAKSO Grg Ayam VC biji",
           "price": "68.000"
         },
         {
@@ -3978,6 +4016,7 @@
         "tax_price": "73"
       },
       "total": {
+        "cashprice": "10000",
         "changeprice": "00"
       }
     },
@@ -4698,7 +4737,13 @@
       "0.00"
     ],
     "prediction": {
-      "menu": [],
+      "menu": [
+        {
+          "nm": "REGULAR aie 2 3500(,00",
+          "cnt": "00",
+          "price": "70000"
+        }
+      ],
       "sub_total": {},
       "total": {
         "total_price": "00"
@@ -4838,7 +4883,7 @@
     "prediction": {
       "menu": [
         {
-          "nm": "{ PAKET BER4",
+          "nm": "PAKET BER4",
           "price": "138.182"
         }
       ],
@@ -5125,7 +5170,9 @@
         "subtotal_price": "39,000"
       },
       "total": {
-        "total_price": "39.000"
+        "total_price": "39.000",
+        "cashprice": "50.000",
+        "changeprice": "11.000"
       }
     },
     "reference": {

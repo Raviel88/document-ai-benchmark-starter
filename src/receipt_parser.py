@@ -15,16 +15,22 @@ SUMMARY = [
     ("sub_total", "service_price", r"\b(?:service|svc|serv|(?:suc|svc|ovc) chg)\b"),
     ("sub_total", "tax_price", r"\b(?:tax|pajak|ppn|pb\s?[1i]|p\.\s?rest|vat)\b"),
     ("sub_total", "discount_price", r"\b(?:disc(?:ount)?|diskon)\b"),
-    ("total", "changeprice", r"\b(?:change|kembali(?:an)?\b|kemba[l|])"),
+    ("total", "changeprice", r"\b(?:change|kembali(?:an)?\b|kemba\s*[l|i])"),
     ("total", "cashprice", r"\b(?:cash|tunai|tendered|bayar)\b"),
     ("total", "creditcardprice", r"\b(?:debit|credit|card|bca|visa|master)\b"),
     ("total", "total_price", r"\b(?:grand\s*)?t[o0]ta[l1]\b"),
 ]
 
 
+def _tokens(line: str) -> list[str]:
+    """Split a line, dropping OCR punctuation around tokens ("*7,000", "20,000.")."""
+    cleaned = (t.strip("*~.,:;'\"‘’“”|[]{}_=!") for t in line.split())
+    return [t for t in cleaned if t]
+
+
 def _split(line: str) -> dict:
     """Peel quantity and prices off the right of a line, then read a leading quantity."""
-    tokens = [t for t in line.split() if t.lower() not in NOISE]
+    tokens = [t for t in _tokens(line) if t.lower() not in NOISE]
     amounts: list[str] = []
     qty = None
     while tokens:
@@ -57,6 +63,7 @@ def parse_lines(lines: list[str]) -> dict:
     result: dict = {"menu": menu, "sub_total": {}, "total": {}}
     pending = ""  # item name waiting for its price on the next line
     in_summary = False
+    waiting = None  # billing label whose amount is on the next line
 
     for raw in lines:
         line = " ".join(raw.split())
@@ -68,7 +75,8 @@ def parse_lines(lines: list[str]) -> dict:
         match = next(((s, f) for s, f, p in SUMMARY if re.search(p, line, re.I)), None)
         if match:
             section, field = match
-            numbers = [t for t in line.split() if AMOUNT.match(t) or QTY.match(t)]
+            numbers = [t for t in _tokens(line) if AMOUNT.match(t) or QTY.match(t)]
+            waiting = None if numbers else match
             if numbers:
                 # A discount printed between items belongs to the previous item.
                 if field == "discount_price" and menu and not in_summary:
@@ -76,8 +84,17 @@ def parse_lines(lines: list[str]) -> dict:
                 else:
                     result[section][field] = numbers[-1]
                     in_summary = True
+            if not numbers:
+                in_summary = in_summary or field in ("subtotal_price", "total_price")
             pending = ""
             continue
+        if waiting:
+            tokens = [t for t in _tokens(line) if t.lower() not in NOISE]
+            if len(tokens) == 1 and AMOUNT.match(tokens[0]):
+                result[waiting[0]][waiting[1]] = tokens[0]
+                waiting = None
+                continue
+            waiting = None
         if in_summary:
             continue  # footer: no more items
 
